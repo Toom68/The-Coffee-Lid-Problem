@@ -56,3 +56,8 @@ wsl --distribution Ubuntu-24.04 --exec coffee-engineering bash models/claude-opu
 - **`full`** adds the CalculiX and OpenFOAM screening runs, about 1–2 h with 2 threads.
 - **On failure** the script stops at the first non-zero exit.
 - **Slicing** uses the Windows Bambu Studio through the shared helper. It only exports files; it never prints.
+
+**Reproduction check (2026-12-05 09:08Z).** `reproduce.sh quick` ran end to end and exited 0, and all hard CAD checks passed.
+- **STL files:** the regenerated files were byte-identical to the committed ones.
+- **STEP files:** their SHA-256 hashes change on every rebuild, because OpenCASCADE writes a timestamp into the `FILE_NAME` line. The geometry in them was unchanged.
+- **Committed STEP files and `artifacts.json`:** both come from that check run.

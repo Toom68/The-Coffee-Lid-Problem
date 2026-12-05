@@ -1,7 +1,7 @@
 {
  "run_id": "20261205T072848Z-0e1409",
  "n_files": 412,
- "total_bytes": 48781805,
+ "total_bytes": 48782203,
  "largest_file_bytes": 5002746,
  "omitted": {
   "scratch/": "git-ignored: OpenFOAM time directories, CalculiX .frd/meshes, superseded v1 slices (scratch/slicing_v1), logs. Regenerate with scripts/reproduce.sh full (CFD/FEA) and scripts/slice_all.ps1."
@@ -15,8 +15,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 3592,
-   "sha256": "de6f2ce710896d68b2c7d913866127ecbffd42cbd12ff28f459ee7b598a81324",
+   "bytes": 4047,
+   "sha256": "746f2bb414ce3f66d3dc9066638db78aee9c94580cc6735ed0de9b68accd057e",
    "purpose": "run record / documentation"
   },
   {
@@ -682,7 +682,7 @@
   {
    "path": "evidence/cad/cad_report.json",
    "bytes": 5147,
-   "sha256": "554d4c24bde9ac72f8550698ecaa14a25307846c5a7cdb1bf9a335dfa4f8db80",
+   "sha256": "80f06188a5bbab6f146824ffa860b9c2a6aca87eb2bd6b2a3a729d01d9074d17",
    "purpose": "CAD checks, section and exploded views"
   },
   {
@@ -1882,31 +1882,31 @@
   {
    "path": "exports/cl1_assembly_carry.step",
    "bytes": 5000421,
-   "sha256": "2d52004288d0b4c052dc95c9396607715452a4371e37f65fea6ee35dc3eda07f",
+   "sha256": "c79535f088c883f89c5b615865ffc305b54da5725609ecc5e8420a6c36ffcc88",
    "purpose": "neutral CAD exports / print STL / assembly guide"
   },
   {
    "path": "exports/cl1_assembly_drink.step",
    "bytes": 5002746,
-   "sha256": "e71acab985750dc7be87c987053ada21db6ddd43dca13e3239aef630aca1d1cc",
+   "sha256": "a558a11031e3e96f63cf96aa3015d914c5c826060b6ee62312ebb903c4f689a9",
    "purpose": "neutral CAD exports / print STL / assembly guide"
   },
   {
    "path": "exports/cl1_assembly_exploded.step",
    "bytes": 4975049,
-   "sha256": "9233d88e38c8755b4af10d3cb523c149012064d1ab0dd9cb4c833da349006c27",
+   "sha256": "a1ba69fbf48379bc3c204bd76b4f8bb321a7fe6ea10f26a2417d9552e39cfbef",
    "purpose": "neutral CAD exports / print STL / assembly guide"
   },
   {
    "path": "exports/cl1_assembly_unlocked.step",
    "bytes": 4981753,
-   "sha256": "3aa5274c1a27c71c6714125b26f363209b1b4b949941bf2493a8d51027ba2605",
+   "sha256": "88dc7215e1f10a23c30d9bf0a676c03c15a049685c1c041dc28010e679b4f561",
    "purpose": "neutral CAD exports / print STL / assembly guide"
   },
   {
    "path": "exports/cl1_body.step",
    "bytes": 728678,
-   "sha256": "80514ed3e6469a9016bf796922763dc0f5c1c5ba9db6be289e40c0335c147a9c",
+   "sha256": "33061075184b47d47b2285fad7bf6af4d495dd4020b9247de8f9154ce54f3d7d",
    "purpose": "neutral CAD exports / print STL / assembly guide"
   },
   {
@@ -1924,7 +1924,7 @@
   {
    "path": "exports/cl1_cam_ring.step",
    "bytes": 3923041,
-   "sha256": "e0171b97c14db5d18999bd80fa148c99531d5e92b17e90b898d7ebfbf6f70aaf",
+   "sha256": "3c91bcb379cf503b713a96166ca60da1899933c55ce556bf0b9c4be5b4788352",
    "purpose": "neutral CAD exports / print STL / assembly guide"
   },
   {
@@ -1942,7 +1942,7 @@
   {
    "path": "exports/cl1_shutter.step",
    "bytes": 154325,
-   "sha256": "02aa6ca976c941129e66d1db10c5f9d72bb6fcb49c44639bd7d68f9af8342485",
+   "sha256": "6eb69f0ed557e9664f4c7bd05f5a5b0c7d54a6828b1953c867010271f16f88de",
    "purpose": "neutral CAD exports / print STL / assembly guide"
   },
   {
@@ -1960,7 +1960,7 @@
   {
    "path": "exports/cup_fixture_ASSUMED.step",
    "bytes": 126777,
-   "sha256": "4ae33da7157f8034747e28dfab86802b651fbc44302b09f2313dda1ff03a12e5",
+   "sha256": "339876d8242627a2f96d376b15172b46b6e9a44f048f4031ee4133fe14866f04",
    "purpose": "neutral CAD exports / print STL / assembly guide"
   },
   {
@@ -1996,7 +1996,7 @@
   {
    "path": "results.csv",
    "bytes": 772554,
-   "sha256": "a10e29b3aa414c87004161015dff2d5d35520fdd3680704b1c692c42c8241950",
+   "sha256": "95bcb964651013294509cd4c973fc03445fcf39816a836d0a98bc78b1a0cec5b",
    "purpose": "run record / documentation"
   },
   {
@@ -2193,8 +2193,8 @@
   },
   {
    "path": "scripts/reproduce.sh",
-   "bytes": 2863,
-   "sha256": "f90cca94931fdc867636781cf5d4d61a05634cc57e52816345c8c5792732d5cf",
+   "bytes": 2806,
+   "sha256": "dfb9857e44aedaadeffe7e63dc0e5c80ac4bcf5f422770fd0230994e755655f9",
    "purpose": "build / solve / extract / reproduce scripts"
   },
   {

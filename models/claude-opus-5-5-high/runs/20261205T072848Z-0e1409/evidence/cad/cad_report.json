@@ -23,7 +23,7 @@
         "euler": -4,
         "bodies": 1
       },
-      "step_sha256": "80514ed3e6469a9016bf796922763dc0f5c1c5ba9db6be289e40c0335c147a9c",
+      "step_sha256": "33061075184b47d47b2285fad7bf6af4d495dd4020b9247de8f9154ce54f3d7d",
       "stl_sha256": "69fb0848c70990aa20ce12c445c18a1f2fe823d314120e040284065b5df9a30c",
       "mass_g_petg_solid": 29.12,
       "mass_g_pp_solid": 20.64,
@@ -49,7 +49,7 @@
         "euler": 0,
         "bodies": 1
       },
-      "step_sha256": "e0171b97c14db5d18999bd80fa148c99531d5e92b17e90b898d7ebfbf6f70aaf",
+      "step_sha256": "3c91bcb379cf503b713a96166ca60da1899933c55ce556bf0b9c4be5b4788352",
       "stl_sha256": "b1c8d5b67d3d69ac62c371db044ea09e697498d0ff8f21828a82019d083a5ec3",
       "mass_g_petg_solid": 20.61,
       "mass_g_pp_solid": 14.61,
@@ -75,7 +75,7 @@
         "euler": 2,
         "bodies": 1
       },
-      "step_sha256": "02aa6ca976c941129e66d1db10c5f9d72bb6fcb49c44639bd7d68f9af8342485",
+      "step_sha256": "6eb69f0ed557e9664f4c7bd05f5a5b0c7d54a6828b1953c867010271f16f88de",
       "stl_sha256": "e66e72058c320d220a90b17bd79dbc5f18d478466645340349f3897b158708f9",
       "mass_g_petg_solid": 3.03,
       "mass_g_pp_solid": 2.15,
@@ -101,7 +101,7 @@
         "euler": 2,
         "bodies": 1
       },
-      "step_sha256": "4ae33da7157f8034747e28dfab86802b651fbc44302b09f2313dda1ff03a12e5",
+      "step_sha256": "339876d8242627a2f96d376b15172b46b6e9a44f048f4031ee4133fe14866f04",
       "stl_sha256": "b867e9a8f61f803cf5f7f9120965066760b68cdf4519b2201b2b97cadf3e7647"
     }
   },
@@ -171,9 +171,9 @@
   },
   "hard_fail": [],
   "assemblies": {
-    "carry": "2d52004288d0b4c052dc95c9396607715452a4371e37f65fea6ee35dc3eda07f",
-    "drink": "e71acab985750dc7be87c987053ada21db6ddd43dca13e3239aef630aca1d1cc",
-    "unlocked": "3aa5274c1a27c71c6714125b26f363209b1b4b949941bf2493a8d51027ba2605",
-    "exploded": "9233d88e38c8755b4af10d3cb523c149012064d1ab0dd9cb4c833da349006c27"
+    "carry": "c79535f088c883f89c5b615865ffc305b54da5725609ecc5e8420a6c36ffcc88",
+    "drink": "a558a11031e3e96f63cf96aa3015d914c5c826060b6ee62312ebb903c4f689a9",
+    "unlocked": "88dc7215e1f10a23c30d9bf0a676c03c15a049685c1c041dc28010e679b4f561",
+    "exploded": "a1ba69fbf48379bc3c204bd76b4f8bb321a7fe6ea10f26a2417d9552e39cfbef"
   }
 }
