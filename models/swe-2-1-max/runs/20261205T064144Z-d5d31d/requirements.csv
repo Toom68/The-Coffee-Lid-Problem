@@ -1,0 +1,23 @@
+requirement_id,short_name,statement,priority,metric,case_or_method,evidence_method,status
+R01,carry-spill-sip,liquid must not escape through drinking path in carry state,core,escaped liquid mass through sip path,"carry-upright, slosh-x/y, tilt-hold, tip-over",CFD/analytical/physical,not_run
+R02,carry-spill-vent,vent must equalise pressure without becoming a major leak path,core,escaped liquid mass through vent path,carry/tilt/tip-over,CFD/analytical/physical,not_run
+R03,rim-seal-leak,rim interface must limit leakage under ovality seam and wet compliance variation,core,escaped liquid mass at rim/seal,tilt/tip-over/squeeze,structural+CFD+physical,not_run
+R04,retention,lid must remain attached during carrying and tip-over without crushing cup,core,"retention state, removal/insertion force",mechanical screening and physical test,not_run
+R05,drink-flow,drinking state must provide controllable continuous liquid flow without sudden jetting,core,"flow rate trace, peak flow, user effort",drink 30/45/60 deg,CFD/analytical/physical,not_run
+R06,air-replacement,air ingress must prevent glugging and vacuum-lock while drinking,core,"air ingress continuity, pressure minima, glug events",drink,CFD/analytical/physical,not_run
+R07,state-transition,carry-to-drink transition must be one-handed discoverable and resistant to accidental opening,core,"actuation force/torque, accidental transition cases",mechanical/print/usability review,not_run
+R08,after-sip-drips,after drinking residual liquid must drain rather than drip externally or remain on mouth-contact surfaces,core,external drip mass and retained puddle volume,after-sip,CFD/physical,not_run
+R09,mouth-ergonomics,mouth and nose clearance must be comfortable for left/right-handed use,core,clearance dimensions and handedness symmetry,CAD inspection and physical mockup,not_run
+R10,aroma,drinking geometry should preserve aroma access rather than sealing the nose away,secondary,nose opening/clearance and vapor path qualitative assessment,CAD review/physical,not_run
+R11,steam-pressure,steam and trapped air must have controlled pressure equalisation in carry and drinking states,core,venting path capacity and pressure differential estimate,analytical/CFD/thermal,not_run
+R12,heat-retention,lid should not materially accelerate beverage cooling compared with baseline,secondary,heat-loss estimate or comparative physical measurement,thermal lumped/physical,not_run
+R13,hot-material,material and print orientation must retain function at hot-liquid temperatures,core,temperature-dependent deformation/creep/seal force,thermal/structural/material evidence,not_run
+R14,food-contact,finished printed article must be assessed separately for food-contact suitability with no unsupported safe claim,core,material/process evidence and required physical validation,research/physical,not_run
+R15,cleanability,all liquid paths must be inspectable and washable with no trapped uninspectable volumes,core,"minimum access width, disassembly steps, retained residue volume",CAD review/cleaning physical test,not_run
+R16,clogging-residue,milk foam and residue must not readily clog small critical passages,core,minimum passage dimensions and sensitivity to blockage,CAD/CFD/physical,not_run
+R17,manufacture-a1-mini,parts must fit A1 mini and slice with 0.4 mm nozzle using practical orientation/supports,core,"bed fit, minimum wall, unsupported span, print time/mass",CadQuery/trimesh/Bambu slicing,not_run
+R18,assembly,assembly must be reliable mistake-evident and use listed obtainable non-printed components only,core,"part count, fastener/seal list, assembly force/error modes",CAD/BOM/physical plan,not_run
+R19,repeated-use,mechanism and seal must tolerate repeated operation and print variability,core,cycles/wear assessment and dimensional sensitivity,structural/physical plan,not_run
+R20,mass-cost-endoflife,mass material cost print time and end-of-life trade-offs must be explicit,secondary,"grams, minutes, cost estimate, reuse/disposal classification",slicing/BOM analysis,not_run
+R21,measurement-adaptability,design must remain parameterisable so measured cup data can replace assumptions without redesigning architecture,core,parameter coverage and regeneration success,CAD script test,not_run
+R22,misuse-incomplete-assembly,foreseeable incomplete closure/assembly must be detectable or fail safe,core,visible/tactile state indication and leak behaviour when partially closed,design review/physical plan,not_run

@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "run_id": "20261205T064144Z-d5d31d",
+  "model_slug": "swe-2-1-max",
+  "model_identity": {
+    "selected_model_id": "swe-2-1-max",
+    "resolved_model_id": "swe-2-1-max",
+    "provider": "Devin CLI model service; backend build/provider routing not exposed",
+    "agent_cli": "devin.exe",
+    "agent_cli_version": "3000.11.92 (7f4e64980e22)",
+    "effort": "max (embedded in swe-2-1-max selector; separate effort control not exposed)",
+    "identity_evidence": {
+      "sources": [
+        "system-generated session context states: powered by SWE-2.1 Max",
+        "Devin user configuration agent.model=swe-2-1-max (read-only inspection; process inherits config because no --model argv was present)",
+        "devin models list maps swe-2-1-max to display name SWE-2.1 Max",
+        "sessions.db current-session row exists but has empty model field and backend_type=windsurf, so it is not backend attestation"
+      ],
+      "limits": "No cryptographic/backend attestation is exposed. The exact launch selector was not visible in process argv; inheritance from user config plus runtime identity text is configuration evidence, not proof of backend build."
+    },
+    "verification_level": "configuration_verified"
+  },
+  "started_utc": "2026-12-05T06:41:44Z",
+  "finished_utc": null,
+  "base_commit": "53cc8f921def2d11f21a67dc734871364ab4f7e0",
+  "branch": "runs/swe-2-1-max/20261205T064144Z-d5d31d",
+  "contract_sha256": "0f674079d311f9a6a0aeef5788bce85cf53aeb3d1d94e1256613f003d68c79f8",
+  "reference_cup_sha256": "a692fb376bbfda6dd6302fc3daceda002bad20315f05be8913ed6140a2d99918",
+  "toolchain_manifest_sha256": "26d0293bdd27d836aaad166fac8adfb51ccfdb41c9393ef68375b3b465e8f33c",
+  "design_snapshot_commit": null,
+  "reference_status": "provisional-no-measured-reference",
+  "resource_usage": {
+    "elapsed_seconds": null,
+    "solver_cpu_seconds": null,
+    "local_solver_cpu_seconds": null,
+    "cloud_solver_cpu_seconds": null,
+    "peak_solver_memory_gib": null,
+    "peak_active_delegated_workers": 0,
+    "peak_concurrent_solver_jobs": 0,
+    "tokens_parent_and_children": null,
+    "provider_cost_if_reported": null,
+    "cloud_billed_usage_if_reported": null,
+    "cost_currency": null,
+    "measurement_method": "elapsed wall clock and process/tool logs where available; token/cost unknown"
+  },
+  "execution": {
+    "strategy": "parallel-local-first; cloud only if exact model route can be verified",
+    "coordinator_location": "local Windows Orca workspace mojarra; engineering solvers in WSL2 Ubuntu-24.04",
+    "worker_plan": "planned: requirements/materials research, alternative concepts/printability, fluid/thermal preparation",
+    "hosts": [],
+    "cloud_sessions": [],
+    "artifact_transfers": [],
+    "parallelism_exceptions": []
+  },
+  "delegation": [],
+  "council": {
+    "used": false,
+    "identity_check": null,
+    "snapshot_commit": null,
+    "result_paths": [],
+    "reason_if_skipped": null
+  },
+  "validation": {
+    "cad": "not_run",
+    "mesh": "not_run",
+    "structural": "not_run",
+    "fluid": "not_run",
+    "thermal": "not_run",
+    "slicing": "not_run",
+    "physical_fit": "not_run",
+    "physical_spill": "not_run",
+    "hot_material_performance": "not_run",
+    "food_contact_suitability": "not_run"
+  },
+  "final_status": "in_progress",
+  "ranking_eligible": false,
+  "deviations": [
+    "BENCHMARK_BASE_COMMIT was not present in the environment; origin/main was resolved once to 53cc8f921def2d11f21a67dc734871364ab4f7e0 as instructed.",
+    "origin/main at the pinned commit does not contain benchmark/. The provisional contract/reference inputs were therefore copied read-only from organiser branch origin/setup/benchmark-protocol at 23b892df3de046a3ba042d1912af9c1de8555b1e into evidence/shared-inputs/ solely for traceability. Shared files were not edited. This means cohort alignment is not guaranteed.",
+    "No measured McCafé cup or stock-lid geometry was supplied; all fit and comparative baseline results must remain provisional/unranked."
+  ],
+  "blocking_unknowns": [
+    "actual market/packaging revision, rim profile, cup volume, seam/ovality and wet/hot compliance",
+    "stock lid geometry, mass, material and measured baseline performance",
+    "frozen absolute pass thresholds"
+  ],
+  "artifact_manifest": "artifacts.json",
+  "pull_request_url": null
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "protocol_version": "1.1-draft",
+  "readiness": "provisional-reference-inputs-needed",
+  "objective": "Reinvent the whole lid for an unchanged McCafe medium hot paper cup, addressing the full set of practical lid problems and reporting every unresolved trade-off.",
+  "target": {
+    "brand": "McCafe",
+    "cup": "medium hot paper cup",
+    "market": "Australia",
+    "market_status": "assumption-to-confirm-with-physical-sample",
+    "modify_cup": false,
+    "reference_file": "benchmark/reference-cup.json"
+  },
+  "printer": {
+    "model": "Bambu Lab A1 mini",
+    "nozzle_mm": 0.4,
+    "filament_diameter_mm": 1.75,
+    "build_volume_mm": [180, 180, 180],
+    "reference_layer_height_mm": 0.2,
+    "reference_plate": "Textured PEI Plate",
+    "calibration_material": "Generic PLA",
+    "functional_material": null,
+    "functional_material_status": "must-be-justified-for-the-printed-part-at-temperature"
+  },
+  "model_policy": {
+    "engineering_models_per_run": 1,
+    "delegates_and_council_staff": "same-exact-selected-model-and-same-resolved-identity-where-exposed",
+    "model_fallback_allowed": false,
+    "competitor_design_access": "forbidden-before-submission-freeze",
+    "identity_evidence_levels": ["unverified", "configuration_verified", "resolved_identity_verified", "backend_attested"],
+    "backend_attestation_required_for_claiming_backend_attested_identity": true
+  },
+  "default_run_limits": {
+    "status": "project-defaults-operator-may-change-before-a-cohort-starts",
+    "elapsed_minutes": 180,
+    "parallel_delegation_encouraged": true,
+    "concurrent_normal_delegated_workers": 3,
+    "worker_limit_scope": "all active descendants across local and cloud locations; council active workers share this allowance",
+    "worker_may_delegate": true,
+    "max_delegation_depth_below_parent": 2,
+    "subdelegation_requires_coordinator_allocated_slots": true,
+    "concurrent_heavy_solver_jobs": 2,
+    "solver_cpu_threads": 2,
+    "solver_memory_target_gib": 4,
+    "local_aggregate_solver_memory_target_gib": 4,
+    "cloud": {
+      "allowed": true,
+      "preferred_strategy": "mixed-local-and-Devin-Cloud-when-compatible-and-useful",
+      "same_model_rule_applies": true,
+      "max_concurrent_cloud_workers": 2,
+      "max_cloud_sessions_created_per_run": 3,
+      "shares_global_worker_and_elapsed_limits": true,
+      "setup_in_session_environment_allowed": true,
+      "account_scope": "existing authorised account and entitlements; no plan changes or credit purchases",
+      "settle_own_sessions_and_verify_stopped_or_completed_using_documented_controls": true
+    },
+    "scratch_storage_gib": 10,
+    "max_tracked_file_mib": 20,
+    "max_tracked_submission_mib": 100,
+    "council": {
+      "optional": true,
+      "participants": 2,
+      "concurrency": 2,
+      "shares_global_worker_allowance": true,
+      "rounds": 1,
+      "require_memory_preflight": true,
+      "manual_supervision_preferred": true,
+      "reserved_minutes_within_total": 30
+    }
+  },
+  "test_protocol": {
+    "status": "proposed-screening-matrix-not-a-certified-standard",
+    "freeze_before_design_selection": true,
+    "temperatures_c": [22, 60, 75, 90],
+    "temperature_basis": "benchmark screening assumptions; not measured McCafe serving temperatures",
+    "fill_fractions": [0.5, 0.8, 0.95],
+    "fill_fraction_basis": "measured usable internal cup capacity below the agreed reference fill plane",
+    "gravity_m_s2": [0, 0, -9.81],
+    "screening_print_dimensional_error_mm": [-0.2, 0, 0.2],
+    "print_error_basis": "provisional screening envelope, not a measured A1 mini capability",
+    "core_cases": [
+      {"id": "carry-upright", "duration_s": 30, "tilt_deg": 0, "state": "declared-carry-state", "measure": "liquid mass leaving sip, vent, seal and other paths separately"},
+      {"id": "carry-slosh-x", "duration_s": 10, "state": "declared-carry-state", "acceleration": "ax=1.5*min(t/0.5,1)*sin(2*pi*2*t) m/s^2; ay=az=0; gravity separate", "measure": "escaped liquid mass, peak escape rate, retention and pressure"},
+      {"id": "carry-slosh-y", "duration_s": 10, "state": "declared-carry-state", "acceleration": "ay=1.5*min(t/0.5,1)*sin(2*pi*2*t) m/s^2; ax=az=0; gravity separate", "measure": "escaped liquid mass, peak escape rate, retention and pressure"},
+      {"id": "tilt-hold", "duration_s": 10, "tilt_deg": 45, "state": "declared-carry-state", "measure": "leakage and whether vent or seal becomes a leak path"},
+      {"id": "tip-over", "duration_s": 10, "tilt_deg": 90, "state": "declared-carry-state", "measure": "escaped liquid mass and lid retention"},
+      {"id": "drink", "tilt_angles_deg": [30, 45, 60], "ramp_s": 2, "hold_s": 5, "state": "declared-drinking-state", "measure": "liquid flow trace, air ingress, pressure, effort, glugging and jetting; no lip-sealed suction unless explicitly modelled"},
+      {"id": "after-sip", "return_to_upright_s": 1, "hold_s": 5, "state": "actual-after-drinking-state", "measure": "external drips, retained puddles, residual liquid and drainage"},
+      {"id": "thermal-hold", "liquid_temperature_c": 90, "duration_min": 30, "measure": "temperature-dependent deformation, creep/seal retention and contact temperatures"}
+    ],
+    "additional_required_assessments": [
+      "cup rim/seam/tolerance and wet-paper compliance",
+      "attachment, retention, removal and actuation forces",
+      "pressure equalisation during drinking, squeezing and heating",
+      "blocked or contaminated flow paths, foam and milk residues",
+      "cleanability, assembly, accessibility and normal use errors",
+      "manufacturing defects, layer orientation and repeated use",
+      "material mass, printing time, cost assumptions and end-of-life trade-offs"
+    ],
+    "absolute_pass_thresholds": null,
+    "pass_threshold_status": "operator-to-freeze-before-ranking; record raw measurements and baseline differences meanwhile",
+    "convergence_targets": {
+      "last_two_refinements_relative_metric_change_percent": 5,
+      "liquid_mass_balance_error_percent_of_initial_mass": 0.5,
+      "status": "numerical screening quality targets, not physical validation"
+    }
+  },
+  "ranking": {
+    "automatic_self_awarded_overall_score": false,
+    "eligible_only_when": [
+      "all compared runs used the same pinned starting commit and frozen contract/reference-input hashes",
+      "reference cup geometry, baseline lid and acceptance thresholds were locked before design selection",
+      "identity, resource usage, deviations and uncertainty are disclosed",
+      "an independent evaluator reviews the evidence"
+    ],
+    "missing_reference_inputs": "continue useful provisional work; report unranked and leave physical-fit/hot-use claims unverified"
+  }
+}
