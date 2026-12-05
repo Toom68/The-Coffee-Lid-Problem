@@ -20,13 +20,13 @@ Draft checkpoint for a single-model coffee-lid engineering run. The run is curre
 
 ## Current evidence state
 
-This PR is a checkpoint draft while CAD, screening, analysis and review evidence are being generated. See the run README, `run.json`, `requirements.csv`, `decisions.md`, and `report.md` as the run matures.
+Checkpoint `0c832a44bdfe73d27bb32d39af6235b16ed08ea4` contains reproducible parametric CAD, watertight mesh validation, first-order fluid/thermal evidence, a Gmsh/CalculiX latch screen, official Bambu A1-mini sliced-project generation, worker reports, a 22-row results matrix and a candid provisional report. The candidate is a printable architecture concept only. The rim-latch structural screen is currently a fail/risk result, the cup is unmeasured, exact hot/food-contact materials are unresolved, and no physical test exists.
 
 #### Test plan
 
-- [ ] Parameterised CAD exports reproduce successfully
-- [ ] Geometry/mesh integrity checks complete
-- [ ] First-order fluid/thermal/structural screening evidence committed
-- [ ] A1 mini slicing inspection committed
+- [x] Parameterised CAD exports reproduce successfully
+- [x] Geometry/mesh integrity checks complete
+- [x] First-order fluid/thermal/structural screening evidence committed
+- [x] A1 mini slicing inspection committed
 - [ ] Independent same-model review or documented limitation committed
-- [ ] Candid final report and artifact manifest committed
+- [x] Candid provisional report and artifact manifest committed
