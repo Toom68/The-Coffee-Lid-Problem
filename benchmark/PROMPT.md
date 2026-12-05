@@ -72,7 +72,9 @@ evidence. Platform-internal mandatory safety mechanisms are distinct from
 engineering collaborators; do not claim visibility into hidden routing.
 
 The operator authorises same-model delegation and the bounded review described
-below through this prompt. Use the existing account and permission posture.
+below through this prompt, including simultaneous local and Devin Cloud
+workers. **Actively use parallel delegation for independent work.** Use the
+existing account and permission posture.
 Do not change global accounts, model defaults, permissions, subscriptions or
 installed shared tools. Honour higher-priority runtime instructions and actual
 approval gates. An unavailable feature is a limitation to report, not a reason
@@ -120,11 +122,17 @@ do not describe shared-filesystem separation as enforced access control.
 Copy `benchmark/templates/run.json` into your directory and populate it as you
 work. Record start time and all resource limits. The contract's default elapsed
 budget includes research, delegation, reviews, CAD and compute. Report missing
-token/cost measurements as unknown, not zero. Keep one heavy solver job running
-at a time and begin with two solver threads. Inspect current memory before
-expensive work; the host has about 16 GiB RAM and WSL was configured with about
+token/cost measurements as unknown, not zero. The current default permits three
+active delegated workers across local/cloud locations and two heavy solver
+jobs in total, with two threads per solver initially. Keep the combined peak
+memory of local solver jobs within the 4 GiB local target and actual available
+headroom; a 4 GiB per-job target is not permission to run two 4 GiB jobs in an
+8 GiB WSL instance. Cloud hosts have their own measured capacity. Inspect
+current memory before expensive work; the host has about 16 GiB RAM and WSL was configured with about
 8 GiB when installed. Actual availability matters more than those historical
-figures. Never close another session to obtain more memory.
+figures. Reduce or stagger memory-heavy jobs when necessary while continuing
+lightweight research, analysis and review in parallel. Count other active work
+on the host when scheduling; never close another session to obtain more memory.
 
 ## 4. Resolve the real cup and baseline without inventing measurements
 
@@ -204,7 +212,10 @@ state what remains unresolved.
 ## 6. Use the installed engineering tools
 
 Run Linux engineering tools through the installed launcher. In PowerShell at
-the repository root, these commands illustrate the supported entry points:
+the local Windows repository root, these commands illustrate the supported
+entry points. Cloud Linux workers use their own compatible environment as
+described in `benchmark/HYBRID_EXECUTION.md`; Windows/WSL paths are not portable
+to a cloud VM:
 
 ```powershell
 .\engineering.ps1 python "$runRoot/scripts/build_cad.py"
@@ -229,7 +240,10 @@ Explicitly select `Ubuntu-24.04`; the default WSL distribution may be Docker
 Desktop. Relative paths are interpreted in the inherited Linux working
 directory. Convert absolute Windows paths with `wslpath` when needed. Do not
 install a second toolchain or modify shared environments to fix a run-local
-problem. Diagnose a genuine shared fault separately and report it to the
+problem on the local host. A cloud worker may provision its own session-local
+equivalent from the committed installers/lockfile and verify it; that does not
+authorise changing the shared local environment. Diagnose a genuine shared
+fault separately and report it to the
 organiser. The installation smoke tests validate tools, not your lid.
 
 **CAD:** Use parameterised CadQuery source as the authoritative design. Keep
@@ -346,7 +360,48 @@ physical test plan using the real cup, reference lid, printed candidate,
 defined measurements and acceptance rules. Begin fit/leak trials with cool
 liquid; any hot testing belongs to the operator's controlled physical process.
 
-## 8. Delegate bounded tasks with accountable ownership
+## 8. Actively organise a parallel local/cloud engineering team
+
+Parallel delegation is the preferred working method, not an optional flourish.
+At the start, make a short task/dependency plan and identify independent work.
+When compatible runtimes and resources are available, start at least two
+independent specialists early and aim to keep two or three useful worker tracks
+moving. Do not finish independent tasks one at a time merely out of habit.
+Keep the parent responsible for architecture, decisions, integration and the
+evidence chain while workers do focused work concurrently.
+
+A practical initial split is reference/requirements/material research,
+alternative CAD/printability investigation, and fluid/thermal case preparation.
+These can begin together; a fluid worker must wait for the identified geometry
+checkpoint before claiming to test that geometry. Later, run independent
+analysis cases and reviews concurrently where dependencies and resources allow.
+Give alternative concepts separate owned paths/worktrees rather than letting
+two agents edit the same candidate. Integrate and freeze a version before
+workers evaluate it.
+
+Use a **hybrid local/Devin Cloud team** when it is compatible and useful. Local
+workers can use the installed CAD tools, inspect geometry and perform final
+Windows Bambu Studio slicing. Cloud workers can research, develop separate
+concepts, prepare analysis or run reproducible Linux simulations while local
+work continues. Choose placement by tool access, memory, task dependencies and
+data transfer, not by the role name alone. The same model restriction applies
+everywhere. See `benchmark/HYBRID_EXECUTION.md` for verified CLI entry points,
+cloud setup, artifact return and lifecycle requirements.
+
+Maintain one coordinator-owned allocation/dependency record and timeline. The
+global worker allowance includes every active descendant on every host; cloud
+workers and nested workers do not create extra allowances. The current default
+is three active children, including at most two cloud workers. A worker may
+subdelegate within an explicitly allocated spare slot and the two-level depth
+limit. If its runtime cannot nest, the parent can dispatch a sibling instead.
+All work shares the original run's clock and resource/account limits.
+
+If model availability, permissions, memory, a genuine dependency or cloud
+access prevents parallel/hybrid work, state the specific limitation and use
+the compatible resources that remain. Do not fabricate worker activity or
+overlap. Include actual placements, start/finish times and peak concurrency in
+the run record. Routine same-model local/cloud delegation within this scope
+is already authorised; do not repeatedly ask the user whether to delegate.
 
 Use the installed `orchestration` skill for supervised Orca workers and
 `orca-cli` for worktree/runtime operations. Resolve the Orca executable once
@@ -359,8 +414,19 @@ Useful roles include requirements/materials researcher, CAD/printability
 engineer, fluid/thermal analyst, and an independent failure reviewer. These
 are responsibilities for your model, not permission to select different
 models. Use at most the contract's concurrent normal-worker allowance.
-Prefer small, inspectable tasks with clear outputs. Workers must not delegate
-recursively or change the common experiment.
+Prefer small, inspectable tasks with clear outputs. Subdelegation must use the
+coordinator's assigned slots, model, depth and ownership boundaries; workers
+must not change the common experiment or start an unbounded tree.
+
+For local Devin work, prefer **background `subagent_general` workers**, including
+research tasks. Its documented parent-model inheritance is acceptable
+configuration evidence. Avoid `subagent_explore` and unpinned custom profiles
+whose routing can differ. Supply the full brief and existing tool approvals;
+permission denials need the documented parent/foreground workflow. Record
+configured inheritance without claiming unexposed backend telemetry. Consult
+the current [subagent documentation](https://docs.devin.ai/cli/subagents) and
+installed tools. Do not use mixed-model Fusion or model-changing adaptive
+routing for this experiment.
 
 Every worker brief must contain: the exact model constraint; task and parent
 run IDs; pinned base/design commit; relevant shared-input hashes; target and
@@ -426,7 +492,8 @@ documented lifecycle. A timeout does not prove process death.
 
 Use the installed `council` skill if identity, memory and remaining budget
 permit it. The authorised scope is one bounded review of a frozen candidate:
-two participant seats, one discussion round, concurrency one. Seat duties are
+two participant seats, one discussion round, concurrency two when resources
+permit. Independent reviewer work should overlap. Seat duties are
 (1) fluid behaviour, thermal/pressure assumptions and adversarial use;
 (2) fit, materials, manufacturing, usability and evidence integrity. All staff
 and seats must use the parent's exact model. Your parent may supervise manually
@@ -450,6 +517,15 @@ selectors rather than inventing mappings, and disclose any resulting setting
 limitation. Do not request a separate engineering model through an approval
 mode or provider profile. Require the memory check to fit; otherwise skip the
 council and use bounded sequential same-model review if available.
+
+Council participants and staff share the global active-worker pool with the
+other local/cloud tasks. Reserve their slots and account for retained idle
+sessions in the memory preflight. If concurrent reviewer sessions do not fit,
+reduce review concurrency before launch and record why; keep independent
+lightweight work moving where possible. The council runtime's documented
+placement capabilities are separate from ordinary Devin Cloud delegation:
+do not invent cloud council flags. Respect its frozen review target while
+doing any concurrent parent work.
 
 Fit all phase deadlines and startup/grace allowances inside the remaining
 review allocation and total run budget. Set the council-wide `deadlines.runMs`

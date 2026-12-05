@@ -14,6 +14,10 @@ Give every model the same [master engineering prompt](benchmark/PROMPT.md).
 It covers the design brief, constraints, installed tools, verification,
 same-model delegation and council review, artifacts, branches and commits.
 The [experiment protocol](benchmark/PROTOCOL.md) explains setup and integration.
+Parallel same-model teams are encouraged, including a mixture of local and
+Devin Cloud workers. The [hybrid execution guide](benchmark/HYBRID_EXECUTION.md)
+covers model selection, remote tool setup, owned branches, artifact return and
+cloud session lifecycle.
 
 Each run develops on `runs/<model-slug>/<run-id>` and submits a draft PR.
 After organiser review, its files are archived on `main` under

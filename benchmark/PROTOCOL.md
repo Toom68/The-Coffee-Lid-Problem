@@ -59,8 +59,11 @@ disclose assumptions and cannot claim verified fit or a ranked win. The
 organiser can later lock the measured reference and start a new cohort.
 
 Default run limits are proposed common limits, not observed model usage: 180
-minutes elapsed, one ordinary delegated worker at a time, one heavy solver job,
-two solver threads and a 4 GiB solver memory target. Council time is included
+minutes elapsed, three active delegated workers across local/cloud locations,
+up to two compatible Devin Cloud workers, two heavy solver jobs across the run,
+and two threads per solver. Keep local solver memory within a combined 4 GiB
+target and actual available headroom; remote hosts need their own checks.
+Useful simultaneous delegation is explicitly encouraged. Council time is included
 in the total. Set suitable common limits before a cohort starts. Record actual
 CPU/memory/elapsed usage and token/cost usage where available; unknown does not
 mean free. Never treat a prompt's cooperative limit as an enforced sandbox.
@@ -73,8 +76,10 @@ an incomplete or mixed-protocol group into a numerical leaderboard.
 ## Start each model in a clean Orca workspace
 
 Choose the model in the CLI or host. The prompt itself does not contain a
-provider-specific model name. Use the same host, available tools, account
-constraints and permissions policy across the cohort where possible.
+provider-specific model name. Give every participant the same permitted
+local/cloud resource policy, tool versions, account constraints and permissions
+policy where possible. Record actual execution locations and hardware; remote
+compute is not automatically equivalent to the local host.
 
 Resolve the Orca CLI with the installed `orca-cli` skill. A setup operator can
 create a clean independent workspace from the shared ref without launching a
@@ -111,8 +116,18 @@ report that limitation rather than claim verified same-model delegation.
 
 ## Delegate without changing the experiment
 
-The master prompt authorises bounded same-model workers, with no recursive
-delegation. The runtime's actual model selection support must be checked:
+The master prompt encourages simultaneous same-model workers, including a
+mixed local/Devin Cloud team. Start independent tracks early and overlap useful
+work; use dependencies and owned paths to determine what must wait. Nested
+delegation is allowed within coordinator-allocated slots and depth two, with
+every descendant counting against the same global allowance. A runtime that
+cannot nest can use coordinator-dispatched siblings instead.
+
+Prefer Devin's documented background `subagent_general` profile for local
+same-model work. Check the [hybrid execution guide](HYBRID_EXECUTION.md) for
+cloud launch, environment preparation, artifact return and session cleanup.
+Do not choose router-selected exploration profiles or mixed-model Fusion for
+this single-model experiment. The runtime's actual model selection support must be checked:
 Devin's own `--model` option and the council's argv launch lane are distinct
 from `orca orchestration worker-start --model`. The installed Orca help does
 not promise that worker selector for Devin. A passed flag is not proof of a
@@ -123,10 +138,12 @@ paths and evidence requirements. File ownership is explicit. Separate editing
 worktrees and inspection of returned commits prevent competing writes, while
 runtime messages and completion receipts maintain task accountability.
 
-The optional council is two seats, one round, concurrency one, all on the
+The optional council is two seats, one round, concurrency two when resources fit, all on the
 parent model, with all staff explicitly configured. The parent may supervise
 manually. A memory preflight must consider idle retained sessions as well as
-active reviewers. The parent is pre-authorised to map the two specified review
+active reviewers, and active council agents share the run's global worker
+allowance. Reduce concurrency only for a concrete resource/capability limit
+and record the reason. The parent is pre-authorised to map the two specified review
 duties to the proposed perspectives and approve the exact matching roster.
 The actual council approval/hash mechanism remains required. If the installed
 skill/runtime requires an additional real human gate, honour it and disclose
