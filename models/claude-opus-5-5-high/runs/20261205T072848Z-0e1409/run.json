@@ -177,6 +177,6 @@
     "paper bead stiffness wet/hot"
   ],
   "artifact_manifest": "artifacts.json",
-  "pull_request_url": null,
+  "pull_request_url": "https://github.com/Toom68/The-Coffee-Lid-Problem/pull/4",
   "design_revision": "v2.0 (design/params.py sha256 88d32ca65369152451acf9df75121bb85469205c73fd174ef6e421eac50e8217)"
 }

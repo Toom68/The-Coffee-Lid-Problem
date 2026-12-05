@@ -1,7 +1,7 @@
 {
  "run_id": "20261205T072848Z-0e1409",
  "n_files": 412,
- "total_bytes": 48782203,
+ "total_bytes": 48783002,
  "largest_file_bytes": 5002746,
  "omitted": {
   "scratch/": "git-ignored: OpenFOAM time directories, CalculiX .frd/meshes, superseded v1 slices (scratch/slicing_v1), logs. Regenerate with scripts/reproduce.sh full (CFD/FEA) and scripts/slice_all.ps1."
@@ -2055,14 +2055,14 @@
   },
   {
    "path": "review/submission-pr.md",
-   "bytes": 4255,
-   "sha256": "0370f8c194438754005816526d0ee5131a5d842e85cae724f37297f3862eac8c",
+   "bytes": 4820,
+   "sha256": "1f70c86e69884b135471d72a6e229959fb84c64a3a99f1b0d4a1ebea61e39a2a",
    "purpose": "worker briefs, worker reports, review"
   },
   {
    "path": "run.json",
-   "bytes": 10046,
-   "sha256": "da87d69760b894d49fdf1446f8d5e2e986ccb4f9049a7328a7c37501f18312ff",
+   "bytes": 10280,
+   "sha256": "825bcfe94079e5f3fbc9559a89c11e408eea4aa787a5e6b3e264601e11db65fe",
    "purpose": "run record / documentation"
   },
   {
