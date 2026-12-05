@@ -46,13 +46,21 @@
   "execution": {
     "strategy": "parallel-local-first; cloud only if exact model route can be verified",
     "coordinator_location": "local Windows Orca workspace mojarra; engineering solvers in WSL2 Ubuntu-24.04",
-    "worker_plan": "planned: requirements/materials research, alternative concepts/printability, fluid/thermal preparation",
+    "worker_plan": "active: requirements/materials research, architecture screening complete, fluid/thermal preparation active",
     "hosts": [],
     "cloud_sessions": [],
     "artifact_transfers": [],
     "parallelism_exceptions": []
   },
-  "delegation": [],
+  "delegation": [
+    {
+      "task": "architecture-printability-scan",
+      "route": "background subagent_general",
+      "identity_evidence": "configuration/inheritance only; backend not exposed",
+      "status": "completed",
+      "report": "review/workers/architecture-scan-report.md"
+    }
+  ],
   "council": {
     "used": false,
     "identity_check": null,
@@ -61,8 +69,8 @@
     "reason_if_skipped": null
   },
   "validation": {
-    "cad": "not_run",
-    "mesh": "not_run",
+    "cad": "pass",
+    "mesh": "pass",
     "structural": "not_run",
     "fluid": "not_run",
     "thermal": "not_run",
@@ -77,7 +85,7 @@
   "deviations": [
     "BENCHMARK_BASE_COMMIT was not present in the environment; origin/main was resolved once to 53cc8f921def2d11f21a67dc734871364ab4f7e0 as instructed.",
     "origin/main at the pinned commit does not contain benchmark/. The provisional contract/reference inputs were therefore copied read-only from organiser branch origin/setup/benchmark-protocol at 23b892df3de046a3ba042d1912af9c1de8555b1e into evidence/shared-inputs/ solely for traceability. Shared files were not edited. This means cohort alignment is not guaranteed.",
-    "No measured McCafé cup or stock-lid geometry was supplied; all fit and comparative baseline results must remain provisional/unranked."
+    "No measured McCaf\u00e9 cup or stock-lid geometry was supplied; all fit and comparative baseline results must remain provisional/unranked."
   ],
   "blocking_unknowns": [
     "actual market/packaging revision, rim profile, cup volume, seam/ovality and wet/hot compliance",

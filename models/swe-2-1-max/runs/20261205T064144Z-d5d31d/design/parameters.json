@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "parameter_status": "provisional-assumed-not-measured",
+  "units": "mm unless otherwise stated",
+  "coordinate_system": "z upward; z=0 at assumed rolled-rim top plane; cup interior extends negative z; x positive is drinking/front side",
+  "cup": {
+    "rim_outer_radius": 45.0,
+    "rim_inner_opening_radius": 41.0,
+    "rolled_rim_height": 4.0,
+    "neck_radius_8mm_below_rim": 43.0,
+    "cup_height": 110.0,
+    "bottom_inner_radius": 29.0,
+    "wall_thickness": 0.5,
+    "reference_fill_depth_below_rim": 15.0,
+    "assumed_usable_volume_ml": 350.0
+  },
+  "rim_interface": {
+    "body_outer_radius": 48.0,
+    "skirt_inner_radius": 45.35,
+    "skirt_thickness": 2.2,
+    "skirt_depth_below_rim": 6.0,
+    "snap_bead_height": 0.65,
+    "snap_bead_radial_interference": 0.55,
+    "flex_slot_count": 12,
+    "flex_slot_width": 0.9,
+    "seal_insert_outer_radius": 45.15,
+    "seal_insert_inner_radius": 40.4,
+    "seal_insert_thickness": 0.9,
+    "seal_insert_lip_height": 0.7
+  },
+  "valve": {
+    "type": "rotary_planar_twinport_v01",
+    "deck_top_z": 4.0,
+    "gasket_radius": 34.0,
+    "gasket_thickness": 1.0,
+    "gasket_lip_height": 0.55,
+    "gasket_lip_width": 1.35,
+    "design_compression": 0.25,
+    "dial_radius": 37.0,
+    "dial_bottom_z": 5.2,
+    "dial_thickness": 4.2,
+    "pilot_hub_radius": 5.0,
+    "pilot_socket_clearance_radius": 5.25,
+    "pilot_hub_bottom_z": 1.1,
+    "port_radius_from_axis": 25.0,
+    "liquid_slot_radial_width": 8.0,
+    "liquid_slot_tangential_width": 12.0,
+    "vent_hole_radius": 3.0,
+    "closed_rotation_deg": 45.0,
+    "drinking_trough_width": 14.0,
+    "drinking_trough_depth": 2.2,
+    "drinking_trough_start_radius": 20.0,
+    "vent_tower_inner_radius": 2.4,
+    "vent_tower_outer_radius": 4.2,
+    "vent_tower_height_above_deck": 8.0,
+    "vent_tower_x": -42.5
+  },
+  "materials": {
+    "structural_parts": "PETG prototype assumption; hot-use suitability not established",
+    "seals": "95A TPU prototype assumption; hot-use and food-contact suitability not established",
+    "commercial_components": []
+  },
+  "manufacturing": {
+    "printer": "Bambu Lab A1 mini",
+    "nozzle_mm": 0.4,
+    "layer_height_mm": 0.2,
+    "nominal_wall_mm": 1.2,
+    "minimum_feature_target_mm": 0.8,
+    "export_linear_tolerance_mm": 0.05,
+    "export_angular_tolerance_deg": 0.5
+  }
+}

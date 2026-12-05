@@ -1,0 +1,7 @@
+/home/tomy/.local/share/coffee-lid/miniforge3/envs/coffee-lid/lib/python3.12/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+ {
+  "status": "ok",
+  "output_dir": "/mnt/c/Users/tomy/orca/workspaces/coffee-lid-problem/mojarra/models/swe-2-1-max/runs/20261205T064144Z-d5d31d/exports/candidate-v01",
+  "parts": 6,
+  "manifest": "/mnt/c/Users/tomy/orca/workspaces/coffee-lid-problem/mojarra/models/swe-2-1-max/runs/20261205T064144Z-d5d31d/exports/candidate-v01/geometry-manifest.json"
+}

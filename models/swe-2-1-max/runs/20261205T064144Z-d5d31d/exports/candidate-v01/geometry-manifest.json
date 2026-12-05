@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "candidate_id": "rotary-planar-twinport-v01",
+  "parameter_file_sha256": "0e58f4ab40426da30fdd0407103ae66d3c16049a937f3cab7be5ac46ee259964",
+  "coordinate_system": "z upward; z=0 at assumed rolled-rim top plane; cup interior extends negative z; x positive is drinking/front side",
+  "parameter_status": "provisional-assumed-not-measured",
+  "export_tolerances": {
+    "linear_mm": 0.05,
+    "angular_rad": 0.008726646259971648
+  },
+  "parts": [
+    {
+      "name": "lid_body",
+      "solid_count": 1,
+      "volume_mm3": 36957.72315037944,
+      "bbox_mm": {
+        "x": [
+          -48.000114331487126,
+          48.000114331487126
+        ],
+        "y": [
+          -48.000114331487126,
+          48.000114331487126
+        ],
+        "z": [
+          -6.000114331487122,
+          13.10001152314872
+        ]
+      },
+      "step": {
+        "path": "lid_body.step",
+        "sha256": "836609a5b36466b4d5091346d9349550074ed33174be94d343ae00557f0df6f3",
+        "size_bytes": 248741
+      },
+      "stl": {
+        "path": "lid_body.stl",
+        "sha256": "38933500db56065e27a54f2138f7d4a54fcdd8f573fd1aebea6fcb169f6c13f7",
+        "size_bytes": 3247884
+      }
+    },
+    {
+      "name": "valve_gasket_tpu",
+      "solid_count": 1,
+      "volume_mm3": 3466.652281096699,
+      "bbox_mm": {
+        "x": [
+          -34.000081013970046,
+          34.000081013970046
+        ],
+        "y": [
+          -34.000081013970046,
+          34.000081013970046
+        ],
+        "z": [
+          3.999918986029953,
+          5.550010452228524
+        ]
+      },
+      "step": {
+        "path": "valve_gasket_tpu.step",
+        "sha256": "68d1a36cb1ae4f5144341c7414c0d7643f0ba2075a89cb6f05514f5627df6538",
+        "size_bytes": 46948
+      },
+      "stl": {
+        "path": "valve_gasket_tpu.stl",
+        "sha256": "3be1081c4883cb37725cd3bbde586c98bf4fe945291c5000daf296c87c1fed3b",
+        "size_bytes": 1154084
+      }
+    },
+    {
+      "name": "rotary_dial",
+      "solid_count": 1,
+      "volume_mm3": 17516.5786160367,
+      "bbox_mm": {
+        "x": [
+          -37.000082501546004,
+          37.00010520087543
+        ],
+        "y": [
+          -37.00010520087543,
+          41.00000010000046
+        ],
+        "z": [
+          1.0999880167140823,
+          9.40010520087543
+        ]
+      },
+      "step": {
+        "path": "rotary_dial.step",
+        "sha256": "60c94c885b68b9c7c3284df6a51fbe9c5bd4ae425bf84ba36fdeb5ddfc980298",
+        "size_bytes": 184237
+      },
+      "stl": {
+        "path": "rotary_dial.stl",
+        "sha256": "e0d0f846212a9a938194940a4c2e7bce6e9b8f8fa4c835145057aee5b69c1209",
+        "size_bytes": 1134284
+      }
+    },
+    {
+      "name": "rim_seal_insert_tpu",
+      "solid_count": 1,
+      "volume_mm3": 1288.081655004779,
+      "bbox_mm": {
+        "x": [
+          -45.15010754899258,
+          45.15010754899258
+        ],
+        "y": [
+          -45.15010754899258,
+          45.15010754899258
+        ],
+        "z": [
+          -1.4500962448349966,
+          0.00010754899257757862
+        ]
+      },
+      "step": {
+        "path": "rim_seal_insert_tpu.step",
+        "sha256": "4528300627c4b1135cdbd17192a8e5c3ee963d2bfb483c5b2654e821aa86878d",
+        "size_bytes": 19735
+      },
+      "stl": {
+        "path": "rim_seal_insert_tpu.stl",
+        "sha256": "d781362fcb9cc163c297ae3c21ab03e6f731dab818ddfd6b68ef6891c147cd3c",
+        "size_bytes": 1152084
+      }
+    },
+    {
+      "name": "rim_fit_gauge",
+      "solid_count": 1,
+      "volume_mm3": 10384.740673305854,
+      "bbox_mm": {
+        "x": [
+          -61.200000100000736,
+          61.2000001000005
+        ],
+        "y": [
+          -52.200124196303044,
+          52.20012419630306
+        ],
+        "z": [
+          -4.000124196303053,
+          0.00012419630305370222
+        ]
+      },
+      "step": {
+        "path": "rim_fit_gauge.step",
+        "sha256": "77e0b5a409dde9a96164d5fdfacd905a08e75a6603e27c18fe894809666642b1",
+        "size_bytes": 35414
+      },
+      "stl": {
+        "path": "rim_fit_gauge.stl",
+        "sha256": "4b4fc5f7a6e5d97b84251bf7ea05bf2315afe53d2024116d60596946104692cc",
+        "size_bytes": 534884
+      }
+    },
+    {
+      "name": "reference_cup_placeholder_not_measured",
+      "solid_count": 1,
+      "volume_mm3": 442946.740431931,
+      "bbox_mm": {
+        "x": [
+          -45.0,
+          45.0
+        ],
+        "y": [
+          -45.0,
+          45.0000001
+        ],
+        "z": [
+          -110.0,
+          1e-07
+        ]
+      },
+      "step": {
+        "path": "reference_cup_placeholder_not_measured.step",
+        "sha256": "c69a080e918aa0858d02f484d876173564aa37c289d0fcda0336550e44eab5ba",
+        "size_bytes": 13384
+      },
+      "stl": null
+    }
+  ],
+  "print_oriented_stl": [
+    {
+      "part": "lid_body",
+      "path": "print-oriented/lid_body.stl",
+      "sha256": "bbb08b74fd8a84385c25f95e21cb54e97b49d32c6281da245e342895fc265449",
+      "size_bytes": 3247884,
+      "orientation_note": "rotary_dial is flipped so the original top surface is on the bed and the hub points upward; other parts keep assembly orientation and are z-shifted to the bed"
+    },
+    {
+      "part": "valve_gasket_tpu",
+      "path": "print-oriented/valve_gasket_tpu.stl",
+      "sha256": "8355834ac10e13dac61a2e5b15b08154362714a9cd65a46112232e3ad1bf8df1",
+      "size_bytes": 1154084,
+      "orientation_note": "rotary_dial is flipped so the original top surface is on the bed and the hub points upward; other parts keep assembly orientation and are z-shifted to the bed"
+    },
+    {
+      "part": "rotary_dial",
+      "path": "print-oriented/rotary_dial.stl",
+      "sha256": "992644b00ca04752a2e909c036af5e7f1e451de70e9dff91f0371215242b4a2b",
+      "size_bytes": 1134284,
+      "orientation_note": "rotary_dial is flipped so the original top surface is on the bed and the hub points upward; other parts keep assembly orientation and are z-shifted to the bed"
+    },
+    {
+      "part": "rim_seal_insert_tpu",
+      "path": "print-oriented/rim_seal_insert_tpu.stl",
+      "sha256": "eefdb48a5bdf2bbd1c40463533829d5271c0831802aeaaa00245c2c1963a5af8",
+      "size_bytes": 1152084,
+      "orientation_note": "rotary_dial is flipped so the original top surface is on the bed and the hub points upward; other parts keep assembly orientation and are z-shifted to the bed"
+    }
+  ],
+  "assemblies": [
+    {
+      "path": "assembly_open.step",
+      "sha256": "2fa537c445d460cbd4cb578ebc7e32a44e50c2487fa8d93a1ae9738ce31f8cee",
+      "size_bytes": 506761
+    },
+    {
+      "path": "assembly_closed.step",
+      "sha256": "9ea1f58f493d47e86d42f5fcea9f83623a5af8d04676a8fe3b536d403e3cbbe2",
+      "size_bytes": 503844
+    },
+    {
+      "path": "assembly_exploded.step",
+      "sha256": "801071950872fc3e7ff6e512fe6946e5b65b939dddac4a8eb3508b8a859c30d8",
+      "size_bytes": 497302
+    }
+  ]
+}

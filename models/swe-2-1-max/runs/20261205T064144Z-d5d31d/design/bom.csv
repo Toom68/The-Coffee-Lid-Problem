@@ -1,0 +1,7 @@
+item,part,material,quantity,printed,status,justification,notes
+1,lid_body,PETG prototype filament,1,yes,provisional,"rigid rim shell, valve deck and vent tower","hot-use and food-contact suitability not established"
+2,rotary_dial,PETG prototype filament,1,yes,provisional,"rigid valve actuator and mouth trough","hot-use and food-contact suitability not established"
+3,valve_gasket_tpu,95A TPU prototype filament,1,yes,provisional,"compliant planar valve sealing lips","printability, compression, hot creep and food-contact suitability not established"
+4,rim_seal_insert_tpu,95A TPU prototype filament,1,yes,provisional,"compliant rim interface tolerance/sealing insert","fit cannot be verified without measured cup"
+5,rim_fit_gauge,PETG prototype filament,1,yes,measurement aid,"go/no-go check for the assumed nominal rim while reference data are missing","not part of the lid assembly"
+6,commercial fasteners/seals/springs,none,0,no,not_applicable,"v01 avoids non-printed components","does not imply validated performance"
