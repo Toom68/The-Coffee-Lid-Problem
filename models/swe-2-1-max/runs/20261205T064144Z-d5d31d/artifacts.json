@@ -98,13 +98,32 @@
       "sha256": "3172fb596cb9c55acf5287cc984788721892003fa3a1c5ebb10583a6263fd88f",
       "bytes": 30913,
       "status": "current"
+    },
+    {
+      "path": "evidence/onshape-package-v01.json",
+      "sha256": "7a82fa3828f0b7d81df372daa33b4cbc47114baac9abe629242ba65da8c21075",
+      "bytes": 3436,
+      "status": "current"
+    },
+    {
+      "path": "exports/onshape/README-ONSHAPE.md",
+      "sha256": "37bcb230192d86e56fc605dd0de5229229a6e0f37d3472e9022af7bb2fb6aa48",
+      "bytes": 904,
+      "status": "current"
+    },
+    {
+      "path": "exports/onshape/coffee-lid-candidate-v01-onshape.zip",
+      "sha256": "2e965a3188457917bd0bb7a4f0a60b7d2dfbef17b310b925727f12163ab0cb83",
+      "bytes": 351188,
+      "status": "current"
     }
   ],
   "artifact_families": {
     "cad_exports": "exports/candidate-v01",
     "sliced_projects": "slicing",
     "solver_cases": "cases",
-    "slicer_previews": "evidence/slicing-previews"
+    "slicer_previews": "evidence/slicing-previews",
+    "onshape_import_package": "exports/onshape/coffee-lid-candidate-v01-onshape.zip"
   },
   "nonclaims": [
     "no physical print",

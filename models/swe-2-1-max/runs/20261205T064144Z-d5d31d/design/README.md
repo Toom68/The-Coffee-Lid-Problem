@@ -35,3 +35,7 @@ None in v01. This does not mean the design is food-safe or validated; it only me
 - The pressure-relief tower is a leak path in tip-over; a fully closed valve without relief is a steam-pressure risk. This conflict has not been solved.
 - The vent tower is small and may clog or trap residue; it requires redesign or evidence before any physical hot use.
 - No numerical comparison with the real stock lid is possible yet.
+
+## Onshape import
+
+An Onshape-oriented package is available at `exports/onshape/coffee-lid-candidate-v01-onshape.zip`. It contains AP214 STEP files in millimetres for closed/open/exploded assemblies, individual parts, parameters and import notes. CadQuery/OpenCascade readback validation passed for every STEP file; see `evidence/onshape-package-v01.json`. That validation proves local STEP readability only, not a cloud-side Onshape import result. Import the zip or an individual STEP file into Onshape and keep units as millimetres.

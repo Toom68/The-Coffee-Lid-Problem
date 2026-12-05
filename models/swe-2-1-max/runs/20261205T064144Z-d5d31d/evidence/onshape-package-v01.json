@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "package": "exports/onshape/coffee-lid-candidate-v01-onshape.zip",
+  "package_sha256": "2e965a3188457917bd0bb7a4f0a60b7d2dfbef17b310b925727f12163ab0cb83",
+  "package_bytes": 351188,
+  "format": "STEP AP214, mm units, zip package",
+  "scope": "CadQuery/OpenCascade STEP readback validation only; not an Onshape cloud import attestation",
+  "entries": [
+    {
+      "path": "assembly_closed.step",
+      "bytes": 503844,
+      "sha256": "9ea1f58f493d47e86d42f5fcea9f83623a5af8d04676a8fe3b536d403e3cbbe2",
+      "step_readback": {
+        "status": "readable",
+        "solids": 4,
+        "compounds": 1,
+        "all_solids_valid": true
+      }
+    },
+    {
+      "path": "assembly_open.step",
+      "bytes": 506761,
+      "sha256": "2fa537c445d460cbd4cb578ebc7e32a44e50c2487fa8d93a1ae9738ce31f8cee",
+      "step_readback": {
+        "status": "readable",
+        "solids": 4,
+        "compounds": 1,
+        "all_solids_valid": true
+      }
+    },
+    {
+      "path": "assembly_exploded.step",
+      "bytes": 497302,
+      "sha256": "801071950872fc3e7ff6e512fe6946e5b65b939dddac4a8eb3508b8a859c30d8",
+      "step_readback": {
+        "status": "readable",
+        "solids": 4,
+        "compounds": 1,
+        "all_solids_valid": true
+      }
+    },
+    {
+      "path": "lid_body.step",
+      "bytes": 248741,
+      "sha256": "836609a5b36466b4d5091346d9349550074ed33174be94d343ae00557f0df6f3",
+      "step_readback": {
+        "status": "readable",
+        "solids": 1,
+        "compounds": 0,
+        "all_solids_valid": true
+      }
+    },
+    {
+      "path": "rotary_dial.step",
+      "bytes": 184237,
+      "sha256": "60c94c885b68b9c7c3284df6a51fbe9c5bd4ae425bf84ba36fdeb5ddfc980298",
+      "step_readback": {
+        "status": "readable",
+        "solids": 1,
+        "compounds": 0,
+        "all_solids_valid": true
+      }
+    },
+    {
+      "path": "valve_gasket_tpu.step",
+      "bytes": 46948,
+      "sha256": "68d1a36cb1ae4f5144341c7414c0d7643f0ba2075a89cb6f05514f5627df6538",
+      "step_readback": {
+        "status": "readable",
+        "solids": 1,
+        "compounds": 0,
+        "all_solids_valid": true
+      }
+    },
+    {
+      "path": "rim_seal_insert_tpu.step",
+      "bytes": 19735,
+      "sha256": "4528300627c4b1135cdbd17192a8e5c3ee963d2bfb483c5b2654e821aa86878d",
+      "step_readback": {
+        "status": "readable",
+        "solids": 1,
+        "compounds": 0,
+        "all_solids_valid": true
+      }
+    },
+    {
+      "path": "rim_fit_gauge.step",
+      "bytes": 35414,
+      "sha256": "77e0b5a409dde9a96164d5fdfacd905a08e75a6603e27c18fe894809666642b1",
+      "step_readback": {
+        "status": "readable",
+        "solids": 1,
+        "compounds": 0,
+        "all_solids_valid": true
+      }
+    },
+    {
+      "path": "reference_cup_placeholder_not_measured.step",
+      "bytes": 13384,
+      "sha256": "c69a080e918aa0858d02f484d876173564aa37c289d0fcda0336550e44eab5ba",
+      "step_readback": {
+        "status": "readable",
+        "solids": 1,
+        "compounds": 0,
+        "all_solids_valid": true
+      }
+    },
+    {
+      "path": "geometry-manifest.json",
+      "bytes": 6876,
+      "sha256": "31c37ca6aa60dbfda11bb1625d720a5869adac390de63757343e5be1db11aaff"
+    },
+    {
+      "path": "geometry-metrics.csv",
+      "bytes": 1245,
+      "sha256": "839fdcc2a380418697f4e7eb74746a7f6c0ba75c943acfaf8b392085f5fec463"
+    }
+  ],
+  "failures": []
+}
