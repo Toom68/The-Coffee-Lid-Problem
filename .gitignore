@@ -1,3 +1,5 @@
 engineering/artifacts/
 engineering/*.log
 __pycache__/
+/.council/
+models/**/scratch/

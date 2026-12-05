@@ -1,12 +1,30 @@
 # The-Coffee-Lid-Problem
 
-An experiment in whether AI models can solve a small, practical engineering
-problem: designing a better coffee lid and producing evidence that it can work
-and be manufactured.
+An experiment in whether AI models can reinvent the lid for a **McCafé medium
+hot paper cup**, address its practical problems, and produce evidence that the
+new design can work and be manufactured.
 
 Each model should receive the same tools, starting information, test conditions
 and compute allowance. Delegation and council reviews should use that run's
 own model and version.
+
+## The reusable prompt and repository layout
+
+Give every model the same [master engineering prompt](benchmark/PROMPT.md).
+It covers the design brief, constraints, installed tools, verification,
+same-model delegation and council review, artifacts, branches and commits.
+The [experiment protocol](benchmark/PROTOCOL.md) explains setup and integration.
+
+Each run develops on `runs/<model-slug>/<run-id>` and submits a draft PR.
+After organiser review, its files are archived on `main` under
+`models/<model-slug>/runs/<run-id>/`. Shared tools and benchmark rules stay in
+their own directories. Repeat attempts preserve earlier runs.
+
+The [shared contract](benchmark/contract.json) is currently provisional:
+actual cup/rim measurements, the stock-lid reference and absolute acceptance
+thresholds still need to be established for a ranked comparison. The prompt
+allows useful exploratory work while requiring those uncertainties to remain
+visible. See [the measurement plan](benchmark/MEASUREMENTS.md).
 
 ## Engineering environment
 

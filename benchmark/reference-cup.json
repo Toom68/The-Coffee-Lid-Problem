@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "status": "not-yet-measured",
+  "target": "McCafe medium hot paper cup",
+  "market": "Australia-assumed-confirm-on-sample",
+  "sample": {"restaurant_or_region": null, "collection_date": null, "packaging_or_supplier_identifier": null, "sample_count": null},
+  "units": {"length": "mm", "volume": "mL", "temperature": "degC"},
+  "measurements": {
+    "rim_outer_diameter_min_mm": null,
+    "rim_outer_diameter_max_mm": null,
+    "rim_inner_opening_diameter_mm": null,
+    "rolled_rim_cross_section_and_height": null,
+    "neck_diameter_below_rim_and_measurement_depth": null,
+    "cup_height_mm": null,
+    "inner_profile_or_top_bottom_diameters_and_taper": null,
+    "wall_and_bottom_thickness_mm": null,
+    "usable_capacity_ml_and_reference_fill_plane": null,
+    "seam_step_or_ovality": null,
+    "cup_material_and_coating": null,
+    "wet_and_hot_rim_compliance": null
+  },
+  "reference_assets": {"cup_step": null, "cup_profile_csv": null, "sample_photos_with_scale": [], "measurement_notes": null},
+  "baseline_lid": {
+    "status": "not-yet-characterised",
+    "description": "The lid supplied with the same physical reference cup, from the same market and packaging revision.",
+    "material": null,
+    "geometry_step_or_stl": null,
+    "mass_g": null,
+    "sip_and_vent_geometry": null,
+    "fit_and_operating_states": null,
+    "measured_baseline_results": null
+  },
+  "rules": [
+    "A cup labelled medium, or a generic 12 oz/90 mm cup, is not a verified geometric match.",
+    "Do not infer rim dimensions from nutrition-table beverage volume or unscaled product photographs.",
+    "Preserve unknown fields as null until supported by traceable evidence.",
+    "A participant may keep an explicitly provisional parameterised fixture inside its own run, but must not replace these shared inputs or claim verified McCafe fit.",
+    "Before ranking runs, the organiser must freeze one shared measured reference and baseline for the whole cohort."
+  ]
+}
