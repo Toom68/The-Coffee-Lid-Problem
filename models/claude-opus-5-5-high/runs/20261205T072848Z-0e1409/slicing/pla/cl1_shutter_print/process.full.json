@@ -1,0 +1,276 @@
+{
+    "wipe_tower_no_sparse_layers":  "0",
+    "internal_solid_infill_speed":  [
+                                        "250"
+                                    ],
+    "small_perimeter_speed":  [
+                                  "50%"
+                              ],
+    "prime_tower_max_speed":  "90",
+    "locked_skin_infill_pattern":  "crosszag",
+    "top_surface_acceleration":  [
+                                     "2000"
+                                 ],
+    "detect_thin_wall":  "0",
+    "wall_generator":  "classic",
+    "outer_wall_acceleration":  [
+                                    "5000"
+                                ],
+    "brim_width":  "5",
+    "enable_overhang_speed":  [
+                                  "1"
+                              ],
+    "compatible_printers":  [
+                                "Bambu Lab A1 mini 0.4 nozzle"
+                            ],
+    "prime_tower_enable_framework":  "0",
+    "support_threshold_angle":  "30",
+    "support_line_width":  "0.42",
+    "initial_layer_print_height":  "0.2",
+    "setting_id":  "GP000",
+    "infill_rotate_step":  "0",
+    "symmetric_infill_y_axis":  "0",
+    "bridge_flow":  "1",
+    "top_shell_layers":  "5",
+    "skeleton_infill_density":  "15%",
+    "print_extruder_id":  [
+                              "1"
+                          ],
+    "overhang_2_4_speed":  [
+                               "50"
+                           ],
+    "support_bottom_z_distance":  "0.2",
+    "tree_support_wall_count":  "-1",
+    "line_width":  "0.42",
+    "max_travel_detour_distance":  "0",
+    "xy_hole_compensation":  "0",
+    "ironing_spacing":  "0.15",
+    "travel_acceleration":  [
+                                "10000"
+                            ],
+    "top_surface_density":  "100",
+    "support_filament":  "0",
+    "resolution":  "0.012",
+    "slowdown_start_acc":  [
+                               "100000"
+                           ],
+    "small_perimeter_threshold":  [
+                                      "0"
+                                  ],
+    "seam_slope_type":  "none",
+    "interface_shells":  "0",
+    "support_top_z_distance":  "0.2",
+    "initial_layer_acceleration":  [
+                                       "500"
+                                   ],
+    "infill_lock_depth":  "1.0",
+    "bottom_surface_density":  "100",
+    "support_ironing_speed":  "30",
+    "sparse_infill_speed":  [
+                                "270"
+                            ],
+    "sparse_infill_acceleration":  [
+                                       "100%"
+                                   ],
+    "enable_tower_interface_features":  "0",
+    "overhang_4_4_speed":  [
+                               "10"
+                           ],
+    "initial_layer_speed":  [
+                                "50"
+                            ],
+    "enable_support_ironing":  "0",
+    "support_expansion":  "0",
+    "first_x_layer_fan_speed":  "0",
+    "circle_compensation_manual_offset":  "0",
+    "slowdown_start_speed":  [
+                                 "1000"
+                             ],
+    "travel_speed_z":  [
+                           "0"
+                       ],
+    "default_acceleration":  [
+                                 "6000"
+                             ],
+    "skin_infill_density":  "15%",
+    "support_interface_spacing":  "0.5",
+    "support_type":  "tree(auto)",
+    "enable_prime_tower":  "1",
+    "support_interface_pattern":  "auto",
+    "locked_skeleton_infill_pattern":  "zigzag",
+    "scarf_angle_threshold":  "155",
+    "embedding_wall_into_infill":  "0",
+    "enable_height_slowdown":  [
+                                   "0"
+                               ],
+    "from":  "system",
+    "slowdown_end_speed":  [
+                               "1000"
+                           ],
+    "overhang_1_4_speed":  [
+                               "0"
+                           ],
+    "sparse_infill_lattice_angle_2":  "45",
+    "prime_tower_flat_ironing":  "0",
+    "description":  "It has a general layer height, and results in general layer lines and printing quality. It is suitable for most general printing cases.",
+    "skin_infill_line_width":  "0.45",
+    "ironing_flow":  "10%",
+    "raft_layers":  "0",
+    "support_interface_speed":  [
+                                    "80"
+                                ],
+    "override_filament_scarf_seam_setting":  "0",
+    "support_base_pattern_spacing":  "2.5",
+    "outer_wall_line_width":  "0.42",
+    "avoid_crossing_wall_includes_support":  "0",
+    "slowdown_start_height":  [
+                                  "0"
+                              ],
+    "smooth_coefficient":  "80",
+    "pre_start_fan_time":  [
+                               "0"
+                           ],
+    "top_surface_pattern":  "monotonicline",
+    "sparse_infill_line_width":  "0.45",
+    "top_solid_infill_flow_ratio":  [
+                                        "1"
+                                    ],
+    "bridge_no_support":  "0",
+    "elefant_foot_compensation":  "0",
+    "max_bridge_length":  "0",
+    "initial_layer_line_width":  "0.5",
+    "instantiation":  "true",
+    "sparse_infill_pattern":  "grid",
+    "z_direction_outwall_speed_continuous":  "0",
+    "prime_tower_brim_width":  "3",
+    "fill_multiline":  "1",
+    "compatible_printers_condition":  "",
+    "support_ironing_pattern":  "zig-zag",
+    "enable_arc_fitting":  "1",
+    "support_object_xy_distance":  "0.35",
+    "reduce_crossing_wall":  "0",
+    "inner_wall_speed":  [
+                             "300"
+                         ],
+    "print_extruder_variant":  [
+                                   "Direct Drive Standard"
+                               ],
+    "bottom_color_penetration_layers":  "3",
+    "support_style":  "default",
+    "infill_combination":  "0",
+    "seam_placement_away_from_overhangs":  "0",
+    "gap_infill_speed":  [
+                             "250"
+                         ],
+    "xy_contour_compensation":  "0",
+    "slowdown_end_acc":  [
+                             "100000"
+                         ],
+    "standby_temperature_delta":  "-5",
+    "support_interface_top_layers":  "2",
+    "tree_support_branch_diameter":  "2",
+    "seam_slope_start_height":  "10%",
+    "initial_layer_infill_speed":  [
+                                       "105"
+                                   ],
+    "enable_circle_compensation":  "0",
+    "skirt_loops":  "0",
+    "inner_wall_acceleration":  [
+                                    "0"
+                                ],
+    "overhang_totally_speed":  [
+                                   "10"
+                               ],
+    "top_surface_line_width":  "0.42",
+    "inner_wall_line_width":  "0.45",
+    "sparse_infill_filament":  "0",
+    "adaptive_layer_height":  "0",
+    "sparse_infill_lattice_angle_1":  "-45",
+    "infill_shift_step":  "0.4",
+    "wall_loops":  "2",
+    "print_settings_id":  "",
+    "layer_time_smoothing":  "0",
+    "detect_floating_vertical_shell":  "1",
+    "top_surface_speed":  [
+                              "200"
+                          ],
+    "top_color_penetration_layers":  "5",
+    "support_ironing_flow":  "10%",
+    "bottom_surface_pattern":  "monotonic",
+    "top_shell_thickness":  "1.0",
+    "wall_infill_order":  "inner wall/outer wall/infill",
+    "name":  "0.20mm Standard @BBL A1M",
+    "ironing_speed":  "30",
+    "wall_filament":  "0",
+    "layer_time_smoothing_threshold":  "30",
+    "seam_slope_gap":  "0",
+    "initial_layer_travel_acceleration":  [
+                                              "6000"
+                                          ],
+    "infill_direction":  "45",
+    "type":  "process",
+    "prime_tower_lift_height":  "-1",
+    "ironing_type":  "no ironing",
+    "filename_format":  "{input_filename_base}_{filament_type[0]}_{print_time}.gcode",
+    "skin_infill_depth":  "2.0",
+    "sparse_infill_density":  "15%",
+    "infill_wall_overlap":  "15%",
+    "skirt_distance":  "2",
+    "bridge_speed":  [
+                         "50"
+                     ],
+    "tree_support_branch_angle":  "45",
+    "support_interface_bottom_layers":  "2",
+    "outer_wall_speed":  [
+                             "200"
+                         ],
+    "travel_speed":  [
+                         "700"
+                     ],
+    "overhang_3_4_speed":  [
+                               "30"
+                           ],
+    "brim_object_gap":  "0.1",
+    "support_interface_loop_pattern":  "0",
+    "minimum_sparse_infill_area":  "15",
+    "travel_short_distance_acceleration":  [
+                                               "250"
+                                           ],
+    "prime_tower_lift_speed":  "90",
+    "enable_support":  "0",
+    "vertical_shell_speed":  [
+                                 "80%"
+                             ],
+    "infill_instead_top_bottom_surfaces":  "0",
+    "only_one_wall_top":  "1",
+    "support_ironing_spacing":  "0.15",
+    "internal_solid_infill_line_width":  "0.42",
+    "internal_bridge_support_thickness":  "0.8",
+    "support_interface_filament":  "0",
+    "prime_tower_width":  "35",
+    "spiral_mode":  "0",
+    "layer_height":  "0.2",
+    "draft_shield":  "disabled",
+    "skeleton_infill_line_width":  "0.45",
+    "support_ironing_inset":  "0.0",
+    "slowdown_end_height":  [
+                                "400"
+                            ],
+    "bottom_shell_thickness":  "0",
+    "enable_wrapping_detection":  "0",
+    "seam_position":  "aligned",
+    "reduce_infill_retraction":  "1",
+    "print_sequence":  "by layer",
+    "support_ironing_direction":  "0",
+    "detect_overhang_wall":  "1",
+    "skirt_height":  "1",
+    "seam_slope_min_length":  "10",
+    "support_speed":  [
+                          "150"
+                      ],
+    "support_on_build_plate_only":  "0",
+    "support_base_pattern":  "default",
+    "bottom_shell_layers":  "3",
+    "ironing_inset":  "0.21",
+    "solid_infill_filament":  "0"
+}

@@ -1,0 +1,179 @@
+{
+  "revision": "v1.2",
+  "units": "mm",
+  "frame": "z=0 at assumed rim crown; CARRY state (ring locked, shutter closed)",
+  "parts": {
+    "cl1_body": {
+      "valid": true,
+      "n_solids": 1,
+      "volume_mm3": 18903.8,
+      "bbox_mm": [
+        -50.8,
+        -50.8,
+        -7.0,
+        50.8,
+        50.8,
+        8.0
+      ],
+      "mesh": {
+        "faces": 6160,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_mm3": 18893.54,
+        "euler": -4,
+        "bodies": 1
+      },
+      "step_sha256": "fa02734186f2d978d421baeb1812619922ec1ffea0a10c8c098a2a2cb329999a",
+      "stl_sha256": "04c39d44c7368061f124e9ab841789912841c35cbb421a8dfe438a19f5693ea0",
+      "mass_g_petg_solid": 24.01,
+      "mass_g_pp_solid": 17.01,
+      "fits_A1_mini_180": true
+    },
+    "cl1_cam_ring": {
+      "valid": true,
+      "n_solids": 1,
+      "volume_mm3": 10352.04,
+      "bbox_mm": [
+        -51.4,
+        -51.4,
+        -6.0,
+        51.4,
+        51.4,
+        6.2
+      ],
+      "mesh": {
+        "faces": 6080,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_mm3": 10347.41,
+        "euler": 0,
+        "bodies": 1
+      },
+      "step_sha256": "94983b9a276ba426055d9a2e3c002de4933e75addeedd288d620e5411aae4951",
+      "stl_sha256": "798ec9b8e5a07955562792f9ac4312f2af4d19d395f837759ccc504a505fd15e",
+      "mass_g_petg_solid": 13.15,
+      "mass_g_pp_solid": 9.32,
+      "fits_A1_mini_180": true
+    },
+    "cl1_shutter": {
+      "valid": true,
+      "n_solids": 1,
+      "volume_mm3": 2389.28,
+      "bbox_mm": [
+        -7.0,
+        -22.0,
+        5.0,
+        44.0,
+        22.0,
+        10.4
+      ],
+      "mesh": {
+        "faces": 3674,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_mm3": 2388.3,
+        "euler": 2,
+        "bodies": 1
+      },
+      "step_sha256": "46134c6cd26923ab54c58285301cf986a8dea7d619f729189641b105b4a4d337",
+      "stl_sha256": "df396cec7663c68e64fa9282bd42c3c300f81462e66e77cc64c08e5eccd189e2",
+      "mass_g_petg_solid": 3.03,
+      "mass_g_pp_solid": 2.15,
+      "fits_A1_mini_180": true
+    },
+    "cup_fixture_ASSUMED": {
+      "valid": true,
+      "n_solids": 1,
+      "volume_mm3": 13849.31,
+      "bbox_mm": [
+        -45.0,
+        -45.0,
+        -108.0,
+        45.0,
+        45.0,
+        0.0
+      ],
+      "mesh": {
+        "faces": 13856,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_mm3": 13836.35,
+        "euler": 2,
+        "bodies": 1
+      },
+      "step_sha256": "f50835a4a136798de4e0d2c4cca36ea7394edbdb4a336f53e77a099b03b04783",
+      "stl_sha256": "ea2db546029561166c41d8831801e9ff8ad5e7968ab8199858a482f1bebb0d33"
+    }
+  },
+  "print_stl": {
+    "cl1_body_print": {
+      "sha256": "a0cd942963ecf60f1cd68ccfe775962c20066131a66d3e7f4d01edca296e735d",
+      "height_mm": 15.0,
+      "faces": 6160,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 18893.54,
+      "euler": -4,
+      "bodies": 1
+    },
+    "cl1_shutter_print": {
+      "sha256": "0a0db4f780322c3bfa73e1d89cd9449f6878b4df77fa201d5599db74401ce903",
+      "height_mm": 5.4,
+      "faces": 3674,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 2388.3,
+      "euler": 2,
+      "bodies": 1
+    },
+    "cl1_cam_ring_print": {
+      "sha256": "78caa5203b20c23cbb5731f5b87b86e0e36be946c8fb5ea4118edb66a467a743",
+      "height_mm": 12.23,
+      "faces": 6080,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 10347.41,
+      "euler": 0,
+      "bodies": 1
+    }
+  },
+  "interference_mm3": {
+    "body_vs_cup (expected: seal-skirt tip interference only)": 126.879,
+    "body_vs_ring_unlocked (expected 0)": 0.0,
+    "body_vs_ring_locked (expected >0: rigid-CAD overlap = finger deflection demand)": 439.963,
+    "body_vs_shutter_closed (expected ~0)": 0.0,
+    "body_vs_shutter_open (expected ~0)": 0.0,
+    "ring_locked_vs_cup (expected 0)": 0.0
+  },
+  "key_dimensions_mm": {
+    "overall_OD": 102.8,
+    "height_above_rim_crown": 10.4,
+    "seal_skirt_tip_r": 41.945,
+    "cup_inner_r_at_seal": 41.345,
+    "hook_inner_r_rest": 45.6,
+    "hook_inner_r_locked": 44.1,
+    "hook_engagement_locked_nominal": 0.9,
+    "hook_engagement_locked_min_rim": 0.4,
+    "hook_engagement_locked_max_rim": 1.4,
+    "finger_inner_face_locked_r_vs_max_bead_r": [
+      45.4,
+      45.5
+    ],
+    "hook_to_neck_clearance_locked": 1.45,
+    "insertion_clearance_rest_vs_max_rim": 0.1,
+    "finger_free_length": 13.4,
+    "finger_width": 8.0,
+    "finger_root_bending_strain_pct_cantilever_estimate": 1.91,
+    "spout_area_mm2": 102.84,
+    "vent_area_mm2": 1.131,
+    "slot_to_lid_edge": 11.4,
+    "slot_to_cup_rim_outer": 5.6
+  },
+  "hard_fail": [],
+  "assemblies": {
+    "carry": "ff945629ccf03eb78691c04cd9edf3450edff09d90c9455a84f3eab5946f0d4b",
+    "drink": "6f6739cbef6499949f581152c3a2e2713fa8e931697ca4cf928ca89dc4e30d85",
+    "unlocked": "ab69d930b2f0f97669b6c7647df29a7173ae722d9a29e7c2b421b13a36444dc5",
+    "exploded": "d0aa93302ad4d31639750372fe3c9e0d5f7519660993300d0c18f682de783de8"
+  }
+}

@@ -1,0 +1,7 @@
+material,part,est_time,filament_g,layers,max_z,support_lines,bridge_features,overhang_features,enable_support,wall_loops,sparse_infill_density,printer,filament,process,curr_bed_type,project_sha256
+petg,cl1_body_print,52m 59s,22.54,75,15.00,0,13,36,0,2,15%,Bambu Lab A1 mini 0.4 nozzle,['Generic PETG @BBL A1M'],0.20mm Standard @BBL A1M,Textured PEI Plate,e3a7746fefc535da970c7476996cdd2778c3ded3dafa3d90e6dcf80e838c9719
+petg,cl1_cam_ring_print,27m 49s,10.50,61,12.20,0,12,0,0,2,15%,Bambu Lab A1 mini 0.4 nozzle,['Generic PETG @BBL A1M'],0.20mm Standard @BBL A1M,Textured PEI Plate,fd817d7ca44ed40a4bc4bea4775b5856a54491cff0b8019705faf34bcec492b6
+petg,cl1_shutter_print,8m 23s,2.73,27,5.40,0,3,2,0,2,15%,Bambu Lab A1 mini 0.4 nozzle,['Generic PETG @BBL A1M'],0.20mm Standard @BBL A1M,Textured PEI Plate,f74e55b3dde3ef87b43804b9a6551021eb76be27b856068763a0408f01dbdd5b
+pla,cl1_body_print,42m 30s,22.70,75,15.00,0,13,36,0,2,15%,Bambu Lab A1 mini 0.4 nozzle,['Generic PLA @BBL A1M'],0.20mm Standard @BBL A1M,Textured PEI Plate,69f1b629df62f239af163b93ae33b2bd921a6ec19cbafcdff70d55aa3becfe96
+pla,cl1_cam_ring_print,23m 46s,10.57,61,12.20,0,12,0,0,2,15%,Bambu Lab A1 mini 0.4 nozzle,['Generic PLA @BBL A1M'],0.20mm Standard @BBL A1M,Textured PEI Plate,a67d03c6920b942c9be8d3edc95dee94ebdc3fce1882427de1ca896ade0e7ff1
+pla,cl1_shutter_print,7m 28s,2.75,27,5.40,0,3,2,0,2,15%,Bambu Lab A1 mini 0.4 nozzle,['Generic PLA @BBL A1M'],0.20mm Standard @BBL A1M,Textured PEI Plate,a67db68326d35567e5371ef05875021bcd9b17cd0d05d11764bd73d87095c34f

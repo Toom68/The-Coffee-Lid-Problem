@@ -1,0 +1,44 @@
+﻿[
+    {
+        "material":  "PETG",
+        "part":  "cl1_body_print",
+        "exit":  null,
+        "seconds":  2.3,
+        "out":  "models/claude-opus-5-5-high/runs/20261205T072848Z-0e1409/slicing/petg/cl1_body_print"
+    },
+    {
+        "material":  "PETG",
+        "part":  "cl1_cam_ring_print",
+        "exit":  null,
+        "seconds":  2.1,
+        "out":  "models/claude-opus-5-5-high/runs/20261205T072848Z-0e1409/slicing/petg/cl1_cam_ring_print"
+    },
+    {
+        "material":  "PETG",
+        "part":  "cl1_shutter_print",
+        "exit":  null,
+        "seconds":  1.1,
+        "out":  "models/claude-opus-5-5-high/runs/20261205T072848Z-0e1409/slicing/petg/cl1_shutter_print"
+    },
+    {
+        "material":  "PLA",
+        "part":  "cl1_body_print",
+        "exit":  null,
+        "seconds":  3.1,
+        "out":  "models/claude-opus-5-5-high/runs/20261205T072848Z-0e1409/slicing/pla/cl1_body_print"
+    },
+    {
+        "material":  "PLA",
+        "part":  "cl1_cam_ring_print",
+        "exit":  null,
+        "seconds":  2.1,
+        "out":  "models/claude-opus-5-5-high/runs/20261205T072848Z-0e1409/slicing/pla/cl1_cam_ring_print"
+    },
+    {
+        "material":  "PLA",
+        "part":  "cl1_shutter_print",
+        "exit":  null,
+        "seconds":  1,
+        "out":  "models/claude-opus-5-5-high/runs/20261205T072848Z-0e1409/slicing/pla/cl1_shutter_print"
+    }
+]

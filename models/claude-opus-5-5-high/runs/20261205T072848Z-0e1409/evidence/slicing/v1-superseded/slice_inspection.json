@@ -1,0 +1,258 @@
+[
+ {
+  "material": "petg",
+  "part": "cl1_body_print",
+  "project": "slicing/petg/cl1_body_print/cl1_body_print.a1-mini.3mf",
+  "project_sha256": "88499d46e616abfd2a5dfb93865a35679c5255bd5da4cb163e0e494c1b49312c",
+  "gcode_present": true,
+  "est_time": "50m 41s",
+  "filament_g": "21.04",
+  "filament_mm": "6889.08",
+  "layers": "75",
+  "max_z": "15.00",
+  "support_lines": 0,
+  "bridge_features": 14,
+  "overhang_features": 36,
+  "feature_counts": {
+   "Custom": 2,
+   "Inner wall": 424,
+   "Outer wall": 1170,
+   "Bottom surface": 1,
+   "Internal solid infill": 83,
+   "Bridge": 14,
+   "Sparse infill": 3,
+   "Gap infill": 996,
+   "Top surface": 34,
+   "Overhang wall": 36
+  },
+  "enable_support": "0",
+  "wall_loops": "2",
+  "sparse_infill_density": "15%",
+  "top_shell_layers": "5",
+  "bottom_shell_layers": "3",
+  "printer": "Bambu Lab A1 mini 0.4 nozzle",
+  "filament": [
+   "Generic PETG @BBL A1M"
+  ],
+  "process": "0.20mm Standard @BBL A1M",
+  "curr_bed_type": "Textured PEI Plate",
+  "nozzle_diameter": [
+   "0.4"
+  ],
+  "warnings": []
+ },
+ {
+  "material": "petg",
+  "part": "cl1_cam_ring_print",
+  "project": "slicing/petg/cl1_cam_ring_print/cl1_cam_ring_print.a1-mini.3mf",
+  "project_sha256": "ded118e4d23319af4307685ac7ab92f58330b7ce22431839b049ceb643d12b45",
+  "gcode_present": true,
+  "est_time": "27m 28s",
+  "filament_g": "10.48",
+  "filament_mm": "3430.22",
+  "layers": "61",
+  "max_z": "12.20",
+  "support_lines": 0,
+  "bridge_features": 12,
+  "overhang_features": 36,
+  "feature_counts": {
+   "Custom": 2,
+   "Inner wall": 120,
+   "Outer wall": 157,
+   "Gap infill": 37,
+   "Bottom surface": 12,
+   "Internal solid infill": 22,
+   "Overhang wall": 36,
+   "Sparse infill": 57,
+   "Floating vertical shell": 25,
+   "Bridge": 12,
+   "Top surface": 13
+  },
+  "enable_support": "0",
+  "wall_loops": "2",
+  "sparse_infill_density": "15%",
+  "top_shell_layers": "5",
+  "bottom_shell_layers": "3",
+  "printer": "Bambu Lab A1 mini 0.4 nozzle",
+  "filament": [
+   "Generic PETG @BBL A1M"
+  ],
+  "process": "0.20mm Standard @BBL A1M",
+  "curr_bed_type": "Textured PEI Plate",
+  "nozzle_diameter": [
+   "0.4"
+  ],
+  "warnings": []
+ },
+ {
+  "material": "petg",
+  "part": "cl1_shutter_print",
+  "project": "slicing/petg/cl1_shutter_print/cl1_shutter_print.a1-mini.3mf",
+  "project_sha256": "3e189e18fd52ebdff0b98055ab30fe9bba53df2a6a1ed3f2ee5d43f3ea58f928",
+  "gcode_present": true,
+  "est_time": "8m 16s",
+  "filament_g": "2.72",
+  "filament_mm": "891.05",
+  "layers": "27",
+  "max_z": "5.40",
+  "support_lines": 0,
+  "bridge_features": 3,
+  "overhang_features": 2,
+  "feature_counts": {
+   "Custom": 2,
+   "Inner wall": 50,
+   "Outer wall": 59,
+   "Bottom surface": 4,
+   "Gap infill": 39,
+   "Internal solid infill": 19,
+   "Bridge": 3,
+   "Sparse infill": 7,
+   "Floating vertical shell": 1,
+   "Top surface": 7,
+   "Overhang wall": 2
+  },
+  "enable_support": "0",
+  "wall_loops": "2",
+  "sparse_infill_density": "15%",
+  "top_shell_layers": "5",
+  "bottom_shell_layers": "3",
+  "printer": "Bambu Lab A1 mini 0.4 nozzle",
+  "filament": [
+   "Generic PETG @BBL A1M"
+  ],
+  "process": "0.20mm Standard @BBL A1M",
+  "curr_bed_type": "Textured PEI Plate",
+  "nozzle_diameter": [
+   "0.4"
+  ],
+  "warnings": []
+ },
+ {
+  "material": "pla",
+  "part": "cl1_body_print",
+  "project": "slicing/pla/cl1_body_print/cl1_body_print.a1-mini.3mf",
+  "project_sha256": "74664d74b6632c7d69affc20835f781481acc0a3c490bed94da9114a1a12bdd0",
+  "gcode_present": true,
+  "est_time": "40m 24s",
+  "filament_g": "21.19",
+  "filament_mm": "7105.88",
+  "layers": "75",
+  "max_z": "15.00",
+  "support_lines": 0,
+  "bridge_features": 14,
+  "overhang_features": 36,
+  "feature_counts": {
+   "Custom": 2,
+   "Inner wall": 424,
+   "Outer wall": 1170,
+   "Bottom surface": 1,
+   "Internal solid infill": 83,
+   "Bridge": 14,
+   "Sparse infill": 3,
+   "Gap infill": 996,
+   "Top surface": 34,
+   "Overhang wall": 36
+  },
+  "enable_support": "0",
+  "wall_loops": "2",
+  "sparse_infill_density": "15%",
+  "top_shell_layers": "5",
+  "bottom_shell_layers": "3",
+  "printer": "Bambu Lab A1 mini 0.4 nozzle",
+  "filament": [
+   "Generic PLA @BBL A1M"
+  ],
+  "process": "0.20mm Standard @BBL A1M",
+  "curr_bed_type": "Textured PEI Plate",
+  "nozzle_diameter": [
+   "0.4"
+  ],
+  "warnings": []
+ },
+ {
+  "material": "pla",
+  "part": "cl1_cam_ring_print",
+  "project": "slicing/pla/cl1_cam_ring_print/cl1_cam_ring_print.a1-mini.3mf",
+  "project_sha256": "4c044fecc35852575075090a0d747cc45e7b45def01162023ff899d41792fd47",
+  "gcode_present": true,
+  "est_time": "23m 21s",
+  "filament_g": "10.55",
+  "filament_mm": "3537.82",
+  "layers": "61",
+  "max_z": "12.20",
+  "support_lines": 0,
+  "bridge_features": 12,
+  "overhang_features": 36,
+  "feature_counts": {
+   "Custom": 2,
+   "Inner wall": 120,
+   "Outer wall": 157,
+   "Gap infill": 37,
+   "Bottom surface": 12,
+   "Internal solid infill": 22,
+   "Overhang wall": 36,
+   "Sparse infill": 57,
+   "Floating vertical shell": 25,
+   "Bridge": 12,
+   "Top surface": 13
+  },
+  "enable_support": "0",
+  "wall_loops": "2",
+  "sparse_infill_density": "15%",
+  "top_shell_layers": "5",
+  "bottom_shell_layers": "3",
+  "printer": "Bambu Lab A1 mini 0.4 nozzle",
+  "filament": [
+   "Generic PLA @BBL A1M"
+  ],
+  "process": "0.20mm Standard @BBL A1M",
+  "curr_bed_type": "Textured PEI Plate",
+  "nozzle_diameter": [
+   "0.4"
+  ],
+  "warnings": []
+ },
+ {
+  "material": "pla",
+  "part": "cl1_shutter_print",
+  "project": "slicing/pla/cl1_shutter_print/cl1_shutter_print.a1-mini.3mf",
+  "project_sha256": "df1bb8691390938dfa82e3095afea7fbca62be2a810c836d128b80f001a84055",
+  "gcode_present": true,
+  "est_time": "7m 21s",
+  "filament_g": "2.74",
+  "filament_mm": "918.44",
+  "layers": "27",
+  "max_z": "5.40",
+  "support_lines": 0,
+  "bridge_features": 3,
+  "overhang_features": 2,
+  "feature_counts": {
+   "Custom": 2,
+   "Inner wall": 50,
+   "Outer wall": 59,
+   "Bottom surface": 4,
+   "Gap infill": 39,
+   "Internal solid infill": 19,
+   "Bridge": 3,
+   "Sparse infill": 7,
+   "Floating vertical shell": 1,
+   "Top surface": 7,
+   "Overhang wall": 2
+  },
+  "enable_support": "0",
+  "wall_loops": "2",
+  "sparse_infill_density": "15%",
+  "top_shell_layers": "5",
+  "bottom_shell_layers": "3",
+  "printer": "Bambu Lab A1 mini 0.4 nozzle",
+  "filament": [
+   "Generic PLA @BBL A1M"
+  ],
+  "process": "0.20mm Standard @BBL A1M",
+  "curr_bed_type": "Textured PEI Plate",
+  "nozzle_diameter": [
+   "0.4"
+  ],
+  "warnings": []
+ }
+]
