@@ -1,0 +1,256 @@
+{
+  "schema": "coffee-lid-fluid-thermal-case-plan-v1",
+  "generated_utc": "2026-12-05T07:12:03.110448+00:00",
+  "solver_run_performed": false,
+  "reason": "preparation only; no final lid geometry exists and heavy solver jobs were forbidden in this worker brief",
+  "openfoam14_incompressiblevof": {
+    "can_establish_when_given_exact_geometry_and_validated_inputs": [
+      "time-resolved macro-scale liquid/gas distribution and free-surface motion for an isothermal, incompressible two-fluid approximation",
+      "signed liquid and gas fluxes through separately named sip, vent, rim-seal and other outlet patches",
+      "relative design comparisons under identical mesh, boundary conditions, fluid properties and acceleration histories",
+      "glugging/air-ingress intermittency and jetting only insofar as the resolved geometry, contact-angle model and boundary conditions represent them",
+      "mass-balance error and mesh/time-step sensitivity when liquid inventory and cumulative patch fluxes are both recorded"
+    ],
+    "cannot_establish_by_itself": [
+      "steam generation, evaporation/condensation, temperature-dependent material softening or heat retention because the solver is incompressible and isothermal",
+      "paper-cup rim compliance, seal deformation, retention force, creep or incomplete mechanical closure",
+      "sub-layer-scale roughness, print porosity, residue/foam chemistry and food-contact suitability",
+      "physical McCafe fit or superiority while cup/baseline geometry and acceptance thresholds remain unmeasured/unfrozen",
+      "a validation claim for a guessed final lid; each result is tied only to the exact exported geometry and inputs run"
+    ],
+    "source_notes": [
+      "OpenFOAM documents incompressibleVoF as two incompressible, isothermal, immiscible fluids with a VOF phase-fraction method and a single mixture momentum equation.",
+      "The solver source forms mixture mass flux rhoPhi from phase fluxes and densities; phase-specific flux names must be verified in the generated case output."
+    ]
+  },
+  "unit_conversion_requirements": {
+    "base_solver_units": "SI internally: m, s, kg, Pa, m3/s even when OpenFOAM 14 accepts annotated input units",
+    "examples": [
+      {
+        "quantity": "rim outer diameter",
+        "cad_value": "90 mm",
+        "si_value": 0.09,
+        "si_unit": "m"
+      },
+      {
+        "quantity": "small vent diameter",
+        "cad_value": "1 mm",
+        "si_value": 0.001,
+        "si_unit": "m"
+      },
+      {
+        "quantity": "usable volume",
+        "cad_value": "350 mL",
+        "si_value": 0.00035,
+        "si_unit": "m3"
+      },
+      {
+        "quantity": "drinking flow",
+        "cad_value": "5 mL/s",
+        "si_value": 5e-06,
+        "si_unit": "m3/s"
+      },
+      {
+        "quantity": "surface tension",
+        "cad_value": "63.6 mN/m",
+        "si_value": 0.0636,
+        "si_unit": "N/m"
+      }
+    ],
+    "checks_before_run": [
+      "prefer explicit v14 units such as [mm]/[ml] or blockMesh units [mm]; otherwise use scale/convertToMeters 0.001 exactly once",
+      "run foamUnits for any non-SI input and inspect checkMesh bounding boxes/volume against CAD values",
+      "record whether viscosity is dynamic Pa s or kinematic m2/s; do not mix them"
+    ]
+  },
+  "liquid_outlet_flux_and_mass_balance_plan": {
+    "phase_inventory": "compute liquid volume inventory as sum(alpha.<liquid> * cellVolume) at every write/control interval; multiply by constant liquid density for mass",
+    "patch_liquid_volume_flux": "orientedSum the phase flux field (expected alphaPhi.<liquid>, exact generated name to verify) on each outlet patch; phi alone is mixture volume flux and rhoPhi alone is mixture mass flux, so neither is sufficient for escaped liquid alone",
+    "cumulative_escape": "trapezoidally integrate signed positive outward liquid volume flux separately for sip, vent, rim/seal and other patches; report mL and mg",
+    "mass_balance_error_percent": "100*abs(initial_liquid_volume - final_liquid_volume - cumulative_outlet_volume + cumulative_inlet_volume)/initial_liquid_volume",
+    "quality_target_from_contract": "0.5 percent of initial liquid mass for numerical screening, plus last-two-refinements metric change target 5 percent; these are not physical pass thresholds",
+    "sign_control": "orient patches outward from cup/lid and run a trivial one-phase or static drainage sign test before production cases"
+  },
+  "contact_angle_plan": {
+    "screening_angles_deg": [
+      40.0,
+      70.0,
+      90.0,
+      110.0
+    ],
+    "reason": "published printed/smooth PETG/PLA water contact angles are process-dependent, so a single 70-degree value is not defensible",
+    "implementation": "use the installed OpenFOAM 14-compatible contact-angle boundary condition (alphaContactAngle/contactAngle as validated in a minimal case), starting with constant angle and then dynamic advancing/receding data if measured",
+    "required_measurement": "advancing/receding angles for actual beverage on actual printed material after cleaning and residue exposure"
+  },
+  "tilt_and_acceleration_plan": {
+    "static_tilt": "for a fixed cup mesh, rotate gravity in the body frame rather than remeshing; verify sign with a hydrostatic free-surface test",
+    "gravity_vector_examples": [
+      {
+        "tilt_deg_from_upright_toward_positive_x": 0.0,
+        "gravity_vector_m_s2_body_frame": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "note": "assumes z is cup-axis upward and positive x is the downward tilt side; mirror x for opposite tilt"
+      },
+      {
+        "tilt_deg_from_upright_toward_positive_x": 30.0,
+        "gravity_vector_m_s2_body_frame": [
+          4.905,
+          0.0,
+          -8.495709
+        ],
+        "note": "assumes z is cup-axis upward and positive x is the downward tilt side; mirror x for opposite tilt"
+      },
+      {
+        "tilt_deg_from_upright_toward_positive_x": 45.0,
+        "gravity_vector_m_s2_body_frame": [
+          6.936718,
+          0.0,
+          -6.936718
+        ],
+        "note": "assumes z is cup-axis upward and positive x is the downward tilt side; mirror x for opposite tilt"
+      },
+      {
+        "tilt_deg_from_upright_toward_positive_x": 60.0,
+        "gravity_vector_m_s2_body_frame": [
+          8.495709,
+          0.0,
+          -4.905
+        ],
+        "note": "assumes z is cup-axis upward and positive x is the downward tilt side; mirror x for opposite tilt"
+      },
+      {
+        "tilt_deg_from_upright_toward_positive_x": 90.0,
+        "gravity_vector_m_s2_body_frame": [
+          9.81,
+          0.0,
+          -0.0
+        ],
+        "note": "assumes z is cup-axis upward and positive x is the downward tilt side; mirror x for opposite tilt"
+      }
+    ],
+    "slosh_input_from_contract": {
+      "x_or_y_acceleration_m_s2": "a=1.5*min(t/0.5,1)*sin(2*pi*2*t), duration 10 s",
+      "implementation_options": [
+        "OpenFOAM 14 fvModels acceleration model driven by a velocity function whose time derivative reproduces the prescribed frame acceleration",
+        "tabulated acceleration/moving-frame or moving-mesh approach if validated; record exact implementation because sign and mean-velocity drift errors are easy"
+      ],
+      "validation_before_candidate": "simple rectangular/cylindrical tank test comparing initial free-surface slope scale tan(theta) approximately a/g and checking mass conservation"
+    }
+  },
+  "future_case_matrix": [
+    {
+      "case_id": "carry-upright",
+      "requirements": [
+        "R01",
+        "R02"
+      ],
+      "state": "closed/carry geometry",
+      "duration_s": 30,
+      "outputs": [
+        "patch liquid fluxes",
+        "inventory",
+        "pressure at valve/seal probes"
+      ],
+      "first_order_anchor": "zero static head at rim in the ideal upright model; nonzero leakage requires defects/dynamics/pressure"
+    },
+    {
+      "case_id": "carry-slosh-x/y",
+      "requirements": [
+        "R01",
+        "R02",
+        "R04"
+      ],
+      "state": "closed/carry geometry",
+      "duration_s": 10,
+      "outputs": [
+        "escaped mass by path",
+        "peak escape rate",
+        "pressure/force probes",
+        "mass balance"
+      ],
+      "first_order_anchor": "rho*a*D pressure scale is about 100-125 Pa for water-like density across 82 mm at 1.5 m/s2, before amplification"
+    },
+    {
+      "case_id": "tilt-hold-45",
+      "requirements": [
+        "R01",
+        "R02",
+        "R03"
+      ],
+      "state": "closed/carry geometry",
+      "duration_s": 10,
+      "outputs": [
+        "leakage by path",
+        "wetted vent/seal time",
+        "static pressure probes"
+      ],
+      "first_order_anchor": "use hydrostatic_head.csv rows at 45 deg for quiescent head bounds"
+    },
+    {
+      "case_id": "tip-over-90",
+      "requirements": [
+        "R01",
+        "R02",
+        "R03",
+        "R04"
+      ],
+      "state": "closed/carry geometry",
+      "duration_s": 10,
+      "outputs": [
+        "escaped mass",
+        "rim/vent exposure",
+        "retention-load pressure probes"
+      ],
+      "first_order_anchor": "use hydrostatic_head.csv rows at 90 deg; impact acceleration still missing"
+    },
+    {
+      "case_id": "drink-30-45-60",
+      "requirements": [
+        "R05",
+        "R06",
+        "R08"
+      ],
+      "state": "declared drinking geometry",
+      "duration_s": "2 s ramp plus 5 s hold",
+      "outputs": [
+        "liquid flow trace",
+        "air ingress continuity",
+        "minimum pressure",
+        "glug events",
+        "peak velocity"
+      ],
+      "first_order_anchor": "flow_air_scaling.csv shows area/pressure scaling, but user suction and passage submergence must be explicit"
+    },
+    {
+      "case_id": "after-sip",
+      "requirements": [
+        "R08",
+        "R15",
+        "R16"
+      ],
+      "state": "actual after-drinking geometry",
+      "duration_s": "1 s return plus 5 s hold",
+      "outputs": [
+        "external drip mass",
+        "retained puddle volume",
+        "drainage time",
+        "residue-prone low spots"
+      ],
+      "first_order_anchor": "capillary_pressure.csv gives retention scales; CFD mesh cannot resolve unrepresented microtexture"
+    }
+  ],
+  "structural_case_requirements": {
+    "needed_solver_inputs_file": "structural_thermal_inputs.csv",
+    "minimum_later_cases": [
+      "cold and hot/wet rim compression/seal contact sensitivity",
+      "retention/removal force at dimensional-error extremes without cup crush",
+      "pressure/vacuum load deformation using vented pressure envelopes rather than unvented upper bounds",
+      "thermal soak plus creep/stress relaxation at 60/75/90 C for final material/orientation",
+      "repeat-cycle wear/incomplete-closure sensitivity"
+    ],
+    "uncertainty_rule": "do not use resin datasheet HDT/Tg alone as printed-part creep acceptance evidence"
+  }
+}

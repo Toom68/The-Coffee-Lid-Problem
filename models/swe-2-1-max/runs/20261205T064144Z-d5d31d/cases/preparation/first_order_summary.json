@@ -1,0 +1,236 @@
+{
+  "schema": "coffee-lid-fluid-thermal-first-order-summary-v1",
+  "generated_utc": "2026-12-05T07:12:03.110555+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "scope": "lightweight first-order preparation only; no CFD/structural solver, final geometry, print or physical validation",
+  "inputs": {
+    "cup": {
+      "bottom_inner_radius_mm": 29.0,
+      "rim_inner_radius_mm": 41.0,
+      "inner_height_mm": 110.0,
+      "usable_fill_plane_mm": 95.0,
+      "usable_volume_ml": 350.0
+    },
+    "temperatures_c": [
+      22.0,
+      60.0,
+      75.0,
+      90.0
+    ],
+    "fill_fractions": [
+      0.5,
+      0.8,
+      0.95
+    ],
+    "tilt_angles_deg": [
+      0.0,
+      30.0,
+      45.0,
+      60.0,
+      90.0
+    ],
+    "passage_length_mm": 2.0,
+    "liquid_discharge_coefficient": 0.62,
+    "air_discharge_coefficient": 0.65,
+    "target_drinking_flows_ml_s": [
+      2.0,
+      5.0,
+      8.0
+    ],
+    "pressure_heads_mm_water": [
+      10.0,
+      25.0,
+      50.0
+    ],
+    "contact_angles_deg": [
+      40.0,
+      70.0,
+      90.0,
+      110.0
+    ],
+    "air_reference": {
+      "temperature_c": 60.0,
+      "density_kg_m3": 1.06,
+      "dynamic_viscosity_pa_s": 1.97e-05
+    },
+    "ambient_c": 22.0,
+    "initial_headspace_rh": 0.5,
+    "additional_lid_gas_volume_ml": 10.0,
+    "lumped_u_w_m2k": [
+      2.0,
+      4.0,
+      8.0
+    ],
+    "evaporation_rates_g_min": [
+      0.1,
+      0.5,
+      1.0
+    ]
+  },
+  "key_examples": {
+    "maximum_downstream_rim_static_head_in_matrix": {
+      "case_id": "hydro_T22_F0.95_tilt90",
+      "head_mm": 57.00754,
+      "pressure_pa": 557.82322
+    },
+    "maximum_tipover90_downstream_rim_static_head": {
+      "case_id": "hydro_T22_F0.95_tilt90",
+      "head_mm": 57.00754,
+      "pressure_pa": 557.82322
+    },
+    "drinking_pressure_required_at_5ml_s_60C_pa": {
+      "circle_d3": 642.23166,
+      "circle_d4": 203.20611,
+      "circle_d6": 40.13948,
+      "slot_3x8": 55.99624
+    },
+    "air_vent_pressure_required_when_replacing_5ml_s_pa": {
+      "vent_circle_d1": 58.86695,
+      "vent_circle_d2": 3.67918,
+      "vent_slot_1x5": 1.93527
+    },
+    "capillary_example_d0p5mm_theta70_75C": {
+      "signed_pressure_pa": 174.11288,
+      "abs_head_mm_water": 18.20677
+    },
+    "sealed_heating_gauge_at_90C_kpa": 91.8340814,
+    "hot_sealed_cooling_vacuum_from_90C_kpa": -73.3168689,
+    "lumped_heat_loss_U4_90C_fill0p8_w": 8.7738704,
+    "evaporation_power_0p5g_min_90C_fill0p8_w": 19.0266667
+  },
+  "critical_uncertainties": [
+    "reference cup and baseline lid are unmeasured; dimensions are provisional",
+    "coffee/milk fluid properties, foam, residue and printed contact-angle hysteresis are unknown",
+    "user suction, lip sealing, passage submergence and valve geometry are undefined",
+    "dynamic slosh/impact amplification and cup/lid compliance are outside the quasi-static model",
+    "steam model is an ideal fixed-volume bound, not a prediction of real vented pressure",
+    "PETG/PLA hot creep and food-contact suitability remain unresolved; material selection is open"
+  ],
+  "sources": [
+    {
+      "id": "local_contract",
+      "title": "Draft experiment contract, shared input snapshot",
+      "path_or_url": "models/swe-2-1-max/runs/20261205T064144Z-d5d31d/evidence/shared-inputs/benchmark/contract.json",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "local_assumptions",
+      "title": "Parent-run assumptions and unknowns",
+      "path_or_url": "models/swe-2-1-max/runs/20261205T064144Z-d5d31d/assumptions.md",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "openfoam_incompressiblevof",
+      "title": "OpenFOAM 14 incompressibleVoF class reference",
+      "path_or_url": "https://cpp.openfoam.org/v14/classFoam_1_1solvers_1_1incompressibleVoF.html",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "openfoam_units",
+      "title": "Units in OpenFOAM / foamUnits",
+      "path_or_url": "https://cfd.direct/openfoam/free-software/units/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "openfoam_postprocessing",
+      "title": "OpenFOAM v14 User Guide: post-processing functionality",
+      "path_or_url": "https://doc.cfd.direct/openfoam/user-guide-v14/post-processing-functionality",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "openfoam_alpha_contact_angle",
+      "title": "OpenFOAM 14 alphaContactAngle boundary condition reference",
+      "path_or_url": "https://cpp.openfoam.org/v14/classFoam_1_1alphaContactAngleFvPatchScalarField.html",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "openfoam_acceleration_source",
+      "title": "OpenFOAM 14 fv::acceleration source implementation and usage comment",
+      "path_or_url": "https://github.com/OpenFOAM/OpenFOAM-14/blob/master/src/fvModels/general/acceleration/acceleration.H",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "nist_water_antoine",
+      "title": "NIST Chemistry WebBook SRD 69: water Antoine equation parameters",
+      "path_or_url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Mask=4&Type=ANTOINE",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "iapws_surface_tension",
+      "title": "IAPWS R1-76(2014), Surface Tension of Ordinary Water Substance",
+      "path_or_url": "https://iapws.org/public/documents/CH-L9/Surf-H2O-2014.pdf",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "water_properties_table",
+      "title": "Anton Paar Wiki water density/viscosity table based on IAPWS 2008",
+      "path_or_url": "https://wiki.anton-paar.com/en/water/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "water_cp_thermal_table",
+      "title": "Graz University of Technology physical properties of water table",
+      "path_or_url": "https://www.tugraz.at/fileadmin/user_upload/Institute/ISW/Lehre/Downloads/Physical_Properties.pdf",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "saturated_water_table",
+      "title": "UPM saturated water/steam table used for latent-heat screening values",
+      "path_or_url": "http://imartinez.etsiae.upm.es/~isidoro/dat1/eSatwater.pdf",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "capillarity_caltech",
+      "title": "Caltech fluid statics capillarity notes, circular-tube capillary pressure",
+      "path_or_url": "http://brennen.caltech.edu/fluidbook/fluidstatics/capillarity.pdf",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "orifice_reference",
+      "title": "Orifice/nozzle Bernoulli flow equation and discharge-coefficient discussion",
+      "path_or_url": "https://neutrium.net/articles/fluid-flow/calculation-of-flow-through-nozzles-and-orifices/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "controlled_flow_cup",
+      "title": "Controlled-flow cup model with example aperture dimensions and free-flow rate",
+      "path_or_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8108080/",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "printed_contact_angle",
+      "title": "Water contact angles measured on 3D-printed PETG/PLA dental matrices",
+      "path_or_url": "https://www.degruyterbrill.com/document/doi/10.1515/bmt-2023-0229/html?lang=en",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "petg_tds",
+      "title": "Polymaker PolyLite PETG technical data sheet V6.0",
+      "path_or_url": "https://polymaker.com/wp-content/uploads/TDS_Polymaker_PolyLite-PETG_V6.0_2026-06-09_EN.pdf",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "petg_resin_thermal_tds",
+      "title": "Example PETG datasheet with thermal conductivity, heat capacity and thermal expansion values",
+      "path_or_url": "https://www.vexmatech.com/assets/datasheets/fdm/PETG.pdf",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "cup_heat_transfer_study",
+      "title": "Experimental airflow and heat transfer above a hot liquid surface simulating a cup of drink",
+      "path_or_url": "https://hal.inrae.fr/hal-01555733",
+      "accessed": "2026-12-05"
+    }
+  ],
+  "runtime_seconds": 0.25343,
+  "output_files": [
+    "hydrostatic_head.csv",
+    "flow_air_scaling.csv",
+    "capillary_pressure.csv",
+    "thermal_results.csv",
+    "structural_thermal_inputs.csv",
+    "cfd_structural_case_plan.json",
+    "first_order_summary.json"
+  ]
+}

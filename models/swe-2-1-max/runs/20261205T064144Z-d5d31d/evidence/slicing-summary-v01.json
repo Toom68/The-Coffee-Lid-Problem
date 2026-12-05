@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "material_note": "All parts were sliced with Generic PETG official A1 mini profile as a geometry/toolpath screen. TPU-seal hot/material performance and exact TPU slicing remain unverified.",
+  "parts": [
+    {
+      "part": "lid-body",
+      "project": "slicing\\petg-lid-body\\lid_body.a1-mini.3mf",
+      "project_size_bytes": 985541,
+      "preview": "evidence\\slicing-previews\\lid-body-plate.png",
+      "model_printing_time": "1h 3m 19s",
+      "total_estimated_time": "1h 10m 35s",
+      "filament_length_mm": 8018.59,
+      "filament_volume_cm3_reported_raw_slicer_units": 19286.97,
+      "filament_volume_cm3_length_derived": 19.28695290229531,
+      "filament_weight_g": 24.49,
+      "filament_type": "PETG",
+      "nozzle_diameter": "0.4",
+      "layer_height": "0.2",
+      "printer_model": "Bambu Lab A1 mini",
+      "support_enabled": "0",
+      "gcode_lines": 46627,
+      "warnings_detected": [
+        "    <warning msg=\"bed_temperature_too_high_than_filament\" level=\"3\" error_code =\"1000C001\"  />"
+      ]
+    },
+    {
+      "part": "rim_fit_gauge",
+      "project": "slicing\\petg-rim_fit_gauge\\rim_fit_gauge.a1-mini.3mf",
+      "project_size_bytes": 278384,
+      "preview": "evidence\\slicing-previews\\rim_fit_gauge-plate.png",
+      "model_printing_time": "19m 38s",
+      "total_estimated_time": "26m 54s",
+      "filament_length_mm": 2603.08,
+      "filament_volume_cm3_reported_raw_slicer_units": 6261.15,
+      "filament_volume_cm3_length_derived": 6.2611358556687495,
+      "filament_weight_g": 7.95,
+      "filament_type": "PETG",
+      "nozzle_diameter": "0.4",
+      "layer_height": "0.2",
+      "printer_model": "Bambu Lab A1 mini",
+      "support_enabled": "0",
+      "gcode_lines": 17996,
+      "warnings_detected": [
+        "    <warning msg=\"bed_temperature_too_high_than_filament\" level=\"3\" error_code =\"1000C001\"  />"
+      ]
+    },
+    {
+      "part": "rim_seal_insert_tpu",
+      "project": "slicing\\petg-rim_seal_insert_tpu\\rim_seal_insert_tpu.a1-mini.3mf",
+      "project_size_bytes": 291597,
+      "preview": "evidence\\slicing-previews\\rim_seal_insert_tpu-plate.png",
+      "model_printing_time": "5m 29s",
+      "total_estimated_time": "12m 45s",
+      "filament_length_mm": 487.68,
+      "filament_volume_cm3_reported_raw_slicer_units": 1173.0,
+      "filament_volume_cm3_length_derived": 1.1730068742,
+      "filament_weight_g": 1.49,
+      "filament_type": "PETG",
+      "nozzle_diameter": "0.4",
+      "layer_height": "0.2",
+      "printer_model": "Bambu Lab A1 mini",
+      "support_enabled": "0",
+      "gcode_lines": 5834,
+      "warnings_detected": [
+        "    <warning msg=\"bed_temperature_too_high_than_filament\" level=\"3\" error_code =\"1000C001\"  />",
+        "    <warning msg=\"not_support_traditional_timelapse\" level=\"2\" error_code =\"10018003\"  />",
+        "    <warning msg=\"not_support_traditional_timelapse\" level=\"3\" error_code =\"1000C003\"  />"
+      ]
+    },
+    {
+      "part": "rotary_dial",
+      "project": "slicing\\petg-rotary_dial\\rotary_dial.a1-mini.3mf",
+      "project_size_bytes": 393356,
+      "preview": "evidence\\slicing-previews\\rotary_dial-plate.png",
+      "model_printing_time": "27m 56s",
+      "total_estimated_time": "35m 12s",
+      "filament_length_mm": 3777.27,
+      "filament_volume_cm3_reported_raw_slicer_units": 9085.4,
+      "filament_volume_cm3_length_derived": 9.085391395401562,
+      "filament_weight_g": 11.54,
+      "filament_type": "PETG",
+      "nozzle_diameter": "0.4",
+      "layer_height": "0.2",
+      "printer_model": "Bambu Lab A1 mini",
+      "support_enabled": "0",
+      "gcode_lines": 18520,
+      "warnings_detected": [
+        "    <warning msg=\"bed_temperature_too_high_than_filament\" level=\"3\" error_code =\"1000C001\"  />"
+      ]
+    },
+    {
+      "part": "valve_gasket_tpu",
+      "project": "slicing\\petg-valve_gasket_tpu\\valve_gasket_tpu.a1-mini.3mf",
+      "project_size_bytes": 316745,
+      "preview": "evidence\\slicing-previews\\valve_gasket_tpu-plate.png",
+      "model_printing_time": "9m 53s",
+      "total_estimated_time": "17m 8s",
+      "filament_length_mm": 1397.18,
+      "filament_volume_cm3_reported_raw_slicer_units": 3360.62,
+      "filament_volume_cm3_length_derived": 3.360608892090625,
+      "filament_weight_g": 4.27,
+      "filament_type": "PETG",
+      "nozzle_diameter": "0.4",
+      "layer_height": "0.2",
+      "printer_model": "Bambu Lab A1 mini",
+      "support_enabled": "0",
+      "gcode_lines": 6331,
+      "warnings_detected": [
+        "    <warning msg=\"bed_temperature_too_high_than_filament\" level=\"3\" error_code =\"1000C001\"  />"
+      ]
+    }
+  ],
+  "total_filament_weight_g": 49.739999999999995,
+  "scope": "successful sliced-project generation and extracted metrics only; no physical print, watertightness or hot-use validation"
+}

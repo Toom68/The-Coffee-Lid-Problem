@@ -1,6 +1,115 @@
 {
   "schema_version": 1,
-  "artifacts": [],
-  "omitted_artifacts": [],
-  "notes": "populated during final evidence packaging"
+  "run_id": "20261205T064144Z-d5d31d",
+  "status": "provisional-work-in-progress",
+  "entries": [
+    {
+      "path": "run.json",
+      "sha256": "340f7d80aa26c5533900bf1c1e7f1a3ade0d97bbd10215017df8dfda976f5fa2",
+      "bytes": 4726,
+      "status": "current"
+    },
+    {
+      "path": "requirements.csv",
+      "sha256": "4c01a383c36296343f23346c5edcc91ce2780cc4d0d228c8db22af55e891449d",
+      "bytes": 4493,
+      "status": "current"
+    },
+    {
+      "path": "results.csv",
+      "sha256": "dd6d85d19fe09e73811d2e46afcdb0d193d4c0c4d0597b8378ff3273aa4afb14",
+      "bytes": 8491,
+      "status": "current"
+    },
+    {
+      "path": "decisions.md",
+      "sha256": "12e7cd2080ea491da3c1a1b00bb11a0c08cbde44465b34e2f7f1b2d3619b94da",
+      "bytes": 2103,
+      "status": "current"
+    },
+    {
+      "path": "assumptions.md",
+      "sha256": "0add0f284e8b2cf81295426616546254daf816465073153f5f1913d8e589423e",
+      "bytes": 2094,
+      "status": "current"
+    },
+    {
+      "path": "research.md",
+      "sha256": "7d02b2e3d9b7c88238d6a372d4dd6fc0a06cf79274c5863e037a5a72ab223886",
+      "bytes": 975,
+      "status": "current"
+    },
+    {
+      "path": "physical-test-plan.md",
+      "sha256": "14d4acbf95053e46e02eaca6edf3cce080c791680556700f36cf54ae85e468d1",
+      "bytes": 3283,
+      "status": "current"
+    },
+    {
+      "path": "design/parameters.json",
+      "sha256": "0e58f4ab40426da30fdd0407103ae66d3c16049a937f3cab7be5ac46ee259964",
+      "bytes": 2422,
+      "status": "current"
+    },
+    {
+      "path": "exports/candidate-v01/geometry-manifest.json",
+      "sha256": "31c37ca6aa60dbfda11bb1625d720a5869adac390de63757343e5be1db11aaff",
+      "bytes": 6876,
+      "status": "current"
+    },
+    {
+      "path": "evidence/geometry-validation-v01.json",
+      "sha256": "f88a7c104533f23ef070f467bb8ee1e387c4e3d90df719b8b0bb01d710dc34a7",
+      "bytes": 3476,
+      "status": "current"
+    },
+    {
+      "path": "evidence/slicing-summary-v01.json",
+      "sha256": "1e2ab7f26a4c6d798796f79f5d8e4d71b073de164f4f8af1f07787c120de2ed2",
+      "bytes": 4988,
+      "status": "current"
+    },
+    {
+      "path": "evidence/structural-latch-v01.json",
+      "sha256": "4902721f3a505b43ca1d48cf1ed3d742d6e98bdfe1b51f59db0778eab50773a5",
+      "bytes": 1344,
+      "status": "current"
+    },
+    {
+      "path": "cases/preparation/first_order_summary.json",
+      "sha256": "cdab6761e63da47f795b9515df9333ef794c6bac221cfa6676dbecc7c01f1dbb",
+      "bytes": 8330,
+      "status": "current"
+    },
+    {
+      "path": "review/workers/requirements-materials-report.md",
+      "sha256": "2344bf791a188fa7ca457e78c022356129984459d870462d98a71d8f6e6c9ce3",
+      "bytes": 45888,
+      "status": "current"
+    },
+    {
+      "path": "review/workers/architecture-scan-report.md",
+      "sha256": "e87a7c4659a5ff5034ef992387c36d9ba790a93e5ac36bf5c85a385c3f58e936",
+      "bytes": 42894,
+      "status": "current"
+    },
+    {
+      "path": "cases/preparation/fluid-thermal-prep-report.md",
+      "sha256": "3172fb596cb9c55acf5287cc984788721892003fa3a1c5ebb10583a6263fd88f",
+      "bytes": 30913,
+      "status": "current"
+    }
+  ],
+  "artifact_families": {
+    "cad_exports": "exports/candidate-v01",
+    "sliced_projects": "slicing",
+    "solver_cases": "cases",
+    "slicer_previews": "evidence/slicing-previews"
+  },
+  "nonclaims": [
+    "no physical print",
+    "no measured cup fit",
+    "no hot-use or food-contact validation",
+    "no final CFD validation"
+  ]
 }

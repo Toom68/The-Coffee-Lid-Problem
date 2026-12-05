@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "scope": "linear isotropic rectangular-cantilever screening of one rim latch, not a hot compliant snap-fit/contact analysis",
+  "geometry": {
+    "length_mm": 6.0,
+    "width_mm": 8.0,
+    "thickness_mm": 1.2,
+    "imposed_end_deflection_mm": 0.55
+  },
+  "material": {
+    "model": "room-temperature linear PETG screening",
+    "elastic_modulus_mpa": 2000.0,
+    "poisson": 0.38,
+    "source_status": "order-of-magnitude assumption, not measured printed orientation/temperature data"
+  },
+  "mesh": {
+    "nodes": 270,
+    "tetrahedra": 695,
+    "fixed_nodes": 34,
+    "end_nodes": 34
+  },
+  "analytic_reference": {
+    "end_force_n": 17.599999999999998,
+    "max_outer_fiber_stress_mpa": 55.00000000000001
+  },
+  "calculix": {
+    "max_abs_sxx_mpa": 145.2036,
+    "max_abs_stress_component_mpa": 145.2036,
+    "fixed_end_reaction_z_n": -60.446591000000055
+  },
+  "interpretation": "The nominal 0.55 mm bead deflection gives order-55 MPa outer-fibre stress in this stiff 6 mm axial latch. That is high for PETG and ignores hot creep/contact, so nominal v01 rim retention geometry is a design risk requiring longer/compliant latch geometry or reduced interference.",
+  "commands": [
+    "gmsh -3 latch-beam.step -format msh2 -clmin 0.45 -clmax 0.8 -o latch-beam.msh",
+    "ccx -i latch"
+  ]
+}
