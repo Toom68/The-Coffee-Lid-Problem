@@ -1,0 +1,62 @@
+{
+ "tag": "carry-slosh-x_fill0.95_h1.0",
+ "case_id": "carry-slosh-x",
+ "h_mm": 1.0,
+ "fill": 0.95,
+ "sim_time_s": 3.0,
+ "V0_m3_per_mm": 7.21826512e-06,
+ "V0_mL_per_mm": 7.21826512,
+ "massbal_err_pct_final": 0.0009300018617006205,
+ "massbal_err_pct_maxabs": 0.0009300018617006224,
+ "zone_check_err_pct_final": 0.0009300018616923839,
+ "escaped_mL_per_mm": 8.698880093272264e-16,
+ "p_headspace_min_Pa": -716.9609149816018,
+ "p_headspace_max_Pa": 60.18624598562148,
+ "params_revision": "v1.2",
+ "geometry_mm": {
+  "params_revision": "v1.2",
+  "Rw_cup_at_seal": 41.345370370370375,
+  "Ri_lid_at_seal": 40.745370370370374,
+  "Ri_lid_at_deck": 40.199999999999996,
+  "note": "lower cup top edge placed at Ri_lid_at_seal (ledge Rw-Ri dropped); floor radius exact; rim seal closed; flat deck; no shutter/chamfer detail",
+  "Rp": 40.199999999999996,
+  "yd0": 6.4,
+  "yd1": 8.0,
+  "ysp": 0.40000000000000036,
+  "vent": [
+   -30.6,
+   -29.4
+  ],
+  "pipe_wall": 1.4,
+  "spout": [
+   35.0,
+   39.400000000000006
+  ],
+  "Rskirt": 50.8,
+  "rim": [
+   null,
+   null,
+   16.0
+  ],
+  "box": [
+   -58.8,
+   58.8,
+   48.0
+  ],
+  "floor_y": -108.0,
+  "R_floor": 28.0,
+  "seal_y": -6.5
+ },
+ "maxCo_max": 2.0815779,
+ "maxCo_p99": 0.5253544006,
+ "maxAlphaCo_max": 1.5561892,
+ "n_steps": 10394,
+ "version": "14",
+ "build": "14-a4867fc914c1",
+ "exitcodes": "blockMesh exit 0; createZones exit 0; checkMesh exit 0; decomposePar exit 0; foamRun exit 0 wall_s 499; \tMaximum resident set size (kbytes): 160952",
+ "wall_s": 499,
+ "peak_rss_MiB_master_mpirun": 157.2,
+ "vent_Vliq_out_cum_mL_per_mm": 2.10046597571562e-15,
+ "vent_Qliq_out_peak_mLs_per_mm": 5.913639875e-15,
+ "vent_Vair_in_cum_mL_per_mm": 0.002630478799527077
+}

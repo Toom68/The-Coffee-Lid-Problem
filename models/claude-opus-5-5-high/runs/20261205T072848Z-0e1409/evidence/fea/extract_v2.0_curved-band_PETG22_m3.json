@@ -1,0 +1,53 @@
+{
+ "job": "v2.0_curved-band_PETG22_m3",
+ "meta": {
+  "variant": "curved",
+  "bc": "band",
+  "material": "PETG",
+  "temperature_c": 22,
+  "mesh_level": 3,
+  "n_nodes": 25469,
+  "n_elems": 5100,
+  "E": 1500.0,
+  "nu": 0.38,
+  "E_status": "published",
+  "P_ref_N": 200.0,
+  "pressure_MPa": 27.41525544735428,
+  "strip_area_mm2": 7.295208333333297,
+  "h_target": 0.32
+ },
+ "geometry": {
+  "variant": "curved",
+  "bc": "band",
+  "Ri": 47.4,
+  "Ro": 48.6,
+  "Rm": 48.0,
+  "width": 8.0,
+  "t": 1.2,
+  "z_root": 14.4,
+  "z_foot": -6.6,
+  "L": 21.0,
+  "z_band_bot": -5.6,
+  "z_band_top": -3.0,
+  "z_hook_top": -3.5,
+  "z_hook_bot": -5.1,
+  "r_hook": 45.6,
+  "r_strip": 46.55,
+  "strip_w": 0.9499999999999957,
+  "r_bump": 49.4,
+  "z_bump_top": -5.6,
+  "r_bead": 45.0,
+  "lift_peak": 1.7,
+  "lift_rest": 1.55,
+  "lobe_r": 46.9,
+  "a_line": 20.0,
+  "eb_ratio_hook_top": 1.0,
+  "engagement_est_mm": 0.9499999999999957,
+  "sagitta": 0.16657023837314533,
+  "v0_brief_width_formula": "not applicable: params v1 sets FINGER_W directly"
+ },
+ "states": [],
+ "extrapolation_check": {
+  "error": "max() iterable argument is empty"
+ }
+}

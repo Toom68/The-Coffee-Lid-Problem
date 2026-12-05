@@ -33,12 +33,13 @@ local lightweight agents were the cheaper compatible option.
 | D | **CL-1 Twist-Lock Shutter Lid**: zero-insertion-force fingers locked under the bead by a cam ring; conical self-energising seal skirt; flat print-bed deck; rotary sector shutter over an arc spout; permanently open stand-pipe vent | shutter closed, vent open | shutter rotated 50° | cam-locked hooks under bead (no squeeze-on force) | shutter face seal not leak-tight; extra twist action; wider OD; hot material | **selected** |
 | E | Clamp collar gripping the neck below the bead with a threaded band | — | — | screw band | paper neck crushes under hoop clamp; thread on paper impossible | rejected at sketch level |
 
-Selection reasons for D: it is the only option that (1) removes the
-fitting force that crushes paper cups and the friction-only retention that
+Selection reasons for D (as argued at selection time; (1) was later only partly
+supported — see D-08/D-11): it is the only option that (1) removes the
+finger snap-over force that crushes paper cups and the friction-only retention that
 lets lids pop off (cam lock is positive and does not rely on the bead being
 squeezed), (2) has a real carry state that blocks the main spill path while
 keeping a permanent pressure-relief path (contract: a lid may not ignore
-steam pressure), (3) prints with no supports from one flat face, and (4) has
+steam pressure), (3) prints with no supports from one flat face (but the hooks' bead-bearing faces are 1.3–1.8 mm unsupported overhangs, R1 F3), and (4) has
 no non-printed parts. Its cost: two user actions (twist to lock, rotate
 shutter), no leak-tight guarantee at the shutter, a ~103 mm OD and a wider
 lip-to-slot distance than a stock lid.
@@ -109,9 +110,11 @@ the lid as a whole by a two-ring series hoop model
 (`scripts/analytic_screening.py`, rows `fit-analytic`): with 0.6 mm skirt
 interference the skirt alone needs ≈54–108 N to push on (dry paper, μ 0.2–0.4)
 — the cup-crushing problem the design was meant to remove. v1.3 cuts the
-interference to 0.25 mm (≈11–45 N dry, ≈4–17 N wet-paper model). Cost: across
+interference to 0.25 mm (≈22–45 N dry, ≈8–17 N wet-paper model; the earlier "11–45 N" figure in the v1.3 params comment was an arithmetic slip). Cost: across
 the assumed ±0.5 mm radial rim envelope the skirt loses contact on smaller cups,
-so the rim seal becomes sample-dependent (R-ATT-07, R-LEAK-06).
+so the rim seal becomes sample-dependent: contact is lost on cups whose inner
+diameter at the seal plane is *larger* than nominal (R-ATT-07, R-LEAK-06; corrected
+wording per R1 F7).
 
 Not implemented (next iteration, recorded so it is not lost): seal on the bead
 **crown** with a thin downward lip, and give the hooks a ramped upper face so
@@ -144,7 +147,8 @@ v2.0 changes (all in `design/params.py`):
   face) so the hook travels ≈1:1 with CAM_LIFT, now 1.7 mm;
 - hook depth 1.3 → 1.8 mm so the locked finger face (r 45.7) stays outside the
   largest assumed bead (r 45.5); locked hook radius 43.9 → engagement
-  0.6 / 1.1 / 1.6 mm on 89 / 90 / 91 mm rims (rigid estimate);
+  0.6 / 1.1 / 1.6 mm on 89 / 90 / 91 mm rims (rigid estimate — superseded by
+  W3b FEA: 0.18 / 0.68 / 1.18 mm, because the hook moves 0.83 × the lift);
 - hook-to-bead axial gap 0.2 → 0.5 mm.
 
 Costs: lid is 18.4 mm tall over the rim (≈72 mL extra headspace, liquid must
@@ -156,3 +160,42 @@ body orientation, i.e. a separate flat-printed latch ring (4th part).
 W3 was resumed to re-run its param-driven study on v2.0 (D-10).
 W2's CFD was set up on the v1.x deck height (8 mm); its results are labelled as
 v1.x screening of the spout/vent principle, not of the v2.0 export.
+
+## D-10 08:47 W3b re-run on v2.0 (CalculiX)
+
+Root strain 0.80 % peak / 0.73 % rest (< 1.2 % screening limit, all
+materials); cam force 1.18 N/finger; ring torque 0.48–0.61 N·m; hook moves
+0.83 × lift → engagement 0.18 / 0.68 / 1.18 mm on 89 / 90 / 91 mm assumed rims
+(fails 0.5 mm at 89 mm; worst print stack 0.32 mm at 90 mm); hook rise
+0.34–0.38 mm vs 0.5 mm gap; pull-off to the across-layer limit 10.7 N/finger at
+22 °C. W3b also found a CalculiX output-frequency bug that made all v1.3
+pull-off crossing loads unconservative (two-point interpolation); fixed for v2.0.
+Not iterated further: closing the 89 mm gap needs either more lift (which
+the whole-band bound shows pushes root strain to ~2 %) or a measured, narrower
+rim envelope. Left as a recorded failure (R-ATT-07).
+
+## D-11 09:00 Parent drink-45 on v2.0 and review R1 dispositions
+
+Parent ran `cfd_run.sh drink-45 1.0 drink-45_fill0.8_h1.0_v2.0 0.8 3.5 2`
+(exit 0, 484 s, 160 MB): hold-mean spout flow 0.167 mL/s per mm depth vs
+0.39 on the 8 mm deck — the v2.0 deck raise traded drinking onset/flow for
+finger strain. Not iterated (budget).
+
+R1 (`review/R1-review.md`, 2 critical / 7 major / 3 minor) dispositions:
+- F1 hot set, F2 engagement, F3 hook overhang, F4 snap pin, F5 drinking
+  geometry, F6 tip-over two-path leakage, F7 seal direction, F8 lock vs lid
+  spin, F9 CFD evidence, F10 shutter gap film, F12 PP modulus/first-layer lift:
+  **accepted as open findings**; none is resolved by geometry in this run.
+  Coupon tests C1–C3 and T7/T8/T13 additions were added to
+  physical-test-plan.md.
+- F11 stale documents: corrected in report.md, decisions.md (D-08 direction,
+  D-09 engagement, selection wording), assumptions.md, ASSEMBLY.md (spout
+  area 103 mm²), requirements.csv (shutter/15° wording), research.md (v0 note),
+  analytic labels (now use the params revision).
+- **Errata not edited, to keep the hash recorded by W2/W3b
+  (`88d32ca6…e8217`) valid:** `design/params.py` docstring says "REVISION v1"
+  (the `REVISION` constant is "v2.0"); inline comments quote v1 numbers
+  (46.9/48.1/48.4/46.6/50.8/6.2/44.1/13.4, "~11-45 N", "18.5 mm lever",
+  "hook ~1:1"). The computed v2.0 values are 47.4/48.6/48.9/46.9/51.3/14.2/
+  43.9/21.0, 22–45 N dry, 18.7 mm lever, hook 0.83:1 (FEA). Code values, not
+  comments, are authoritative.

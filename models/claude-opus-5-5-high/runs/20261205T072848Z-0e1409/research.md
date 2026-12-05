@@ -210,6 +210,11 @@ and obtainability in Australia confirmed (not checked).
 
 ## 4. Conflicts between requirements
 
+> Parent note: written by W1 against the v0 brief (raised rim, recessed deck,
+> slider). The conflicts still apply to v2.0 with "slider" read as the rotary
+> shutter and the deck now flat; see decisions.md for how each was handled.
+
+
 | Conflict | Why | CL-1 resolution / accepted trade-off |
 |---|---|---|
 | Carry seal vs steam/pressure vent | Sealing all paths traps steam (KeepCup: plug open >65 °C); open vent leaks on tilt/tip/squeeze | Vent permanently open (1.2 mm on 6 mm stand-pipe); accept vent leakage at 45°/90°/squeeze; quantify it (R-LEAK-04/05, R-PRES-03). |

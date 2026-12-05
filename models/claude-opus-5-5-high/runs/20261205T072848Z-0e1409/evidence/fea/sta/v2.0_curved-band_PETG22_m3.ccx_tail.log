@@ -1,0 +1,5 @@
+ time avg. forc= 0.023667
+ largest residual force= 0.196577 in node 15726 and dof 1
+ largest increment of disp= 3.417452e-01
+ largest correction to disp= 3.417452e-01 in node 6926 and dof 1
+

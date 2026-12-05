@@ -24,6 +24,11 @@ from fea_build import MATERIALS  # noqa: E402
 SCR = os.path.join(RR, "scratch", "fea")
 EVD = os.path.join(RR, "evidence", "fea")
 CLAMP_EXCL = 1.0   # mm: elements with centroid within this distance of the clamp are excluded from 'offclamp' peaks
+REV = str(P.REVISION)
+V2 = REV.startswith("v2")
+PREFIX = f"{REV}_" if V2 else ""
+PREF_MAIN = 200.0 if V2 else 60.0   # reference pull-off load of the main decks
+SUF = f"_{REV}" if V2 else ""       # suffix for revision-level evidence files
 MU = (0.2, 0.3, 0.4)  # assumed friction range ring/finger (PETG on PETG, dry) - ASSUMED
 
 
@@ -56,7 +61,10 @@ def by(blocks, kind, setname):
     out = {}
     for b in blocks:
         if b["kind"].startswith(kind) and b["set"] == setname:
-            out[round(b["time"], 6)] = np.array(b["rows"])
+            try:
+                out[round(b["time"], 6)] = np.array(b["rows"], dtype=float)
+            except ValueError:
+                pass  # ragged (truncated) block
     return out
 
 
@@ -186,8 +194,10 @@ def analyse(job):
         rmin = min(radial(meta, meta["bandfull_xyz"][str(int(r[0]))], r[1:4]) for r in ub)
         st["band_r_min"] = rmin
         st["band_penetration_mm"] = max(0.0, lobe_r - rmin)
-        if t in S and t in E:
-            st.update(strain_metrics(S[t], E[t], meta, g["z_root"]))
+        nip = 8 * meta["n_elems"]
+        if not (t in S and t in E and len(S[t]) == nip and len(E[t]) == nip and S[t].shape[1] == 8 and E[t].shape[1] == 8):
+            continue  # incomplete output block (run killed/diverged while writing) - state dropped
+        st.update(strain_metrics(S[t], E[t], meta, g["z_root"]))
         out["states"].append(st)
     return out
 
@@ -261,7 +271,10 @@ def main():
     if os.path.exists(os.path.join(EVD, "run_log.csv")):
         for r in csv.DictReader(open(os.path.join(EVD, "run_log.csv"))):
             runlog[r["job"]] = r
-    jobs = [j for j in jobs if runlog.get(j, {}).get("exit_code") == "0"]  # completed runs only
+    # completed runs; v2.x also keeps runs that diverged late in step 3 (partial L2, labelled)
+    jobs = [j for j in jobs if runlog.get(j, {}).get("exit_code") == "0" or
+            (V2 and runlog.get(j, {}).get("exit_code") not in (None, "") and j.startswith(PREFIX))]
+    jobs = [j for j in jobs if (j.startswith(PREFIX) if V2 else not j.startswith("v2"))]
     for job in jobs:
         res = analyse(job)
         try:
@@ -364,9 +377,14 @@ def main():
                 crit[f"engagement_rim{k}<0"] = interp_cross(Ps, ser(f"engagement_min_mm_rim{k}"), 0.0, rising=False)
             crit["band_reaction<=0 (finger leaves lobe)"] = interp_cross(Ps, ser("F_radial_inward_N"), 0.0, rising=False)
             for k, v in crit.items():
+                rc_ = runlog.get(job, {}).get("exit_code", "")
                 note = lab + f"; reference load ramp 0..{m['P_ref_N']} N/finger; bead load downward on hook top strip {g['strip_w']:.2f} mm"
+                if len(Ps) <= 2:
+                    note += "; WARNING: only P=0 and P_ref were written to the .dat (ccx FILE FREQUENCY applies to prints), so this crossing is a 2-point linear interpolation; W3b incremental re-run showed this is UNCONSERVATIVE (root strain is strongly nonlinear in P)"
+                if rc_ != "0":
+                    note += f"; PARTIAL: ccx rc={rc_} (diverged with fixed increments), last converged P={Ps[-1]:.0f} N"
                 if v is None:
-                    add(c, m, f"P_crit[{k}]", f">{m['P_ref_N']}", "N/finger", "inconclusive", note + "; not reached")
+                    add(c, m, f"P_crit[{k}]", f">{Ps[-1]:.0f}", "N/finger", "inconclusive", note + "; not reached")
                 else:
                     add(c, m, f"P_crit[{k}]", v, "N/finger", "not_applicable", note)
                     add(c, m, f"lid_retention_total[{k}]", v * P.FINGER_N, "N", "not_applicable",
@@ -420,7 +438,7 @@ def main():
             add("guide-allowable-deflection", mm, f"d_allow_t{tt}_a{a_:.1f}", d_allow, "mm", "not_applicable",
                 f"analytical EB: deflection at {lab_} giving root strain = z-allowable {ez:.4f} (PETG 22C, interlayer 18 MPa / 1500 MPa)")
     base = [r for r in results.values() if r["meta"]["material"] == "PETG" and r["meta"]["temperature_c"] == 22
-            and r["meta"]["variant"] == "curved" and r["meta"]["bc"] == "line" and r["meta"]["P_ref_N"] == 60.0]
+            and r["meta"]["variant"] == "curved" and r["meta"]["bc"] == "line" and r["meta"]["P_ref_N"] == PREF_MAIN]
     if base:
         b = max(base, key=lambda r: r["meta"]["mesh_level"])
         s0 = [s for s in b["states"] if s["state"] == "L1-detent-rest"][0]
@@ -439,20 +457,32 @@ def main():
                 add(f"print-err-radial{dt:+.1f}", mb, f"engagement_rest_rimOD{k}", e, "mm",
                     "fail" if e < 0.5 else "inconclusive",
                     f"analytical: hook rest radius {'+' if dt > 0 else '-'}0.2 and lift {'-' if dt > 0 else '+'}0.2 (stacked), hook/lift ratio {ratio_h:.3f} from sim")
-    with open(os.path.join(EVD, "summary.csv"), "w", newline="") as f:
-        wr = csv.DictWriter(f, fieldnames=["case_id", "material", "temperature_c", "mesh_level", "metric", "value", "unit", "status", "notes"])
+    # merge: keep rows of other revisions (pre-W3b rows had no revision column = v1.3)
+    fields = ["revision", "case_id", "material", "temperature_c", "mesh_level", "metric", "value", "unit", "status", "notes"]
+    old = []
+    sp = os.path.join(EVD, "summary.csv")
+    if os.path.exists(sp):
+        for r in csv.DictReader(open(sp, newline="")):
+            if not r.get("revision"):
+                r["revision"] = "v1.3"
+            if r["revision"] != REV:
+                old.append({k: r.get(k, "") for k in fields})
+    for r in rows:
+        r["revision"] = REV
+    with open(sp, "w", newline="") as f:
+        wr = csv.DictWriter(f, fieldnames=fields)
         wr.writeheader()
-        wr.writerows(rows)
-    json.dump({j: r.get("L2_crit") for j, r in results.items()}, open(os.path.join(EVD, "L2_criteria.json"), "w"), indent=1)
+        wr.writerows(old + rows)
+    json.dump({j: r.get("L2_crit") for j, r in results.items()}, open(os.path.join(EVD, f"L2_criteria{SUF}.json"), "w"), indent=1)
     # mesh convergence table
-    with open(os.path.join(EVD, "mesh_convergence.csv"), "w", newline="") as f:
+    with open(os.path.join(EVD, f"mesh_convergence{SUF}.csv"), "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["series", "metric", "state", "m1", "m2", "m3", "change_last_two_pct"])
         for ser_name in ("curved-line", "curved-band"):
             lv = {r["meta"]["mesh_level"]: r for r in results.values()
-                  if r["meta"]["material"] == "PETG" and r["meta"]["temperature_c"] == 22 and r["meta"]["P_ref_N"] == 60.0
+                  if r["meta"]["material"] == "PETG" and r["meta"]["temperature_c"] == 22 and r["meta"]["P_ref_N"] == PREF_MAIN
                   and f"{r['meta']['variant']}-{r['meta']['bc']}" == ser_name}
-            for state, Pq in (("L1-peak-lift", 0), ("L1-detent-rest", 0), ("L2-pull", 60.0)):
+            for state, Pq in (("L1-peak-lift", 0), ("L1-detent-rest", 0), ("L2-pull", 60.0)) + ((("L2-pull", PREF_MAIN),) if V2 else ()):
                 for k in ("F_radial_inward_N", "ezz_root_beamfit", "eps1_max_offclamp", "eps1_max_all", "eps1_max_hookzone",
                           "szz_max_offclamp", "engagement_min_mm_rim90", "hook_edge_uz_mean"):
                     vals = []
@@ -460,16 +490,21 @@ def main():
                         if L_ not in lv:
                             vals.append("")
                             continue
-                        st = [s for s in lv[L_]["states"] if s["state"] == state and abs(s["P_N"] - Pq) < 1e-6]
+                        st = [s for s in lv[L_]["states"] if s["state"] == state and abs(s["P_N"] - Pq) < 1e-3]
                         vals.append(st[0].get(k, "") if st else "")
                     nums = [v for v in vals if v != ""]
                     ch = 100 * (nums[-1] - nums[-2]) / abs(nums[-2]) if len(nums) >= 2 and nums[-2] else ""
                     w.writerow([ser_name, k, f"{state}@P={Pq}"] + [f"{v:.6g}" if v != "" else "" for v in vals] +
                                [f"{ch:.2f}" if ch != "" else ""])
-    with open(os.path.join(EVD, "params_used.txt"), "w") as f:
-        import hashlib
-        h = hashlib.sha256(open(os.path.join(RR, "design", "params.py"), "rb").read()).hexdigest()
-        f.write(f"params.py sha256 at extract time: {h}\nREVISION: {P.REVISION}\n")
+    import hashlib
+    h = hashlib.sha256(open(os.path.join(RR, "design", "params.py"), "rb").read()).hexdigest()
+    pu = os.path.join(EVD, "params_used.txt")
+    lines = open(pu).read().splitlines() if (os.path.exists(pu) and V2) else []
+    lines = [ln if ln.startswith("[revision") else "[revision v1.3] " + ln for ln in lines if ln.strip()]
+    lines = [ln for ln in lines if not ln.startswith(f"[revision {REV}]")]
+    lines += [f"[revision {REV}] params.py sha256 at extract time: {h}", f"[revision {REV}] REVISION: {P.REVISION}"]
+    with open(pu, "w") as f:
+        f.write(chr(10).join(lines) + chr(10))
     plots(results)
     print(f"wrote {len(rows)} rows for {len(results)} jobs")
 
@@ -503,14 +538,14 @@ def plots(results):
         a_.grid(alpha=0.3)
         a_.legend(fontsize=6)
     fig.tight_layout()
-    fig.savefig(os.path.join(EVD, "L2_PETG22_curves.png"), dpi=120)
+    fig.savefig(os.path.join(EVD, f"L2_PETG22_curves{SUF}.png"), dpi=120)
     plt.close(fig)
     # force vs temperature
     fig, ax = plt.subplots(figsize=(6, 4))
     for mat in ("PETG", "PP"):
         pts = sorted((r["meta"]["temperature_c"], [s for s in r["states"] if s["state"] == "L1-peak-lift"][0]["F_radial_inward_N"])
                      for r in results.values() if r["meta"]["material"] == mat and r["meta"]["mesh_level"] == 2
-                     and r["meta"]["variant"] == "curved" and r["meta"]["bc"] == "line" and r["meta"]["P_ref_N"] == 60.0)
+                     and r["meta"]["variant"] == "curved" and r["meta"]["bc"] == "line" and r["meta"]["P_ref_N"] == PREF_MAIN)
         if pts:
             ax.plot(*zip(*pts), "o-", label=f"{mat} (E ratios at >22C assumed)")
     ax.set_xlabel("temperature (C)")
@@ -518,7 +553,7 @@ def plots(results):
     ax.grid(alpha=0.3)
     ax.legend()
     fig.tight_layout()
-    fig.savefig(os.path.join(EVD, "L1_force_vs_T.png"), dpi=120)
+    fig.savefig(os.path.join(EVD, f"L1_force_vs_T{SUF}.png"), dpi=120)
     plt.close(fig)
 
 

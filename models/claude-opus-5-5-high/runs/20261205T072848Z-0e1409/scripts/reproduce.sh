@@ -39,10 +39,17 @@ if [ -f "$RR/slicing/petg/cl1_body_print/cl1_body_print.a1-mini.3mf" ]; then
 fi
 
 if [ "$MODE" = "full" ]; then
-  step "FEA (CalculiX) finger study"
+  step "FEA (CalculiX) finger study: regenerate decks from params, run all, extract"
+  python "$RR/scripts/fea_build.py"
   bash "$RR/scripts/fea_run.sh"
-  step "CFD (OpenFOAM) screening cases"
-  bash "$RR/scripts/cfd_run.sh"
+  python "$RR/scripts/fea_extract.py"
+  step "CFD (OpenFOAM) 2D screening cases on the current params revision"
+  for spec in "drink-45 1.0 drink-45_fill0.8_h1.0_v2.0 0.8 3.5" "drink-60 1.0 drink-60_fill0.8_h1.0 0.8 3.5" \
+              "tip-over 1.0 tip-over_fill0.8_h1.0 0.8 1.5"; do
+    # shellcheck disable=SC2086
+    bash "$RR/scripts/cfd_run.sh" $spec 2
+  done
+  python "$RR/scripts/cfd_extract.py" drink-45_fill0.8_h1.0_v2.0 drink-60_fill0.8_h1.0 tip-over_fill0.8_h1.0
 fi
 
 step "Compile results.csv"

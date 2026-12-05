@@ -1,0 +1,33 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  14
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 14-a4867fc914c1
+Exec   : createZones
+Date   : Dec 05 2026
+Time   : 17:49:21
+Host   : "DESKTOP-K8UGP7P"
+PID    : 12468
+I/O    : uncollated
+Case   : /tmp/w2cfd/drink-45_fill0.8_h1.0
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+Reading "createZonesDict"
+
+    Found 2 contiguous regions with 2(4 8) faces
+    Selecting region 0 with 4 faces as the closest to point (-0.03 0.0072 0.0005)
+    Found 2 contiguous regions with 2(4 8) faces
+    Selecting region 1 with 8 faces as the closest to point (0.0372 0.0072 0.0005)
+End
+

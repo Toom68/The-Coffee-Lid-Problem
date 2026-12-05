@@ -25,12 +25,12 @@ rows = []
 
 
 def add(req, case, metric, value, unit, state, temp="", fill="", notes=""):
-    rows.append(dict(requirement_id=req, case_id=case, candidate_id="CL-1-v1", operating_state=state,
+    rows.append(dict(requirement_id=req, case_id=case, candidate_id="CL-1-" + P.REVISION, operating_state=state,
                      temperature_c=temp, fill_fraction=fill, metric=metric,
                      value=(round(value, 4) if isinstance(value, float) else value), unit=unit,
                      baseline_value="", uncertainty="first-order model-form; see notes", method="analytical",
                      status="inconclusive", evidence_path="evidence/analytic/analytic_results.csv",
-                     geometry_sha256="params-v1", notes=notes))
+                     geometry_sha256="params " + P.REVISION, notes=notes))
 
 
 # ------------------------------------------------------------------ fluid properties
@@ -67,7 +67,7 @@ for f in (0.5, 0.8, 0.95):
 deck_bot = P.DECK_Z - P.DECK_T
 head_vol = math.pi * (P.SEAL_SKIRT_ROOT_R - P.SEAL_SKIRT_T) ** 2 * deck_bot
 add("R-PRES-01", "geometry", "headspace_volume_above_rim_inside_skirt", head_vol / 1000, "mL", "carry",
-    notes="extra headspace added by the 8 mm-high lid (helps foam/slosh, costs height)")
+    notes=f"extra headspace added by the {P.DECK_Z:g} mm-high lid (helps foam/slosh, costs height and delays spout wetting)")
 
 # ------------------------------------------------------------------ sealed-lid pressure (why the vent is permanent)
 for T in (60, 75, 90):
@@ -196,7 +196,7 @@ for T in (60, 75, 90):
 # E values: PETG HF 1810 MPa in-plane (W1 research.md, secondary transcription);
 # paper/board 4000 MPa dry and 1000 MPa wet are ASSUMED orders of magnitude.
 r_s = P.cup_inner_r(P.SEAL_LIP_Z)
-for interf in (0.15, 0.3, 0.6):
+for interf in sorted({0.15, 0.3, 0.6, P.SEAL_LIP_INTERF}):
     for e_paper, lab in ((4000.0, "dry"), (1000.0, "wet")):
         for mu in (0.2, 0.4):
             b = 3.0

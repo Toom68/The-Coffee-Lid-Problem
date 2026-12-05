@@ -1,0 +1,2483 @@
+{
+ "run_id": "20261205T072848Z-0e1409",
+ "n_files": 412,
+ "total_bytes": 48781805,
+ "largest_file_bytes": 5002746,
+ "omitted": {
+  "scratch/": "git-ignored: OpenFOAM time directories, CalculiX .frd/meshes, superseded v1 slices (scratch/slicing_v1), logs. Regenerate with scripts/reproduce.sh full (CFD/FEA) and scripts/slice_all.ps1."
+ },
+ "artifacts": [
+  {
+   "path": ".gitattributes",
+   "bytes": 261,
+   "sha256": "ef58ba477f585839057a64e06d5ce920afa3d3f8c78358342b1ac4b3df683d63",
+   "purpose": "run record / documentation"
+  },
+  {
+   "path": "README.md",
+   "bytes": 3592,
+   "sha256": "de6f2ce710896d68b2c7d913866127ecbffd42cbd12ff28f459ee7b598a81324",
+   "purpose": "run record / documentation"
+  },
+  {
+   "path": "assumptions.md",
+   "bytes": 3226,
+   "sha256": "96adb5ea1b4df34b4397cb10ba2e33c97b664e59baca3921fea89d2d41ea4f48",
+   "purpose": "run record / documentation"
+  },
+  {
+   "path": "cases/cfd/carry-slosh-x_fill0.95_h1.0/0/U",
+   "bytes": 573,
+   "sha256": "12b847bf28db57ca561d9f4bb2d2b2323edce310095fd72fcb16d7b97f5898c1",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/carry-slosh-x_fill0.95_h1.0/0/alpha.water",
+   "bytes": 704,
+   "sha256": "3140da3990f8ff28ab4612315210e2d32bc7f80e2b277e3604725ea4f5655651",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/carry-slosh-x_fill0.95_h1.0/0/p_rgh",
+   "bytes": 563,
+   "sha256": "50752ef91dd3cd3d6a7f48e631df617667915d54c5d65f5a3e385c832d7d2b64",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/carry-slosh-x_fill0.95_h1.0/case_meta.json",
+   "bytes": 1420,
+   "sha256": "1fd44b13320f2c201b3cf0748fdebcb19b0e0b97419542cb87e8af926a8a9520",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/carry-slosh-x_fill0.95_h1.0/constant/dynamicMeshDict",
+   "bytes": 11278,
+   "sha256": "5181064d274bae14d513bfd3c974806afd6428ba109a98f8fc68dbf1104da1cf",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/carry-slosh-x_fill0.95_h1.0/constant/g",
+   "bytes": 390,
+   "sha256": "bf047f28f1e847efb57656166ae1eb93e72445ba8ce540db8a1640ad678e28ce",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/carry-slosh-x_fill0.95_h1.0/constant/momentumTransport",
+   "bytes": 363,
+   "sha256": "07aa174bfa9208843d8dad5898c9cbcc1220e5c17e104e64a7e69e1efe7d2cae",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/carry-slosh-x_fill0.95_h1.0/constant/phaseProperties",
+   "bytes": 371,
+   "sha256": "6837abedbb119c12bbfdfa6bfcc1d485f49f152c37d0e0cc6894302999c9e87f",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/carry-slosh-x_fill0.95_h1.0/constant/physicalProperties.air",
+   "bytes": 391,
+   "sha256": "ecc12ebdcbc1a70db314238cdfb4282584810e829da5e588bfc8e19513b57b7d",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/carry-slosh-x_fill0.95_h1.0/constant/physicalProperties.water",
+   "bytes": 395,
+   "sha256": "3cfbf60c1bd437deb53c87afe9a2f4a87f2ed862a2eba2e567ee34cd8b1b8852",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/carry-slosh-x_fill0.95_h1.0/system/blockMeshDict",
+   "bytes": 10590,
+   "sha256": "718fe17b0d4bd82b854401b9f2b00b9c655cd968fb608ad64b5fb44ce9870f81",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/carry-slosh-x_fill0.95_h1.0/system/controlDict",
+   "bytes": 2449,
+   "sha256": "3a7d784559815a60c6ccfacba726538976ec8319f7b237fcd221f4f36003e03c",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/carry-slosh-x_fill0.95_h1.0/system/createZonesDict",
+   "bytes": 436,
+   "sha256": "4452e9b288d065ae695b219c2bbff0f5c6bafc7f240c4dbb78da5d7d6f2e4386",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/carry-slosh-x_fill0.95_h1.0/system/decomposeParDict",
+   "bytes": 407,
+   "sha256": "6132a37148fe47908c9f10e74206620e55a5595c6c88a0119a7e102e2a63a857",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/carry-slosh-x_fill0.95_h1.0/system/fvSchemes",
+   "bytes": 704,
+   "sha256": "a5c7f30173a5fd34cdc2f110c329151446ccc59a6404cf5ed5a14b37ff979d84",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/carry-slosh-x_fill0.95_h1.0/system/fvSolution",
+   "bytes": 1012,
+   "sha256": "8e80b345f3de931ca9c3da4de6d9c9350a1e5c86901f31ee3beaeb12d32d04e7",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h0.7/0/U",
+   "bytes": 573,
+   "sha256": "12b847bf28db57ca561d9f4bb2d2b2323edce310095fd72fcb16d7b97f5898c1",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h0.7/0/alpha.water",
+   "bytes": 703,
+   "sha256": "877976f831d3b4a522223e77c8e07264c2493a1a67cac70cf11a88cbdaca475e",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h0.7/0/p_rgh",
+   "bytes": 563,
+   "sha256": "50752ef91dd3cd3d6a7f48e631df617667915d54c5d65f5a3e385c832d7d2b64",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h0.7/case_meta.json",
+   "bytes": 1419,
+   "sha256": "0ae7547f97d39c2cd020b2d211149f71302961dbd3646b69b488d59e97f96d11",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h0.7/constant/dynamicMeshDict",
+   "bytes": 765,
+   "sha256": "0880029dbc567e8492d45d09633ef6ec59d4b921e8b4cc9f8282362f19a65ee8",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h0.7/constant/g",
+   "bytes": 390,
+   "sha256": "bf047f28f1e847efb57656166ae1eb93e72445ba8ce540db8a1640ad678e28ce",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h0.7/constant/momentumTransport",
+   "bytes": 363,
+   "sha256": "07aa174bfa9208843d8dad5898c9cbcc1220e5c17e104e64a7e69e1efe7d2cae",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h0.7/constant/phaseProperties",
+   "bytes": 371,
+   "sha256": "6837abedbb119c12bbfdfa6bfcc1d485f49f152c37d0e0cc6894302999c9e87f",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h0.7/constant/physicalProperties.air",
+   "bytes": 391,
+   "sha256": "ecc12ebdcbc1a70db314238cdfb4282584810e829da5e588bfc8e19513b57b7d",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h0.7/constant/physicalProperties.water",
+   "bytes": 395,
+   "sha256": "3cfbf60c1bd437deb53c87afe9a2f4a87f2ed862a2eba2e567ee34cd8b1b8852",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h0.7/system/blockMeshDict",
+   "bytes": 10754,
+   "sha256": "d833af968a156fd3bdea4a694ae530ccbd4619a1b56100ec462d2ac67fbee34a",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h0.7/system/controlDict",
+   "bytes": 2957,
+   "sha256": "dede15adec631a13744d3cb9d18ed36e22a0044fbb6129c81de5b6cc53ca904f",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h0.7/system/createZonesDict",
+   "bytes": 537,
+   "sha256": "3a1dd634371ae52b6f3206d922cd7c865e3e0629cce7d591715cca1611d296d8",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h0.7/system/decomposeParDict",
+   "bytes": 407,
+   "sha256": "6132a37148fe47908c9f10e74206620e55a5595c6c88a0119a7e102e2a63a857",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h0.7/system/fvSchemes",
+   "bytes": 704,
+   "sha256": "a5c7f30173a5fd34cdc2f110c329151446ccc59a6404cf5ed5a14b37ff979d84",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h0.7/system/fvSolution",
+   "bytes": 1012,
+   "sha256": "8e80b345f3de931ca9c3da4de6d9c9350a1e5c86901f31ee3beaeb12d32d04e7",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0/0/U",
+   "bytes": 573,
+   "sha256": "12b847bf28db57ca561d9f4bb2d2b2323edce310095fd72fcb16d7b97f5898c1",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0/0/alpha.water",
+   "bytes": 703,
+   "sha256": "877976f831d3b4a522223e77c8e07264c2493a1a67cac70cf11a88cbdaca475e",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0/0/p_rgh",
+   "bytes": 563,
+   "sha256": "50752ef91dd3cd3d6a7f48e631df617667915d54c5d65f5a3e385c832d7d2b64",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0/case_meta.json",
+   "bytes": 1389,
+   "sha256": "96d6ef71ea305c56c7512287507683252527ed65a7f7ae17150251c95e65dbcb",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0/constant/dynamicMeshDict",
+   "bytes": 765,
+   "sha256": "0880029dbc567e8492d45d09633ef6ec59d4b921e8b4cc9f8282362f19a65ee8",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0/constant/g",
+   "bytes": 390,
+   "sha256": "bf047f28f1e847efb57656166ae1eb93e72445ba8ce540db8a1640ad678e28ce",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0/constant/momentumTransport",
+   "bytes": 363,
+   "sha256": "07aa174bfa9208843d8dad5898c9cbcc1220e5c17e104e64a7e69e1efe7d2cae",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0/constant/phaseProperties",
+   "bytes": 371,
+   "sha256": "6837abedbb119c12bbfdfa6bfcc1d485f49f152c37d0e0cc6894302999c9e87f",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0/constant/physicalProperties.air",
+   "bytes": 391,
+   "sha256": "ecc12ebdcbc1a70db314238cdfb4282584810e829da5e588bfc8e19513b57b7d",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0/constant/physicalProperties.water",
+   "bytes": 395,
+   "sha256": "3cfbf60c1bd437deb53c87afe9a2f4a87f2ed862a2eba2e567ee34cd8b1b8852",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0/system/blockMeshDict",
+   "bytes": 10725,
+   "sha256": "6f1df5cdc4e7687bae54ec4de600ce42042592239874ee2de8239cbf10b9fbcf",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0/system/controlDict",
+   "bytes": 2957,
+   "sha256": "dede15adec631a13744d3cb9d18ed36e22a0044fbb6129c81de5b6cc53ca904f",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0/system/createZonesDict",
+   "bytes": 537,
+   "sha256": "3a1dd634371ae52b6f3206d922cd7c865e3e0629cce7d591715cca1611d296d8",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0/system/decomposeParDict",
+   "bytes": 407,
+   "sha256": "6132a37148fe47908c9f10e74206620e55a5595c6c88a0119a7e102e2a63a857",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0/system/fvSchemes",
+   "bytes": 704,
+   "sha256": "a5c7f30173a5fd34cdc2f110c329151446ccc59a6404cf5ed5a14b37ff979d84",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0/system/fvSolution",
+   "bytes": 1012,
+   "sha256": "8e80b345f3de931ca9c3da4de6d9c9350a1e5c86901f31ee3beaeb12d32d04e7",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0_v2.0/0/U",
+   "bytes": 573,
+   "sha256": "12b847bf28db57ca561d9f4bb2d2b2323edce310095fd72fcb16d7b97f5898c1",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0_v2.0/0/alpha.water",
+   "bytes": 703,
+   "sha256": "877976f831d3b4a522223e77c8e07264c2493a1a67cac70cf11a88cbdaca475e",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0_v2.0/0/p_rgh",
+   "bytes": 563,
+   "sha256": "50752ef91dd3cd3d6a7f48e631df617667915d54c5d65f5a3e385c832d7d2b64",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0_v2.0/case_meta.json",
+   "bytes": 1405,
+   "sha256": "d31ea5510bcbda38444d1e124e01b3ced0673bd157aede0780f6a0131e2ca9d1",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0_v2.0/constant/dynamicMeshDict",
+   "bytes": 765,
+   "sha256": "ad1514b4252e52392542dea1fa5b36e5d0b54afdff1f26f124e30c2252bda288",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0_v2.0/constant/g",
+   "bytes": 390,
+   "sha256": "bf047f28f1e847efb57656166ae1eb93e72445ba8ce540db8a1640ad678e28ce",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0_v2.0/constant/momentumTransport",
+   "bytes": 363,
+   "sha256": "07aa174bfa9208843d8dad5898c9cbcc1220e5c17e104e64a7e69e1efe7d2cae",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0_v2.0/constant/phaseProperties",
+   "bytes": 371,
+   "sha256": "6837abedbb119c12bbfdfa6bfcc1d485f49f152c37d0e0cc6894302999c9e87f",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0_v2.0/constant/physicalProperties.air",
+   "bytes": 391,
+   "sha256": "ecc12ebdcbc1a70db314238cdfb4282584810e829da5e588bfc8e19513b57b7d",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0_v2.0/constant/physicalProperties.water",
+   "bytes": 395,
+   "sha256": "3cfbf60c1bd437deb53c87afe9a2f4a87f2ed862a2eba2e567ee34cd8b1b8852",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0_v2.0/system/blockMeshDict",
+   "bytes": 10767,
+   "sha256": "8f7cf07805395e6bb5001c7fffc0d97ea98fbe188a2c335ef10e27846a012900",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0_v2.0/system/controlDict",
+   "bytes": 2957,
+   "sha256": "dede15adec631a13744d3cb9d18ed36e22a0044fbb6129c81de5b6cc53ca904f",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0_v2.0/system/createZonesDict",
+   "bytes": 537,
+   "sha256": "fedbc70fa61e74cfefbe43eb1b64372937aa09a9fd724da7f09a76695352148e",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0_v2.0/system/decomposeParDict",
+   "bytes": 407,
+   "sha256": "6132a37148fe47908c9f10e74206620e55a5595c6c88a0119a7e102e2a63a857",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0_v2.0/system/fvSchemes",
+   "bytes": 704,
+   "sha256": "a5c7f30173a5fd34cdc2f110c329151446ccc59a6404cf5ed5a14b37ff979d84",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-45_fill0.8_h1.0_v2.0/system/fvSolution",
+   "bytes": 1012,
+   "sha256": "8e80b345f3de931ca9c3da4de6d9c9350a1e5c86901f31ee3beaeb12d32d04e7",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-60_fill0.8_h1.0/0/U",
+   "bytes": 573,
+   "sha256": "12b847bf28db57ca561d9f4bb2d2b2323edce310095fd72fcb16d7b97f5898c1",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-60_fill0.8_h1.0/0/alpha.water",
+   "bytes": 703,
+   "sha256": "877976f831d3b4a522223e77c8e07264c2493a1a67cac70cf11a88cbdaca475e",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-60_fill0.8_h1.0/0/p_rgh",
+   "bytes": 563,
+   "sha256": "50752ef91dd3cd3d6a7f48e631df617667915d54c5d65f5a3e385c832d7d2b64",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-60_fill0.8_h1.0/case_meta.json",
+   "bytes": 1405,
+   "sha256": "2b9b90c09d4ad4b78036f8641684e75e019829a179f017ac9c4b52fc83df54ee",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-60_fill0.8_h1.0/constant/dynamicMeshDict",
+   "bytes": 765,
+   "sha256": "2ac1137ea543c596896ad847ebbf7da3791f5251991e5513fdbcc91bc54cbf58",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-60_fill0.8_h1.0/constant/g",
+   "bytes": 390,
+   "sha256": "bf047f28f1e847efb57656166ae1eb93e72445ba8ce540db8a1640ad678e28ce",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-60_fill0.8_h1.0/constant/momentumTransport",
+   "bytes": 363,
+   "sha256": "07aa174bfa9208843d8dad5898c9cbcc1220e5c17e104e64a7e69e1efe7d2cae",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-60_fill0.8_h1.0/constant/phaseProperties",
+   "bytes": 371,
+   "sha256": "6837abedbb119c12bbfdfa6bfcc1d485f49f152c37d0e0cc6894302999c9e87f",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-60_fill0.8_h1.0/constant/physicalProperties.air",
+   "bytes": 391,
+   "sha256": "ecc12ebdcbc1a70db314238cdfb4282584810e829da5e588bfc8e19513b57b7d",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-60_fill0.8_h1.0/constant/physicalProperties.water",
+   "bytes": 395,
+   "sha256": "3cfbf60c1bd437deb53c87afe9a2f4a87f2ed862a2eba2e567ee34cd8b1b8852",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-60_fill0.8_h1.0/system/blockMeshDict",
+   "bytes": 10767,
+   "sha256": "8f7cf07805395e6bb5001c7fffc0d97ea98fbe188a2c335ef10e27846a012900",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-60_fill0.8_h1.0/system/controlDict",
+   "bytes": 2957,
+   "sha256": "dede15adec631a13744d3cb9d18ed36e22a0044fbb6129c81de5b6cc53ca904f",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-60_fill0.8_h1.0/system/createZonesDict",
+   "bytes": 537,
+   "sha256": "fedbc70fa61e74cfefbe43eb1b64372937aa09a9fd724da7f09a76695352148e",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-60_fill0.8_h1.0/system/decomposeParDict",
+   "bytes": 407,
+   "sha256": "6132a37148fe47908c9f10e74206620e55a5595c6c88a0119a7e102e2a63a857",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-60_fill0.8_h1.0/system/fvSchemes",
+   "bytes": 704,
+   "sha256": "a5c7f30173a5fd34cdc2f110c329151446ccc59a6404cf5ed5a14b37ff979d84",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/drink-60_fill0.8_h1.0/system/fvSolution",
+   "bytes": 1012,
+   "sha256": "8e80b345f3de931ca9c3da4de6d9c9350a1e5c86901f31ee3beaeb12d32d04e7",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/tip-over_fill0.8_h1.0/0/U",
+   "bytes": 573,
+   "sha256": "12b847bf28db57ca561d9f4bb2d2b2323edce310095fd72fcb16d7b97f5898c1",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/tip-over_fill0.8_h1.0/0/alpha.water",
+   "bytes": 703,
+   "sha256": "877976f831d3b4a522223e77c8e07264c2493a1a67cac70cf11a88cbdaca475e",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/tip-over_fill0.8_h1.0/0/p_rgh",
+   "bytes": 563,
+   "sha256": "50752ef91dd3cd3d6a7f48e631df617667915d54c5d65f5a3e385c832d7d2b64",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/tip-over_fill0.8_h1.0/case_meta.json",
+   "bytes": 1408,
+   "sha256": "1e9e5432087ebad3dbc50d02eca934a9d7ccc9204a07d8ffdc9311d832b37beb",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/tip-over_fill0.8_h1.0/constant/dynamicMeshDict",
+   "bytes": 1377,
+   "sha256": "c87a3473c7ee4534dfb9423469afc1acdd05ac2e67b90117d2cca0ee10872880",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/tip-over_fill0.8_h1.0/constant/g",
+   "bytes": 390,
+   "sha256": "bf047f28f1e847efb57656166ae1eb93e72445ba8ce540db8a1640ad678e28ce",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/tip-over_fill0.8_h1.0/constant/momentumTransport",
+   "bytes": 363,
+   "sha256": "07aa174bfa9208843d8dad5898c9cbcc1220e5c17e104e64a7e69e1efe7d2cae",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/tip-over_fill0.8_h1.0/constant/phaseProperties",
+   "bytes": 371,
+   "sha256": "6837abedbb119c12bbfdfa6bfcc1d485f49f152c37d0e0cc6894302999c9e87f",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/tip-over_fill0.8_h1.0/constant/physicalProperties.air",
+   "bytes": 391,
+   "sha256": "ecc12ebdcbc1a70db314238cdfb4282584810e829da5e588bfc8e19513b57b7d",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/tip-over_fill0.8_h1.0/constant/physicalProperties.water",
+   "bytes": 395,
+   "sha256": "3cfbf60c1bd437deb53c87afe9a2f4a87f2ed862a2eba2e567ee34cd8b1b8852",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/tip-over_fill0.8_h1.0/system/blockMeshDict",
+   "bytes": 10635,
+   "sha256": "6bbbc1893864d0be2c74611de1bbfeca757b7c10e065e0d3909aca7d85acf72d",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/tip-over_fill0.8_h1.0/system/controlDict",
+   "bytes": 2451,
+   "sha256": "3ae1c402b326e757a6840f189e7464580e5851492961e4f193d2629b20cf71bf",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/tip-over_fill0.8_h1.0/system/createZonesDict",
+   "bytes": 436,
+   "sha256": "8b83ab0d76c4eb7358bcc0fe46462abbdf1cd5e21bd9bfa4d8a4b1011d0cbac3",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/tip-over_fill0.8_h1.0/system/decomposeParDict",
+   "bytes": 407,
+   "sha256": "6132a37148fe47908c9f10e74206620e55a5595c6c88a0119a7e102e2a63a857",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/tip-over_fill0.8_h1.0/system/fvSchemes",
+   "bytes": 704,
+   "sha256": "a5c7f30173a5fd34cdc2f110c329151446ccc59a6404cf5ed5a14b37ff979d84",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/cfd/tip-over_fill0.8_h1.0/system/fvSolution",
+   "bytes": 1012,
+   "sha256": "8e80b345f3de931ca9c3da4de6d9c9350a1e5c86901f31ee3beaeb12d32d04e7",
+   "purpose": "OpenFOAM case dictionaries"
+  },
+  {
+   "path": "cases/fea/README.md",
+   "bytes": 1229,
+   "sha256": "0fc2ac1008f380a762aaff36b2f6fb018e916e90c35fe281780775343c15f961",
+   "purpose": "CalculiX input decks"
+  },
+  {
+   "path": "cases/fea/curved-band_PETG22_m2.inp",
+   "bytes": 232028,
+   "sha256": "dcc770c2bcf66e77bf7bf67e2d9757a855f8684ccacf56a66c01a46004597905",
+   "purpose": "CalculiX input decks"
+  },
+  {
+   "path": "cases/fea/curved-line_PETG22_m1.inp",
+   "bytes": 86271,
+   "sha256": "cb481a70538adbbbb0c3275ecc0748109c7cce84d1b349abb0e19a64ab932804",
+   "purpose": "CalculiX input decks"
+  },
+  {
+   "path": "cases/fea/curved-line_PETG22_m2.inp",
+   "bytes": 230996,
+   "sha256": "96f0af4c4da229319ee0c15d02779e7739d12f0a2ddf3ec6fc7e6ac20a7483f5",
+   "purpose": "CalculiX input decks"
+  },
+  {
+   "path": "decisions.md",
+   "bytes": 13120,
+   "sha256": "ba094de2e34322c025962a86d021a2b51a5724daf76e1b6de1ff5c0985f61ecf",
+   "purpose": "run record / documentation"
+  },
+  {
+   "path": "design/__pycache__/cl1_cad.cpython-312.pyc",
+   "bytes": 21143,
+   "sha256": "7b2f5e82ca80f8eb8d8bdb0a87df5d8d5ecf1ccc3a4b41dfcf9d9fc4ed049638",
+   "purpose": "authoritative parametric CAD source"
+  },
+  {
+   "path": "design/__pycache__/params.cpython-312.pyc",
+   "bytes": 4175,
+   "sha256": "1a5a95edd303dea6aaf38b320b69cfe04dba25cc3049e7417f3347ac1d5f92ed",
+   "purpose": "authoritative parametric CAD source"
+  },
+  {
+   "path": "design/__pycache__/params.cpython-313.pyc",
+   "bytes": 4152,
+   "sha256": "da8b8582d7bcd5050767dc21f059fe4f983e903cedd1ad9c693b607291493bca",
+   "purpose": "authoritative parametric CAD source"
+  },
+  {
+   "path": "design/cl1_cad.py",
+   "bytes": 10793,
+   "sha256": "f058d64b70a4385a83207563d23ef21be1a0e8ae9b129039321cf7a6abc52dbe",
+   "purpose": "authoritative parametric CAD source"
+  },
+  {
+   "path": "design/params.py",
+   "bytes": 6752,
+   "sha256": "88d32ca65369152451acf9df75121bb85469205c73fd174ef6e421eac50e8217",
+   "purpose": "authoritative parametric CAD source"
+  },
+  {
+   "path": "evidence/analytic/analytic_results.csv",
+   "bytes": 24783,
+   "sha256": "73856cdb1df659540a1b2b58ab29798f8d334111bbfaff85f5fd80b63b492e4f",
+   "purpose": "first-order analytical screening"
+  },
+  {
+   "path": "evidence/analytic/analytic_results.json",
+   "bytes": 51225,
+   "sha256": "f1fbb07e1779a11bb8bee8ecdaba395f76a932b73b56ae5b76724bd9b92fc08d",
+   "purpose": "first-order analytical screening"
+  },
+  {
+   "path": "evidence/analytic/analytic_stdout.log",
+   "bytes": 10677,
+   "sha256": "6ff24dd6bcb4ff5af64c3bf262e432da83f6ef116a033a9415e92814020d08a0",
+   "purpose": "first-order analytical screening"
+  },
+  {
+   "path": "evidence/cad/cad_report.json",
+   "bytes": 5147,
+   "sha256": "554d4c24bde9ac72f8550698ecaa14a25307846c5a7cdb1bf9a335dfa4f8db80",
+   "purpose": "CAD checks, section and exploded views"
+  },
+  {
+   "path": "evidence/cad/exploded_view.png",
+   "bytes": 211094,
+   "sha256": "dccacab79327fbb0e343b4ee0538a2188b006e4959e815988aea1c8bfe569c0f",
+   "purpose": "CAD checks, section and exploded views"
+  },
+  {
+   "path": "evidence/cad/section_views.png",
+   "bytes": 98731,
+   "sha256": "18a5830563cb499525cae7845b52e8d421bd13bf7a38f0c6741d807aec535a8a",
+   "purpose": "CAD checks, section and exploded views"
+  },
+  {
+   "path": "evidence/cad/top_views.png",
+   "bytes": 124870,
+   "sha256": "829c8e861a9628e7f1e198901ad89415c7bed85be7994f8b79bdf8050a3624eb",
+   "purpose": "CAD checks, section and exploded views"
+  },
+  {
+   "path": "evidence/cfd/carry-slosh-x_fill0.95_h1.0.png",
+   "bytes": 73337,
+   "sha256": "df403d7c57ba84060406d249dd67772dd328533ba080ef8b686d68efe2bc2bea",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/carry-slosh-x_fill0.95_h1.0_blockMesh.log",
+   "bytes": 7782,
+   "sha256": "fe640c8ce706c4e4653d0b3ba6f433e857f2489252e37ba73f4dbe905ad6fec9",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/carry-slosh-x_fill0.95_h1.0_build.log",
+   "bytes": 1421,
+   "sha256": "a54f4592aa9f80b347dbc9bc68a7b072b6c9dd35744bd25483f5ea272338514a",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/carry-slosh-x_fill0.95_h1.0_checkMesh.log",
+   "bytes": 2757,
+   "sha256": "cd5bd9ce1dbda50c168a8d254b27aacdcd8d7735358f4ab67d8829a16682d2d2",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/carry-slosh-x_fill0.95_h1.0_createZones.log",
+   "bytes": 1126,
+   "sha256": "e8e845ecdbb733c21cfafcb0fdc1282ecfc1d903084d2725976d5392d9059385",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/carry-slosh-x_fill0.95_h1.0_end.log",
+   "bytes": 21,
+   "sha256": "965e8128ad5c2e7d825526dc1d71f325766062d03690f5e6f9693d9ed1ac8f97",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/carry-slosh-x_fill0.95_h1.0_exitcodes.log",
+   "bytes": 143,
+   "sha256": "2b5bd82e4772168f9d5d4ad41b6908b7789501967a54b5c5968483cc78c0b547",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/carry-slosh-x_fill0.95_h1.0_foamRun_headtail.log",
+   "bytes": 11180,
+   "sha256": "8bb5e557ecf7350ea007506311a22af02c8496d1b912e4b7aecf1affdf0ed5ed",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/carry-slosh-x_fill0.95_h1.0_metrics.json",
+   "bytes": 1693,
+   "sha256": "fd68784371023ddd373863aececf02bcfcf3c9b3da0f7df5abf6df0439a201bc",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/carry-slosh-x_fill0.95_h1.0_start.log",
+   "bytes": 21,
+   "sha256": "1a38df2940ac1417d74f86cdaf7feeec4021c4dbaebf3aa73dab819ff74069af",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/carry-slosh-x_fill0.95_h1.0_timeseries.csv",
+   "bytes": 122724,
+   "sha256": "5dad60a008abce2fc2196720faee5fe1d5b3d3aeb559902cba10d1d6db0eeabe",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h0.7.png",
+   "bytes": 56000,
+   "sha256": "c8f02513b4a1e2263ab07653201b3ece30d2b8b71dc79b931ce430f334387cc0",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h0.7_blockMesh.log",
+   "bytes": 7994,
+   "sha256": "9830c7293084bd80ab59e0965b70cb10376029c8aaa9f225241575b27a2c528d",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h0.7_build.log",
+   "bytes": 1420,
+   "sha256": "a4a9cf7e40fc4b597318456b8e6f6f8e02ff8962953b666f5125aa899a84b298",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h0.7_checkMesh.log",
+   "bytes": 2764,
+   "sha256": "66473aad52b05f528a9cf4fe1d3985c094f567bd2f2bcaefaf0f6ca0fae03658",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h0.7_createZones.log",
+   "bytes": 1257,
+   "sha256": "ef68156afa8aff565df64b0c00405523e55f7fda12c036480cdbc21ae3c361e7",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h0.7_end.log",
+   "bytes": 21,
+   "sha256": "1de600eec9d4e9f0d9d043c1ba20fa150656ed84c36d04351f6f4eef1b99e374",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h0.7_exitcodes.log",
+   "bytes": 144,
+   "sha256": "332d9526aadbf1bf3eb0632d8fed14354f0f76e1e1268da77e16a2df2ea80ac2",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h0.7_foamRun_headtail.log",
+   "bytes": 10833,
+   "sha256": "2b0f3b6860ae22b0fdc2ce944c6b26e36b5173fe318d34a10f79ff855b317c32",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h0.7_metrics.json",
+   "bytes": 2115,
+   "sha256": "9ccd3fc777f71deb1a1b1ffa28dcb627673cfff044c44ab1a63dc38ac95e8f86",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h0.7_start.log",
+   "bytes": 21,
+   "sha256": "6898c8b227a622242a237a81c4ffa80cc38c84c6050174f5f1d42527e8d28ab6",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h0.7_timeseries.csv",
+   "bytes": 208020,
+   "sha256": "3ab94caa0d47d8e527118ec64f5af0b9f1bb32dd480e5ecd2d9363a18f32d9fc",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0.png",
+   "bytes": 56315,
+   "sha256": "be988989d58ec2b6bae66a0746e791af8d0d913565d9c3073667bbe97aec0adc",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_blockMesh.log",
+   "bytes": 7928,
+   "sha256": "2047da62b90c4b44d203a25748f0824da81114ba9f59b5c9508ca4fec899f1c8",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_build.log",
+   "bytes": 1390,
+   "sha256": "e443b08d25073244258d58e190b320afdc5ce4bcb057cfa5a17f00d09f9c72dc",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_checkMesh.log",
+   "bytes": 2751,
+   "sha256": "3f2a7a595d266dfc4c98b9f84503483d1d0b3ca829788fd8ba14b6535d256784",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_createZones.log",
+   "bytes": 1254,
+   "sha256": "a61a2947cd590898cc26efdaaee599cc069502ba1cd4604c2baaf8cc6229b3cd",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_end.log",
+   "bytes": 21,
+   "sha256": "1a38df2940ac1417d74f86cdaf7feeec4021c4dbaebf3aa73dab819ff74069af",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_exitcodes.log",
+   "bytes": 143,
+   "sha256": "53863673eee50bcaf562ad9470838c07989cf245af940d0e348a3653b1ecbf01",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_foamRun_headtail.log",
+   "bytes": 10817,
+   "sha256": "b22c6e681da6b011560287add9abcf3ece0ad03ac6041b30dc2b54c888bf7c54",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_metrics.json",
+   "bytes": 2101,
+   "sha256": "6945f2dd31d31084f6f5deced9a40685a36db827a8fc8f0b514601364824eeba",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_start.log",
+   "bytes": 21,
+   "sha256": "452c944d2946207895bcd2efd60bf41c6170238de0e2deb330c1be07f9ea633e",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_timeseries.csv",
+   "bytes": 208544,
+   "sha256": "3b32e597c96485927412948f0db0020964250885444d2cf8324db75d8f08b491",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_v2.0.png",
+   "bytes": 65628,
+   "sha256": "36cb01effd5375d5ad481bffa0f0f5c964b7b9fa8319cdbf23cb731a33200ba8",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_v2.0_blockMesh.log",
+   "bytes": 7411,
+   "sha256": "b7757dc48d2d5917ba9617556764198fa59de4ef6a5e9de6f3ab5d4f9f186320",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_v2.0_build.log",
+   "bytes": 1406,
+   "sha256": "576c1ebed0e857b2662173b0a891dd9d573de7a0d470b60ebdce15a3d854086b",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_v2.0_checkMesh.log",
+   "bytes": 2755,
+   "sha256": "eea7fc968c70818861ae6fc6de509bd636539f4de8fee71074f90dc685122dfd",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_v2.0_createZones.log",
+   "bytes": 1258,
+   "sha256": "c6070d38c307b7f2ed7e4abc56ffd456a95932f50ff7420239ef1db9200e88fa",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_v2.0_end.log",
+   "bytes": 21,
+   "sha256": "1d3b6dc307cc82ab3bfca63362867979cee8711c5cdb2e11eb87db9a53bb16fa",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_v2.0_exitcodes.log",
+   "bytes": 143,
+   "sha256": "ac039792707c1e6ec34377a8b61163588caab0d03e912a67d6daffd04ae1713e",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_v2.0_foamRun_headtail.log",
+   "bytes": 10818,
+   "sha256": "2959230b09fd830277b364e53b9d70dcb82fe9aaebefca5adf5dc95452bc7307",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_v2.0_metrics.json",
+   "bytes": 2119,
+   "sha256": "7b094364ccb6928afc62bb2732b722f2d728091b836e784adbdcc37e29301658",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_v2.0_start.log",
+   "bytes": 21,
+   "sha256": "3c861a8f88ecfe997801bebc054be021fd690f59e4adb8747ebbb1be15191a37",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-45_fill0.8_h1.0_v2.0_timeseries.csv",
+   "bytes": 208651,
+   "sha256": "b37be53d6a596206f172287284c50ba95b0545dbc57920c15d150d696f2d1d17",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-60_fill0.8_h1.0.png",
+   "bytes": 56610,
+   "sha256": "a1bf03249f85af4f9a217d7165d0b73ccedcdbf0e08571588c5d863de755be55",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-60_fill0.8_h1.0_blockMesh.log",
+   "bytes": 7408,
+   "sha256": "df61bb7705d5d745dcfe78335f4af9287604b706ef4f9d2ec72583d6708ca7ac",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-60_fill0.8_h1.0_build.log",
+   "bytes": 1406,
+   "sha256": "415d88c2783464eb9c99304b21740565a7dfe9139b07e09db06dbd148aa3207c",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-60_fill0.8_h1.0_checkMesh.log",
+   "bytes": 2752,
+   "sha256": "699f58537d566f01fef6c26475c8acc89364e3476d0d4c6cee0d92dc10eb1499",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-60_fill0.8_h1.0_createZones.log",
+   "bytes": 1255,
+   "sha256": "49261c2118b2503b77a38ee796651c2e77b4c7bdbf56572e18b5be3877386c43",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-60_fill0.8_h1.0_end.log",
+   "bytes": 21,
+   "sha256": "2e4b75c02dfdaeeb22c180bfb2d7329c5855236904f57a6cc817781be5af33d7",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-60_fill0.8_h1.0_exitcodes.log",
+   "bytes": 143,
+   "sha256": "71e09db4926119c0d3000c048bf12db6055094198fcb39be532e4805296012ef",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-60_fill0.8_h1.0_foamRun_headtail.log",
+   "bytes": 10812,
+   "sha256": "2066c571b136246fe56bfb47f4c2a64922fa9104ba912faf8f7b54294d1f23da",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-60_fill0.8_h1.0_metrics.json",
+   "bytes": 2117,
+   "sha256": "337c1c54dad518216b0c7210cb43abe8ea290df6e777932d639355d6fcac80f2",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-60_fill0.8_h1.0_start.log",
+   "bytes": 21,
+   "sha256": "dce1cb646802cc4008a5e0817b1d48fc52c07cf590fda189f11b4f84a10f651d",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/drink-60_fill0.8_h1.0_timeseries.csv",
+   "bytes": 210632,
+   "sha256": "db5b240b3f38255276223573371a9a09e39594951e18fe0157c5dcc6d8585d73",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/mesh_convergence_drink45.csv",
+   "bytes": 988,
+   "sha256": "2b0b1fafc3576c4efac14379a175cc86805f60e8e7e40383705ada50a66dd196",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/summary.csv",
+   "bytes": 17011,
+   "sha256": "be14e4343e68f927b4b9e6de07915a45dc13aebe3d81fab57dbed21c8b2bdff3",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/tip-over_fill0.8_h1.0.png",
+   "bytes": 46721,
+   "sha256": "60f3c1217562c3dc1fabf426eccc35b9fc6bdd4f403bffbe71a31fe030d68d2c",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/tip-over_fill0.8_h1.0_blockMesh.log",
+   "bytes": 7315,
+   "sha256": "32d6a4cc61336c423aa2c4f6c63eb601033709103c040358c3896d9b217a11fd",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/tip-over_fill0.8_h1.0_build.log",
+   "bytes": 1409,
+   "sha256": "14664b2ce2e8b952f8882c9c7bf31329cbbb4549737863966aec1ef7e20d5682",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/tip-over_fill0.8_h1.0_checkMesh.log",
+   "bytes": 2752,
+   "sha256": "ad8a7279e9635fdd59f42a96a1ccd23a7f2275ed12cd1a277a24451104e2854c",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/tip-over_fill0.8_h1.0_createZones.log",
+   "bytes": 1120,
+   "sha256": "7e18a3a39fcdc6edd33068d1db85edeaa828f432ab75170e7f23b900aa1e34c2",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/tip-over_fill0.8_h1.0_end.log",
+   "bytes": 21,
+   "sha256": "3f9efdc10eab882362db3432dacb1e1114d7753c915c0309dbb397298ef1a44d",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/tip-over_fill0.8_h1.0_exitcodes.log",
+   "bytes": 143,
+   "sha256": "8c8393383c736b7bf454812afe0f7136099a234388a3ae7fe90daa07e8745e65",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/tip-over_fill0.8_h1.0_foamRun_headtail.log",
+   "bytes": 11184,
+   "sha256": "a2add2173f997364e05adb623807e80e1c7ad6e492aa39ccdc98971e3f1d0640",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/tip-over_fill0.8_h1.0_metrics.json",
+   "bytes": 1676,
+   "sha256": "d27cf6228d75feb6348b1ae0f8d4fc4ea405d1b174ee4527bdac48820126c4f6",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/tip-over_fill0.8_h1.0_start.log",
+   "bytes": 21,
+   "sha256": "b71ecdcf6f3035ccc8a9b514bcaf893522a9a65301e0981e3da72d8194d39f48",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/cfd/tip-over_fill0.8_h1.0_timeseries.csv",
+   "bytes": 61944,
+   "sha256": "035a722434f65dbb5ef91bf138837be869d79317c04cc6045f346663765342aa",
+   "purpose": "OpenFOAM 2D screening evidence (W2 + parent)"
+  },
+  {
+   "path": "evidence/fea/L1_force_vs_T.png",
+   "bytes": 49015,
+   "sha256": "2eef183a28fe6c3fe25e0a64209c4a47c2304f1d59597a2f33f74c5cc7684810",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L1_force_vs_T_v2.0.png",
+   "bytes": 47465,
+   "sha256": "584424624ba5c699e99168418f278256d161372abd7875765c34877d46c857e6",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2_PETG22_curves.png",
+   "bytes": 117149,
+   "sha256": "90506771018622836bd3ca3aed55d5feb9c7fe875413ffd63f0cf2f74ba3b87a",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2_PETG22_curves_v2.0.png",
+   "bytes": 114457,
+   "sha256": "5c49e7ffed5cd3ef08e46adc3468d18f422c6015f77aca72476bda96e54e52a2",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2_criteria.json",
+   "bytes": 6313,
+   "sha256": "8881a12ca2c24250c80037cf68e7bf720357fb8a080499ceca146942eda89d6c",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2_criteria_v2.0.json",
+   "bytes": 5050,
+   "sha256": "2efad6fca2028a8807d7d3136774e18068c84f6450ba708a844b645c6a6e9312",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2_criteria_v2.0_2point-interp.json",
+   "bytes": 5048,
+   "sha256": "f0ba02ea77a5162b0ba431606595470a7f556abd3dc9dae7a51ec49bcefa93a8",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_curved-band_PETG22_m2.csv",
+   "bytes": 715,
+   "sha256": "27c13e182f0e22b8ceb85d953f7a8a19736b5a40f4f5835bf935a3c8e6a1a387",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_curved-band_PETG22_m3.csv",
+   "bytes": 715,
+   "sha256": "f3622c570cb5cdfc629341398149a55c1478340305688064cc066f8099491f72",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_curved-line_PETG22_m1.csv",
+   "bytes": 723,
+   "sha256": "29db140de1bf2a9bdfe28cb24a2405b6c317f7e6953c462c29771fd4e329f072",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_curved-line_PETG22_m1_P200.csv",
+   "bytes": 720,
+   "sha256": "1d27e941cf5173bbb81197e7ec06ccad1b9b0bb5bd6ad21faa4603003b8baa91",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_curved-line_PETG22_m2.csv",
+   "bytes": 726,
+   "sha256": "e78a7a0c5e194255b5cc82f1e03ffa0c2aa0726163463b0d3a3ddbe9ebb218c2",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_curved-line_PETG22_m2_P200.csv",
+   "bytes": 723,
+   "sha256": "0d17b6e7dfdca57f7c09427b683b9965474be4f6c693e055134092582ac018fc",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_curved-line_PETG22_m3.csv",
+   "bytes": 718,
+   "sha256": "2348cb711a2b06da8c5dba88c2843e702255ee8a0f4b2d5c20dd1ab8c415f6e7",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_curved-line_PETG60_m2.csv",
+   "bytes": 726,
+   "sha256": "55166edc8fd3bf36a2e9e8ce02bf2f233b8e0e344785e423b5468ca1856b61b0",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_curved-line_PETG75_m2.csv",
+   "bytes": 727,
+   "sha256": "4101b7312564973a77fda8ec6c7d234039fd2ef7513202aac34547c8385038b6",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_curved-line_PP22_m2.csv",
+   "bytes": 723,
+   "sha256": "845f27809f1bf7ebf200b59276e3fa3bd1b05807cf0db5387a9b842699a9245a",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_curved-line_PP60_m2.csv",
+   "bytes": 723,
+   "sha256": "17a6752f5ab8431dcc4412c90de316040bbdc2ce0c3d0cdaa1c589be81f07dc5",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_curved-line_PP90_m2.csv",
+   "bytes": 722,
+   "sha256": "d4953cabe8ccdb067acb38c84ae3b96e49b906f02626e7f041504964caeb4015",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_flat-line_PETG22_m3.csv",
+   "bytes": 721,
+   "sha256": "f90a78ca632d47cee4ac82f810303018ddcea32f941128d1972440659134fad8",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_v2.0_curved-band_PETG22_m2.csv",
+   "bytes": 717,
+   "sha256": "a7df53aeb562c58db959b47a87d6dc15d654125cbeb171a508e90904ef9c6469",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_v2.0_curved-line_PETG22_m2.csv",
+   "bytes": 5486,
+   "sha256": "52e9157c3a0286d32518cc88a777dec97d6d3c09f1fcb7ce738c57585783d1a9",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_v2.0_curved-line_PETG22_m3.csv",
+   "bytes": 722,
+   "sha256": "7c06d03a4950388a3db29f41db2cfaac0b4255e6911a71d88eaa2640387d3911",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_v2.0_curved-line_PETG60_m2.csv",
+   "bytes": 718,
+   "sha256": "0cd013edd87e2ab0cf4784416cf1d1982d7a0784c76b9979c362b511f69ac60b",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_v2.0_curved-line_PETG75_m2_P80.csv",
+   "bytes": 5440,
+   "sha256": "71f73ca813ebfe5f078d5116c5eaae8fb88e918cf3ba626d34bf43d319da48ad",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_v2.0_curved-line_PP22_m2.csv",
+   "bytes": 726,
+   "sha256": "cf1c1639dc3d9c04781beb3dd96c76bf7d7cad3afaf90852e1007f52274340ba",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_v2.0_curved-line_PP60_m2_P80.csv",
+   "bytes": 722,
+   "sha256": "ccf1194a1581ca05f2a3621008a568414b0b6fd77b70067409e17d67a65f2834",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_v2.0_curved-line_PP90_m2_P80.csv",
+   "bytes": 5442,
+   "sha256": "17ae1760273947b3cf4c6b914a61868af79368cb210a9239d5403e99251508a0",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/L2curve_v2.0_flat-line_PETG22_m2.csv",
+   "bytes": 702,
+   "sha256": "e528c9d046ea49c09f274da5729e6cba07e26e0bae5f3decbc546cabaa4750c8",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_curved-band_PETG22_m2.json",
+   "bytes": 5048,
+   "sha256": "1721ac08576bd541965ea236ea8c905b99118d2ff5da68207e913cfe8a91c2b3",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_curved-band_PETG22_m3.json",
+   "bytes": 5061,
+   "sha256": "ceefcd3ea4ba68255e130530471d21761fbb96a590e19546d7e0ae70b6ef2065",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_curved-line_PETG22_m1.json",
+   "bytes": 5115,
+   "sha256": "0212df076c0c5836d880b69d1f45cc7ae41dfbaf773c85fb4b216d2c9840913f",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_curved-line_PETG22_m1_P200.json",
+   "bytes": 5116,
+   "sha256": "3f916c790df405cc9c09821eb25a46215c55071c02f1b9382d4f9877173b0985",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_curved-line_PETG22_m2.json",
+   "bytes": 5125,
+   "sha256": "2f5281aac5871fe75b59919fbe7b56e64dc895a5f0ba5fd7ff04a5ee38f736b0",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_curved-line_PETG22_m2_P200.json",
+   "bytes": 5112,
+   "sha256": "4d0afe65ad03e01d927adab657df96ffd21661df72d8fce1b787299b15170aa4",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_curved-line_PETG22_m3.json",
+   "bytes": 5085,
+   "sha256": "6f6d35e15bca1d38128b313256785336d7c463f9daaf340749b48258c63969d8",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_curved-line_PETG60_m2.json",
+   "bytes": 5115,
+   "sha256": "cb4bdb01c40b1f4a36f3d2bbf1f2785619b8abb0224fed8c1355cb09933c97ff",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_curved-line_PETG75_m2.json",
+   "bytes": 5111,
+   "sha256": "877ffa366acf6635a82453fc28903d42d2f6258665e37a24ceef4b8d5c47b49b",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_curved-line_PP22_m2.json",
+   "bytes": 5112,
+   "sha256": "35d8170756210eea227c802d9e5e7d12430c98642338655d2c509e986c8441dc",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_curved-line_PP60_m2.json",
+   "bytes": 5126,
+   "sha256": "e769f513051c1147160a0bee467da39980c3e1adcbf54b0de4eaff4ac846bdee",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_curved-line_PP90_m2.json",
+   "bytes": 5112,
+   "sha256": "e9131765e13129e73d3b34b6aa5f8b825149175623a2e9ad40d2d0b719a59b4f",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_flat-line_PETG22_m3.json",
+   "bytes": 5078,
+   "sha256": "c5381e4499bf5abf324d298a793811d64458ae21c1ddcc3627d5e99625259060",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_v2.0_curved-band_PETG22_m2.json",
+   "bytes": 5090,
+   "sha256": "7271466da4509fd6e13ded36e6a9abc07935dc3e7ebb2fbb0f008a446db99a16",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_v2.0_curved-band_PETG22_m3.json",
+   "bytes": 1114,
+   "sha256": "4f43c0a6768277ab1e4d2db3f58b31f57a60a830cd6925da18ace3e3e293abbc",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_v2.0_curved-line_PETG22_m2.json",
+   "bytes": 30051,
+   "sha256": "5095e9be44fddc5ab1841347843ad65a31fc995d2538ab372c8ae99c3b8ff695",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_v2.0_curved-line_PETG22_m3.json",
+   "bytes": 5129,
+   "sha256": "9ff4853c04c786bcdd78cf81c8b8cc31feb33b91ee102255388fa309ed885ef0",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_v2.0_curved-line_PETG60_m2.json",
+   "bytes": 5138,
+   "sha256": "2e62c7870d3c8465f4f455c98211cb50a820587b2a86bf11666d3ce46509640c",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_v2.0_curved-line_PETG75_m2.json",
+   "bytes": 3840,
+   "sha256": "e0be2ea8e14f3e8d6dcb688c301a681615a45bed7b8a2eb263529768e7fe64dc",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_v2.0_curved-line_PETG75_m2_P80.json",
+   "bytes": 29990,
+   "sha256": "dd8ca7d3cb049311fb8c5680733126731e98a4ca9234564930b9b0b6e85c57ee",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_v2.0_curved-line_PP22_m2.json",
+   "bytes": 5151,
+   "sha256": "ab2cbf1e916432c9b912ae4e7f74f686f055b05547ec0515390712df22cd3121",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_v2.0_curved-line_PP60_m2.json",
+   "bytes": 3849,
+   "sha256": "ed663b860336a790f4dffb0352030fff89d7d33294fb28457df96793ba2b3d2e",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_v2.0_curved-line_PP60_m2_P80.json",
+   "bytes": 5153,
+   "sha256": "c5c54d433d6b13f8021f05ea473a07629e23be3b4cbfff388bf2cc76f99cdd0c",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_v2.0_curved-line_PP90_m2.json",
+   "bytes": 2536,
+   "sha256": "b30b887b517e98743d93799398ce8b97610df9095a9fc83aa29383809290234c",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_v2.0_curved-line_PP90_m2_P80.json",
+   "bytes": 29963,
+   "sha256": "cdcf98d15a287210d97e7939df4812b7977957d7f3c83ad2c0d7f39f2ce13673",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/extract_v2.0_flat-line_PETG22_m2.json",
+   "bytes": 5089,
+   "sha256": "24e1af8687c54e23c06ae247f93418b10e05ce6ecf54987c38de5f55f7e338aa",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/materials.json",
+   "bytes": 1928,
+   "sha256": "9d4093ac59a93e33efd79f317f34c8a10c998cb2784ef402e831d4a2f0652c1c",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/mesh_convergence.csv",
+   "bytes": 3750,
+   "sha256": "69f92f44d4ca928332527b808b3c8c9713a62e2e10b27c41410b8410dc4e0f6c",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/mesh_convergence_v2.0.csv",
+   "bytes": 4124,
+   "sha256": "2cb42641cf5bbde9baee92852c2a5ba7ebb6ba33150189aae2d8339f2218b813",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/params_used.txt",
+   "bytes": 292,
+   "sha256": "ead44602f957f1910b8af83bec7b73e9a37219bacbd7066f13955536dda2ac26",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/run_log.csv",
+   "bytes": 2498,
+   "sha256": "9c7eae1e4b1fca1766b51243be8dc3140155702c9afc76758e05599fc117cd8e",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-band_PETG22_m2.ccx_tail.log",
+   "bytes": 115,
+   "sha256": "75dca418cc84a2eccf28ab8708e1de10e02ae83d9406854d71fe2aa1fb9a8ebe",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-band_PETG22_m2.sta",
+   "bytes": 2042,
+   "sha256": "cbeeadcf011bfdcdef2cc1ea38fe1d9104acee5ba648118cac893d9280e513a9",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-band_PETG22_m3.ccx_tail.log",
+   "bytes": 116,
+   "sha256": "70f2dc497bdc85d6de3bcab60aefeed9bb9bfeefe742f8451c282c5601859d5a",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-band_PETG22_m3.sta",
+   "bytes": 2042,
+   "sha256": "cbeeadcf011bfdcdef2cc1ea38fe1d9104acee5ba648118cac893d9280e513a9",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PETG22_m1.ccx_tail.log",
+   "bytes": 114,
+   "sha256": "29669652c92e3dc8b916f545dc9f127727a6b5833524dbeea03453292dfcbbf8",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PETG22_m1.sta",
+   "bytes": 2042,
+   "sha256": "23a6aee0f83ca386b099244e4b07d2c1c4294e5e0f0a0255a21c1f1239536440",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PETG22_m1_P200.ccx_tail.log",
+   "bytes": 114,
+   "sha256": "b882471825bd2769d8a17730f5bf5b30dfe9fc8746b7d37bc502d1107aa0b349",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PETG22_m1_P200.sta",
+   "bytes": 2042,
+   "sha256": "b7abd5f6f759892aa3dd82489d958aaaeb196c7d8d84f4be48baba4fd43e0fdc",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PETG22_m2.ccx_tail.log",
+   "bytes": 115,
+   "sha256": "ae4746cd661cd6f58760cea903cdb2a360f3efa4591f1537cfc0d0e2c234d1e3",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PETG22_m2.sta",
+   "bytes": 2042,
+   "sha256": "23a6aee0f83ca386b099244e4b07d2c1c4294e5e0f0a0255a21c1f1239536440",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PETG22_m2_P200.ccx_tail.log",
+   "bytes": 115,
+   "sha256": "480dfff201a4d8353a948bebd4dd876e040d87164b6fe5f5148d1d2754b7b1c0",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PETG22_m2_P200.sta",
+   "bytes": 2042,
+   "sha256": "b7abd5f6f759892aa3dd82489d958aaaeb196c7d8d84f4be48baba4fd43e0fdc",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PETG22_m3.ccx_tail.log",
+   "bytes": 116,
+   "sha256": "4320b46c2a00b0f5577e4c5f52fe49f7281e27bfb6111e4e50a9f7b6815579fe",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PETG22_m3.sta",
+   "bytes": 2042,
+   "sha256": "23a6aee0f83ca386b099244e4b07d2c1c4294e5e0f0a0255a21c1f1239536440",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PETG60_m2.ccx_tail.log",
+   "bytes": 115,
+   "sha256": "1d3d740311c5ce281a2224522589527b4eb28e798ed0f94de3e1039dfccd7c91",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PETG60_m2.sta",
+   "bytes": 2042,
+   "sha256": "23a6aee0f83ca386b099244e4b07d2c1c4294e5e0f0a0255a21c1f1239536440",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PETG75_m2.ccx_tail.log",
+   "bytes": 115,
+   "sha256": "9d2d0f6edbbb2381441b5e50253a2149b4d7f7ffd35130a1d20ccd6831eb6301",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PETG75_m2.sta",
+   "bytes": 2042,
+   "sha256": "d47fe93c9eda76fded042e37c528d17b9255d147ab086ec97aefaa1fdd9b5382",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PP22_m2.ccx_tail.log",
+   "bytes": 115,
+   "sha256": "2813857e4e96eaac3c3ce1abf27b217ffb2b11a1dc13af13878fc77607aca077",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PP22_m2.sta",
+   "bytes": 2042,
+   "sha256": "eb3641d4c21a61d20b0832df76cf400dc7582038085e757904752d7081ced393",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PP60_m2.ccx_tail.log",
+   "bytes": 115,
+   "sha256": "7f31ec02ed51060386022966363f3d6ee312caa737450066cc93166da4c16e6e",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PP60_m2.sta",
+   "bytes": 2042,
+   "sha256": "eb3641d4c21a61d20b0832df76cf400dc7582038085e757904752d7081ced393",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PP90_m2.ccx_tail.log",
+   "bytes": 115,
+   "sha256": "6429de3e7a98bd4a8b06f835d5712a6c626b04e5fdeea74ac1968301a30e401c",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/curved-line_PP90_m2.sta",
+   "bytes": 2042,
+   "sha256": "fa5840541deffdb9556469ffb5791498565b75e4a206cfba720ff7012af5af96",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/flat-line_PETG22_m3.ccx_tail.log",
+   "bytes": 116,
+   "sha256": "3185e5e4cf630f3f03f3ee3762a24a72968c7db77586d7e9134cc448e3ac6a71",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/flat-line_PETG22_m3.sta",
+   "bytes": 2042,
+   "sha256": "23a6aee0f83ca386b099244e4b07d2c1c4294e5e0f0a0255a21c1f1239536440",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-band_PETG22_m2.ccx_tail.log",
+   "bytes": 115,
+   "sha256": "e11ccb87355fa81b10432c159f4563c84392870a0cc7ec6cb33915c3d7ff4d0a",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-band_PETG22_m2.sta",
+   "bytes": 2042,
+   "sha256": "cbeeadcf011bfdcdef2cc1ea38fe1d9104acee5ba648118cac893d9280e513a9",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-band_PETG22_m3.ccx_tail.log",
+   "bytes": 191,
+   "sha256": "e8d95ae159ea07d08edd7746102fd0899fe0cccfc621ee104523afccfc73f4f6",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-band_PETG22_m3.sta",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PETG22_m2.ccx_tail.log",
+   "bytes": 115,
+   "sha256": "a7f99682bfbcea8bb4df7d710ec3fcff8f1c235fc854685bcc50f9094069404d",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PETG22_m2.sta",
+   "bytes": 2042,
+   "sha256": "18bb030b5d2bfdd3149431dded80b7e576c5a727ad56866152eec3d7cdcd0510",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PETG22_m3.ccx_tail.log",
+   "bytes": 116,
+   "sha256": "56ad7ad363ba009bb26db4edbfc84edb2399537d584051f4e7753ebeb6226d0f",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PETG22_m3.sta",
+   "bytes": 2042,
+   "sha256": "692e9ddf74d4518414c97b21e6d3ac8bddb818a8f2992f16b14a6200c3ac9bab",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PETG60_m2.ccx_tail.log",
+   "bytes": 115,
+   "sha256": "75a84a19fa331e41dd873669d919ea489b4f9252ad9fc0d402ae9ee9fc535b8b",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PETG60_m2.sta",
+   "bytes": 2042,
+   "sha256": "a9d34ed98a21fb792f188981ff217f363ea28fc22480225570f40bdd10f007f0",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PETG75_m2.ccx_tail.log",
+   "bytes": 140,
+   "sha256": "72f10e13f8e6280f4b0ecb91895cbba7b2c675a5e0a33fdf989d4ae22479f20a",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PETG75_m2.sta",
+   "bytes": 1538,
+   "sha256": "4510070e454f537a108a661acffcfbfd03a5df523ab8b3c3db1724e6739016c5",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PETG75_m2_P80.ccx_tail.log",
+   "bytes": 115,
+   "sha256": "33d543ad2270522f9c07bcd16a023ff6cb4f3e3980ccc6dd17707b8f2fce1d2a",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PETG75_m2_P80.sta",
+   "bytes": 2042,
+   "sha256": "18bb030b5d2bfdd3149431dded80b7e576c5a727ad56866152eec3d7cdcd0510",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PP22_m2.ccx_tail.log",
+   "bytes": 115,
+   "sha256": "277982de92b81614115312985b5b208b4e966392578bbe8a78875c577ef1df09",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PP22_m2.sta",
+   "bytes": 2042,
+   "sha256": "7bad52eb890a7390a2b0f610536af2beafc7a37d61d02b82455d9bc0000e36c4",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PP60_m2.ccx_tail.log",
+   "bytes": 140,
+   "sha256": "72f10e13f8e6280f4b0ecb91895cbba7b2c675a5e0a33fdf989d4ae22479f20a",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PP60_m2.sta",
+   "bytes": 1826,
+   "sha256": "5b9fc3786186f34ac369659c679facd0f908a2965d091ef3f7c683f9f10f8fde",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PP60_m2_P80.ccx_tail.log",
+   "bytes": 115,
+   "sha256": "33d1ee8fd733fb4465e2a59dd2c3a54b61f903a232d3eee7145a499e41cc44f7",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PP60_m2_P80.sta",
+   "bytes": 2042,
+   "sha256": "1012730fb4fb8c10a1e8f5e88e74b22ceb51af978fbc6aa136f3a5fd75e46d70",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PP90_m2.ccx_tail.log",
+   "bytes": 190,
+   "sha256": "2826a2212f6b165e7a978fcffbe35caef3f7088969ab3d94d20052b323f625c3",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PP90_m2.sta",
+   "bytes": 1250,
+   "sha256": "dd2852c8e26bb6528272998cd3bafe0b0ac19e41409eb740074211c71e145116",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PP90_m2_P80.ccx_tail.log",
+   "bytes": 115,
+   "sha256": "8b4198faa9593aa647dc01e338add5c30966dca5df9d8fd94ec9e73673438439",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_curved-line_PP90_m2_P80.sta",
+   "bytes": 2042,
+   "sha256": "7bad52eb890a7390a2b0f610536af2beafc7a37d61d02b82455d9bc0000e36c4",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_flat-line_PETG22_m2.ccx_tail.log",
+   "bytes": 115,
+   "sha256": "d30f930cd1f407adfb1dcf9c2a4d93177710beda73e9a4b2b8864cc41bb4c7b9",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/sta/v2.0_flat-line_PETG22_m2.sta",
+   "bytes": 2042,
+   "sha256": "18bb030b5d2bfdd3149431dded80b7e576c5a727ad56866152eec3d7cdcd0510",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/fea/summary.csv",
+   "bytes": 411448,
+   "sha256": "16512ce15ed23400bc8f197e945f1de8c1867948b78f648decbee68ac9448215",
+   "purpose": "CalculiX finger study evidence (W3/W3b)"
+  },
+  {
+   "path": "evidence/slicing/toolpaths_body_zoom.png",
+   "bytes": 78298,
+   "sha256": "e97e1bc68dd8a44d79e3f7716abf5f1c8b47022b9728673bf8c9b0eb0a6cd01f",
+   "purpose": "toolpath inspection plots (incl. superseded iterations)"
+  },
+  {
+   "path": "evidence/slicing/toolpaths_cl1_body_print.png",
+   "bytes": 398104,
+   "sha256": "9c7c2a8564b27972a947c645b986a1bc9d4631cff0f997418511e0217122c4c3",
+   "purpose": "toolpath inspection plots (incl. superseded iterations)"
+  },
+  {
+   "path": "evidence/slicing/toolpaths_cl1_cam_ring_print.png",
+   "bytes": 317143,
+   "sha256": "7490c98ebc820124b7aa29eda1fd0d918b8cde3d600dcb9157b7e0267fe9754a",
+   "purpose": "toolpath inspection plots (incl. superseded iterations)"
+  },
+  {
+   "path": "evidence/slicing/toolpaths_cl1_shutter_print.png",
+   "bytes": 262581,
+   "sha256": "4b46e7935820c1ed0521693445de91cb169ddae4a019bad2cd7b9647c3a2be90",
+   "purpose": "toolpath inspection plots (incl. superseded iterations)"
+  },
+  {
+   "path": "evidence/slicing/v1-superseded/section_views_v1.png",
+   "bytes": 102875,
+   "sha256": "e00b9b4575674c968f5218d59e51d7356bac2912993bdc6126a63742c38f8117",
+   "purpose": "toolpath inspection plots (incl. superseded iterations)"
+  },
+  {
+   "path": "evidence/slicing/v1-superseded/slice_inspection.csv",
+   "bytes": 1540,
+   "sha256": "15fe60945124e29c7dbdbc5436c75171e70a55392ab5062c26bf315000dd82e7",
+   "purpose": "toolpath inspection plots (incl. superseded iterations)"
+  },
+  {
+   "path": "evidence/slicing/v1-superseded/slice_inspection.json",
+   "bytes": 6431,
+   "sha256": "67e4973cd6d3a907c3b09615a909ad777899b0117cdca5dcbb52de3c7a11083e",
+   "purpose": "toolpath inspection plots (incl. superseded iterations)"
+  },
+  {
+   "path": "evidence/slicing/v1-superseded/slice_runs.json",
+   "bytes": 1438,
+   "sha256": "db1802ed61c853c1373e8484a5d6cf99c04ed371072a11719133ac8f7eebb01b",
+   "purpose": "toolpath inspection plots (incl. superseded iterations)"
+  },
+  {
+   "path": "evidence/slicing/v1-superseded/toolpaths_body_zoom.png",
+   "bytes": 47048,
+   "sha256": "e76bd1b1caca863c63686eb3477015dca29e4a06992fd8d0b23876602b774ee9",
+   "purpose": "toolpath inspection plots (incl. superseded iterations)"
+  },
+  {
+   "path": "evidence/slicing/v1-superseded/toolpaths_cl1_body_print.png",
+   "bytes": 395396,
+   "sha256": "d78ff65eb26108f2cff4bfc1c3bec8d1654490b577de2fc8f82dfa952fb0bdbb",
+   "purpose": "toolpath inspection plots (incl. superseded iterations)"
+  },
+  {
+   "path": "evidence/slicing/v1-superseded/toolpaths_cl1_cam_ring_print.png",
+   "bytes": 243367,
+   "sha256": "d4d80a7b782f269ca9fe3761786af2a2963e5ebe05c25d539b0c5d8f61e0723f",
+   "purpose": "toolpath inspection plots (incl. superseded iterations)"
+  },
+  {
+   "path": "evidence/slicing/v1-superseded/toolpaths_cl1_shutter_print.png",
+   "bytes": 238057,
+   "sha256": "323157e8c71f35055dcda60730a7884413ca3ca41d426b9d99e80a1cb22346a0",
+   "purpose": "toolpath inspection plots (incl. superseded iterations)"
+  },
+  {
+   "path": "evidence/slicing/v1.1-superseded/slice_inspection.csv",
+   "bytes": 1538,
+   "sha256": "81df5442c5fbe1dfb862cc3cc52a74d78138069608800efac385ca446b371d30",
+   "purpose": "toolpath inspection plots (incl. superseded iterations)"
+  },
+  {
+   "path": "evidence/slicing/v1.1-superseded/toolpaths_cl1_body_print.png",
+   "bytes": 450083,
+   "sha256": "53e47088718e5e4ddeff9207dd5c67854255d6e56450325fb6a5bb3b92398f30",
+   "purpose": "toolpath inspection plots (incl. superseded iterations)"
+  },
+  {
+   "path": "exports/ASSEMBLY.md",
+   "bytes": 4383,
+   "sha256": "4d1c92d932250e1df1f8307702638b6974ee52a4acae1399938568ba55b8ceee",
+   "purpose": "neutral CAD exports / print STL / assembly guide"
+  },
+  {
+   "path": "exports/cl1_assembly_carry.step",
+   "bytes": 5000421,
+   "sha256": "2d52004288d0b4c052dc95c9396607715452a4371e37f65fea6ee35dc3eda07f",
+   "purpose": "neutral CAD exports / print STL / assembly guide"
+  },
+  {
+   "path": "exports/cl1_assembly_drink.step",
+   "bytes": 5002746,
+   "sha256": "e71acab985750dc7be87c987053ada21db6ddd43dca13e3239aef630aca1d1cc",
+   "purpose": "neutral CAD exports / print STL / assembly guide"
+  },
+  {
+   "path": "exports/cl1_assembly_exploded.step",
+   "bytes": 4975049,
+   "sha256": "9233d88e38c8755b4af10d3cb523c149012064d1ab0dd9cb4c833da349006c27",
+   "purpose": "neutral CAD exports / print STL / assembly guide"
+  },
+  {
+   "path": "exports/cl1_assembly_unlocked.step",
+   "bytes": 4981753,
+   "sha256": "3aa5274c1a27c71c6714125b26f363209b1b4b949941bf2493a8d51027ba2605",
+   "purpose": "neutral CAD exports / print STL / assembly guide"
+  },
+  {
+   "path": "exports/cl1_body.step",
+   "bytes": 728678,
+   "sha256": "80514ed3e6469a9016bf796922763dc0f5c1c5ba9db6be289e40c0335c147a9c",
+   "purpose": "neutral CAD exports / print STL / assembly guide"
+  },
+  {
+   "path": "exports/cl1_body.stl",
+   "bytes": 320684,
+   "sha256": "69fb0848c70990aa20ce12c445c18a1f2fe823d314120e040284065b5df9a30c",
+   "purpose": "neutral CAD exports / print STL / assembly guide"
+  },
+  {
+   "path": "exports/cl1_body_print.stl",
+   "bytes": 320684,
+   "sha256": "74cadc2c16015a270fbd4597247af02c00d252ffa805ac0c0fdc32427efad37d",
+   "purpose": "neutral CAD exports / print STL / assembly guide"
+  },
+  {
+   "path": "exports/cl1_cam_ring.step",
+   "bytes": 3923041,
+   "sha256": "e0171b97c14db5d18999bd80fa148c99531d5e92b17e90b898d7ebfbf6f70aaf",
+   "purpose": "neutral CAD exports / print STL / assembly guide"
+  },
+  {
+   "path": "exports/cl1_cam_ring.stl",
+   "bytes": 304084,
+   "sha256": "b1c8d5b67d3d69ac62c371db044ea09e697498d0ff8f21828a82019d083a5ec3",
+   "purpose": "neutral CAD exports / print STL / assembly guide"
+  },
+  {
+   "path": "exports/cl1_cam_ring_print.stl",
+   "bytes": 304084,
+   "sha256": "ffac50ca6cc4d15cf754a25d2b4aa8bd9b207145752e1a0234650c47b8f9f37c",
+   "purpose": "neutral CAD exports / print STL / assembly guide"
+  },
+  {
+   "path": "exports/cl1_shutter.step",
+   "bytes": 154325,
+   "sha256": "02aa6ca976c941129e66d1db10c5f9d72bb6fcb49c44639bd7d68f9af8342485",
+   "purpose": "neutral CAD exports / print STL / assembly guide"
+  },
+  {
+   "path": "exports/cl1_shutter.stl",
+   "bytes": 183784,
+   "sha256": "e66e72058c320d220a90b17bd79dbc5f18d478466645340349f3897b158708f9",
+   "purpose": "neutral CAD exports / print STL / assembly guide"
+  },
+  {
+   "path": "exports/cl1_shutter_print.stl",
+   "bytes": 183784,
+   "sha256": "beb9aad75849d4bb72ec8a896e7f80a39571696a22f25ddc39e9925785ffc246",
+   "purpose": "neutral CAD exports / print STL / assembly guide"
+  },
+  {
+   "path": "exports/cup_fixture_ASSUMED.step",
+   "bytes": 126777,
+   "sha256": "4ae33da7157f8034747e28dfab86802b651fbc44302b09f2313dda1ff03a12e5",
+   "purpose": "neutral CAD exports / print STL / assembly guide"
+  },
+  {
+   "path": "exports/cup_fixture_ASSUMED.stl",
+   "bytes": 730684,
+   "sha256": "b867e9a8f61f803cf5f7f9120965066760b68cdf4519b2201b2b97cadf3e7647",
+   "purpose": "neutral CAD exports / print STL / assembly guide"
+  },
+  {
+   "path": "physical-test-plan.md",
+   "bytes": 13066,
+   "sha256": "4b0b4e260f82aec355154a19667a46450bff2b65d4173e7e463ab41ba9d19dcd",
+   "purpose": "run record / documentation"
+  },
+  {
+   "path": "report.md",
+   "bytes": 9946,
+   "sha256": "ec70d59503b41c865c0ed8bf7971564ba85369a07abef741258cd3c62fb229fd",
+   "purpose": "run record / documentation"
+  },
+  {
+   "path": "requirements.csv",
+   "bytes": 18463,
+   "sha256": "30e5736b284c8c96813b615bcfa3f9c11ce87697feaabea7d15b4f52aa83179f",
+   "purpose": "run record / documentation"
+  },
+  {
+   "path": "research.md",
+   "bytes": 32187,
+   "sha256": "2fcf6cc66363fb460cefcc4edba79f10be5f58811ad5e93868f58357513e3089",
+   "purpose": "run record / documentation"
+  },
+  {
+   "path": "results.csv",
+   "bytes": 772554,
+   "sha256": "a10e29b3aa414c87004161015dff2d5d35520fdd3680704b1c692c42c8241950",
+   "purpose": "run record / documentation"
+  },
+  {
+   "path": "review/R1-review.md",
+   "bytes": 25782,
+   "sha256": "5d19703143ece88e219a5736141ccd00bc56e8055a088d30f4da57b2d447bb91",
+   "purpose": "worker briefs, worker reports, review"
+  },
+  {
+   "path": "review/W1-report.md",
+   "bytes": 7261,
+   "sha256": "fa03ecc0ee2d6bbddaeaa3debac97d4ac54b58593d78632a213398863eb9ce72",
+   "purpose": "worker briefs, worker reports, review"
+  },
+  {
+   "path": "review/W2-report.md",
+   "bytes": 19349,
+   "sha256": "940597ba4e663ff229d1b7346d4dec1fd27976c8a07bc3332c00c281dc9258cb",
+   "purpose": "worker briefs, worker reports, review"
+  },
+  {
+   "path": "review/W3-report.md",
+   "bytes": 23778,
+   "sha256": "2d6e6dfaa02d51eba0bd43fc74971a3c0d8d39397ea13604225144c5bd373bd6",
+   "purpose": "worker briefs, worker reports, review"
+  },
+  {
+   "path": "review/briefs/R1-review.md",
+   "bytes": 1909,
+   "sha256": "8c394ec6e6d904116a381306b04fd5fb266930c5a03a076423267a1f20f63b79",
+   "purpose": "worker briefs, worker reports, review"
+  },
+  {
+   "path": "review/briefs/W1-research.md",
+   "bytes": 4020,
+   "sha256": "d1200a19714109064ce2cb19a97edc5e13d9d296dbccf6dfa544259af08b9483",
+   "purpose": "worker briefs, worker reports, review"
+  },
+  {
+   "path": "review/briefs/W2-cfd.md",
+   "bytes": 4757,
+   "sha256": "fc07a23cb2969fedac3dc445ec62881e688bb791e0062c4042fdbb1d717f8993",
+   "purpose": "worker briefs, worker reports, review"
+  },
+  {
+   "path": "review/briefs/W3-fea.md",
+   "bytes": 4208,
+   "sha256": "dfac662aaa15b0c4b41060ffbc858ef3d9d099120624c1e9f7b5544c8e45bd52",
+   "purpose": "worker briefs, worker reports, review"
+  },
+  {
+   "path": "review/briefs/common-header.md",
+   "bytes": 5868,
+   "sha256": "7bc9dac9777016004c485650bc53e0305a12dd209cd45f0300923b9425319781",
+   "purpose": "worker briefs, worker reports, review"
+  },
+  {
+   "path": "review/submission-pr.md",
+   "bytes": 4255,
+   "sha256": "0370f8c194438754005816526d0ee5131a5d842e85cae724f37297f3862eac8c",
+   "purpose": "worker briefs, worker reports, review"
+  },
+  {
+   "path": "run.json",
+   "bytes": 10046,
+   "sha256": "da87d69760b894d49fdf1446f8d5e2e986ccb4f9049a7328a7c37501f18312ff",
+   "purpose": "run record / documentation"
+  },
+  {
+   "path": "scripts/__pycache__/fea_build.cpython-312.pyc",
+   "bytes": 25024,
+   "sha256": "7684951c5df199664447b64e0a1cc7347bce72cb3c124965a9b9f4e0494be7ac",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/analytic_screening.py",
+   "bytes": 12636,
+   "sha256": "34376b19a890ac3d8bfbfe4e8ef68555eeea57fa915ecb00a203817d7903ff8d",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/build_cad.py",
+   "bytes": 11966,
+   "sha256": "082abe58ebca45ddb62f39b9e945b229a8012d9191e0ba9fe428d9e1a95f44d0",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/cfd_build_case.py",
+   "bytes": 19951,
+   "sha256": "8d0b2de17181f700e88f09b633b3c6f89f2e9b0376f08e7a3a76339b214b62dc",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/cfd_chain.sh",
+   "bytes": 599,
+   "sha256": "d9831743531fbdcabf543b5a75faeab7dde525662e588e995266ab8e15717576",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/cfd_chain2.sh",
+   "bytes": 518,
+   "sha256": "9d86cdbcbdf668a85f103a125623def524496667e220284c4efb4a0f56d9fc29",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/cfd_convergence.py",
+   "bytes": 1758,
+   "sha256": "779684bcd4aee3cd5e110c8e4c563772d80af60eb8e09c17938cd8892d419a28",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/cfd_explore.sh",
+   "bytes": 342,
+   "sha256": "5e0e6760fdc882a1cae4bc4e0fc089ec2a9d36e91571a8628da4932ad5fe8eac",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/cfd_explore2.sh",
+   "bytes": 569,
+   "sha256": "1ff9e6faf3e8446e856ce25a5d840c0d274bbbb23386cba5f7929fc03ca3478b",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/cfd_extract.py",
+   "bytes": 12672,
+   "sha256": "a5522578ab4af79568b0ee2d8b4a2ef2887f820b3f2e17f5d6c85466df5e87ae",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/cfd_run.sh",
+   "bytes": 1725,
+   "sha256": "470337c433c29a0b1c77b95aad9eaa86f9749f6a7510fd78e557f9e3bed7fe58",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/cfd_salvage.sh",
+   "bytes": 538,
+   "sha256": "82c1690518c2ce63255a56da0daf8a90621478c1fa42e02ccb928e3d25eb22c4",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/compile_results.py",
+   "bytes": 6569,
+   "sha256": "29ebbccbd76953a27444133d08705a74b2b92a0d70acbc7d431bc055465563e6",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/fea_build.py",
+   "bytes": 16125,
+   "sha256": "24da91d960c056bd7a73239b3ad5edce5ea572b9ef9cd6bb579ccdae36646bf2",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/fea_extract.py",
+   "bytes": 31033,
+   "sha256": "3efb27a7196abd5f433f41e18c55a70ac8e2204810aa6f30f8da6049db3d0c43",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/fea_queue_p200.sh",
+   "bytes": 310,
+   "sha256": "353d7527a3ce1cccd597a7d237303f24a9f21b0c4bd9b87e6cda378dcc5f0194",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/fea_queue_v2p80.sh",
+   "bytes": 352,
+   "sha256": "425ec7e7510c55dbfccb2155e827e0410391ff62a5d2a4ea5dba54c5d3c70389",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/fea_run.sh",
+   "bytes": 1419,
+   "sha256": "e6977dcd003c1b3fe28ebef26dc74eead7995df3acf3833c318310124ad0bbe7",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/finalize_run.py",
+   "bytes": 8733,
+   "sha256": "0602bba5fea51ab1c8d4b19a86c0c0f8af77bb23661c59174cb3b96e66b3373f",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/inspect_slices.py",
+   "bytes": 4187,
+   "sha256": "eeac5422b81b9c137a168b8bdcb2cca4f5fc73170f510311bc9cee6610fa099b",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/plot_toolpaths.py",
+   "bytes": 5040,
+   "sha256": "862303d93cb5538d3e36b73f7d2154d78881d0ce2905775f5fd6913caf7c6882",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/reproduce.sh",
+   "bytes": 2863,
+   "sha256": "f90cca94931fdc867636781cf5d4d61a05634cc57e52816345c8c5792732d5cf",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/slice_all.ps1",
+   "bytes": 1065,
+   "sha256": "66ca4d2fd5a1b02b70c1de1d5858a7778991ea088c4dde412e6ac4a265f01789",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "scripts/update_requirements.py",
+   "bytes": 7089,
+   "sha256": "c7ab8f4f708337dcb97f04abcd7b08e9dfca1e2d73c6b7d64b930d006bd11d4d",
+   "purpose": "build / solve / extract / reproduce scripts"
+  },
+  {
+   "path": "slicing/petg/cl1_body_print/cl1_body_print.a1-mini.3mf",
+   "bytes": 619895,
+   "sha256": "9a824724af6ecae65c4eb7f89dc0a14f3e29b8237af491b91590c8f835338d1e",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_body_print/filament.full.json",
+   "bytes": 16080,
+   "sha256": "b5bcaecb8631d1a66cb6a693f5eab5a4afd30c0b1a9a859cbc85f4caaf47e3a7",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_body_print/machine.full.json",
+   "bytes": 31793,
+   "sha256": "c3f0041620feb91c2d6ca4cee7f8fae9c1c4a9bee13981fa0fdd721c96f18057",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_body_print/plate_1.gcode",
+   "bytes": 2757339,
+   "sha256": "283029c4ffc0bf7446b9bfc55cff6a8d5d300ec7b655277cf246afd7e20a6c53",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_body_print/process.full.json",
+   "bytes": 10224,
+   "sha256": "9d5e206bdd018051ebcb420a293442a01bbf14c2346653ae208c2c05591e16e8",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_body_print/slice-errors.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_body_print/slice.log",
+   "bytes": 85,
+   "sha256": "449fde608adf1277f7a388c1be5a17226d6f77defb3e6cc2b2f8e19439e163df",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_cam_ring_print/cl1_cam_ring_print.a1-mini.3mf",
+   "bytes": 598069,
+   "sha256": "1163f3124c726eb6a05e895d0c4f6d2cf5d6c76ab84882dd054a28598d48c68f",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_cam_ring_print/filament.full.json",
+   "bytes": 16080,
+   "sha256": "b5bcaecb8631d1a66cb6a693f5eab5a4afd30c0b1a9a859cbc85f4caaf47e3a7",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_cam_ring_print/machine.full.json",
+   "bytes": 31793,
+   "sha256": "c3f0041620feb91c2d6ca4cee7f8fae9c1c4a9bee13981fa0fdd721c96f18057",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_cam_ring_print/plate_1.gcode",
+   "bytes": 2388864,
+   "sha256": "d0fbcd243239511a74ec8634f18616d6d6d75b343e8ea61724f45f61f5e68767",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_cam_ring_print/process.full.json",
+   "bytes": 10224,
+   "sha256": "9d5e206bdd018051ebcb420a293442a01bbf14c2346653ae208c2c05591e16e8",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_cam_ring_print/slice-errors.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_cam_ring_print/slice.log",
+   "bytes": 85,
+   "sha256": "d57baf68658ca632c43adecd3fe08a5bab7357653ead436ac781670f88b4842e",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_shutter_print/cl1_shutter_print.a1-mini.3mf",
+   "bytes": 138819,
+   "sha256": "abe36bd847a93506cf24e2f627ec8119366f9dc6427d3d3f10e0a35fb2bd3a29",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_shutter_print/filament.full.json",
+   "bytes": 16080,
+   "sha256": "b5bcaecb8631d1a66cb6a693f5eab5a4afd30c0b1a9a859cbc85f4caaf47e3a7",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_shutter_print/machine.full.json",
+   "bytes": 31793,
+   "sha256": "c3f0041620feb91c2d6ca4cee7f8fae9c1c4a9bee13981fa0fdd721c96f18057",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_shutter_print/plate_1.gcode",
+   "bytes": 302979,
+   "sha256": "ddf2e5151f28fe5a922f6b3b83c04da5264059dab43753500a02f4b39917faa5",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_shutter_print/process.full.json",
+   "bytes": 10224,
+   "sha256": "9d5e206bdd018051ebcb420a293442a01bbf14c2346653ae208c2c05591e16e8",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_shutter_print/slice-errors.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/petg/cl1_shutter_print/slice.log",
+   "bytes": 85,
+   "sha256": "4642516b09b627a8e718f99110143ed07eda99e90086ac4fca5530db80ee9c69",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_body_print/cl1_body_print.a1-mini.3mf",
+   "bytes": 627689,
+   "sha256": "ef0365695633d9e3ad463f8f2853fa5868fdce04863ce83b603339d14977272b",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_body_print/filament.full.json",
+   "bytes": 16317,
+   "sha256": "85815ddd43a13f0377ec2e039b816d45cf6a9248681e385402bac57b721b6856",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_body_print/machine.full.json",
+   "bytes": 31793,
+   "sha256": "c3f0041620feb91c2d6ca4cee7f8fae9c1c4a9bee13981fa0fdd721c96f18057",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_body_print/plate_1.gcode",
+   "bytes": 2755164,
+   "sha256": "3c2d27d2fc17ec4292b4a79ae120b3ce2452e70b9a39d146dd1d9769fa41c64e",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_body_print/process.full.json",
+   "bytes": 10224,
+   "sha256": "9d5e206bdd018051ebcb420a293442a01bbf14c2346653ae208c2c05591e16e8",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_body_print/slice-errors.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_body_print/slice.log",
+   "bytes": 85,
+   "sha256": "3219353fddb0d8b94c04e4926bdb5da14a63b36fca640d3691a814bbc886f876",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_cam_ring_print/cl1_cam_ring_print.a1-mini.3mf",
+   "bytes": 598336,
+   "sha256": "46915f3a66e6a9da3a6a1a12fd1e434b6daf2544442214570e41278206693e03",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_cam_ring_print/filament.full.json",
+   "bytes": 16317,
+   "sha256": "85815ddd43a13f0377ec2e039b816d45cf6a9248681e385402bac57b721b6856",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_cam_ring_print/machine.full.json",
+   "bytes": 31793,
+   "sha256": "c3f0041620feb91c2d6ca4cee7f8fae9c1c4a9bee13981fa0fdd721c96f18057",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_cam_ring_print/plate_1.gcode",
+   "bytes": 2387175,
+   "sha256": "21524ea9134a8beeeba69a219cd1001d132bd876f3a26578b0efec840568cc91",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_cam_ring_print/process.full.json",
+   "bytes": 10224,
+   "sha256": "9d5e206bdd018051ebcb420a293442a01bbf14c2346653ae208c2c05591e16e8",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_cam_ring_print/slice-errors.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_cam_ring_print/slice.log",
+   "bytes": 85,
+   "sha256": "b99ab1a75449289d88f769c2bc2076d1c0d5885c6908d950ab7f3039617f3490",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_shutter_print/cl1_shutter_print.a1-mini.3mf",
+   "bytes": 138786,
+   "sha256": "c17bb89c117dd9c63a89acf47bd0990a3de24c9d5e62ccea8356c290e4e1818a",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_shutter_print/filament.full.json",
+   "bytes": 16317,
+   "sha256": "85815ddd43a13f0377ec2e039b816d45cf6a9248681e385402bac57b721b6856",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_shutter_print/machine.full.json",
+   "bytes": 31793,
+   "sha256": "c3f0041620feb91c2d6ca4cee7f8fae9c1c4a9bee13981fa0fdd721c96f18057",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_shutter_print/plate_1.gcode",
+   "bytes": 302957,
+   "sha256": "b15e69fb23793a5d6e2c1604581d51e88dbbab76c0e3e4e3347cd711943872e6",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_shutter_print/process.full.json",
+   "bytes": 10224,
+   "sha256": "9d5e206bdd018051ebcb420a293442a01bbf14c2346653ae208c2c05591e16e8",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_shutter_print/slice-errors.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/pla/cl1_shutter_print/slice.log",
+   "bytes": 85,
+   "sha256": "915d446c31a6433b60fa859916cfe87e620e649d4d9d456831bb0b20950c3cea",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/slice_inspection.csv",
+   "bytes": 1542,
+   "sha256": "3349f2090353c488681d011d0377507603ec78d045dd6dd80f270ad7c57f0734",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/slice_inspection.json",
+   "bytes": 6387,
+   "sha256": "64034dc42cc8d272813483508fd5b73b3a6aeaa2f23fa697a0a41021cf4d8de9",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  },
+  {
+   "path": "slicing/slice_runs.json",
+   "bytes": 1438,
+   "sha256": "f7e9c7ea0a9200ec2ea224e8fc4193c8434d7a50b3dbb306bbbbc9671cf8c709",
+   "purpose": "Bambu Studio A1 mini sliced projects, resolved profiles, logs, inspection"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "case_id": "drink-60",
+ "h_mm": 1.0,
+ "spout_open": true,
+ "fill": {
+  "fill": 0.8,
+  "frustum_volume_mm3": 423712.3817201381,
+  "liquid_volume_3d_mm3": 338969.90537611046,
+  "liquid_height_above_floor_mm": 92.07602341042701,
+  "surface_z_mm": -15.923976589572987,
+  "section_area_mm2_upto_surface_if_below_seal": 6270.956533544104
+ },
+ "end_time_s": 3.5,
+ "n_cells_blockMesh": 15399,
+ "geometry_mm": {
+  "params_revision": "v2.0",
+  "Rw_cup_at_seal": 41.345370370370375,
+  "Ri_lid_at_seal": 40.39537037037037,
+  "Ri_lid_at_deck": 40.199999999999996,
+  "note": "lower cup top edge placed at Ri_lid_at_seal (ledge Rw-Ri dropped); floor radius exact; rim seal closed; flat deck; no shutter/chamfer detail",
+  "Rp": 40.199999999999996,
+  "yd0": 14.4,
+  "yd1": 16.0,
+  "ysp": 8.4,
+  "vent": [
+   -30.6,
+   -29.4
+  ],
+  "pipe_wall": 1.4,
+  "spout": [
+   35.0,
+   39.400000000000006
+  ],
+  "Rskirt": 51.3,
+  "rim": [
+   null,
+   null,
+   24.0
+  ],
+  "box": [
+   -59.3,
+   59.3,
+   56.0
+  ],
+  "floor_y": -108.0,
+  "R_floor": 28.0,
+  "seal_y": -6.5
+ },
+ "cofg_m": [
+  0.045,
+  0.016,
+  0.0005
+ ],
+ "unit_conversion": "CAD mm -> OpenFOAM m via convertToMeters 0.001; CAD z -> OF y; OF z = 1 mm depth",
+ "depth_m": 0.001,
+ "fluids": {
+  "rho_water": 983.2,
+  "nu_water": 4.74e-07,
+  "sigma": 0.0662,
+  "rho_air": 1.06,
+  "nu_air": 1.9e-05,
+  "theta0_deg": 70.0
+ },
+ "initial_liquid_y_m": -0.015923976589572987
+}

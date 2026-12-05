@@ -13,7 +13,7 @@
     "verification_level": "configuration_verified"
   },
   "started_utc": "2026-12-05T07:28:48Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-05T09:02:12Z",
   "base_commit": "23b892df3de046a3ba042d1912af9c1de8555b1e",
   "base_commit_note": "No BENCHMARK_BASE_COMMIT supplied. origin/main (53cc8f921def2d11f21a67dc734871364ab4f7e0) does NOT contain benchmark/ (contract, reference-cup, PROTOCOL, templates). The shared inputs exist only on origin/setup/benchmark-protocol, whose tip 23b892d is a descendant of origin/main and whose benchmark/PROMPT.md is byte-identical to the supplied prompt. That tip was used. Other runs may have chosen differently.",
   "branch": "runs/claude-opus-5-5-high/20261205T072848Z-0e1409",
@@ -21,18 +21,162 @@
   "reference_cup_sha256": "3ccfb64726466b937e69596d1a8a899c5b5f608fec7d61e0f51b2480e430f195",
   "toolchain_manifest_sha256": "26d0293bdd27d836aaad166fac8adfb51ccfdb41c9393ef68375b3b465e8f33c",
   "prompt_sha256": "c8a34aa6e15644c4118c27075521025b5f73d96a82f7d43ed40f65e8d2984342",
-  "design_snapshot_commit": null,
+  "design_snapshot_commit": "742b0abf221d34e8614efa18fa933f110bf631f7",
   "reference_status": "provisional (shared reference not-yet-measured; run-local assumed cup fixture)",
-  "resource_usage": {"elapsed_seconds": null, "solver_cpu_seconds": null, "local_solver_cpu_seconds": null, "cloud_solver_cpu_seconds": 0, "peak_solver_memory_gib": null, "peak_active_delegated_workers": null, "peak_concurrent_solver_jobs": null, "tokens_parent_and_children": "unknown", "provider_cost_if_reported": "unknown", "cloud_billed_usage_if_reported": "none (no cloud sessions created)", "cost_currency": null, "measurement_method": null},
-  "resource_limits": {"elapsed_minutes": 180, "deadline_utc": "2026-12-05T10:28:48Z", "concurrent_delegated_workers": 3, "cloud_workers_max": 2, "heavy_solver_jobs": 2, "solver_threads": 2, "local_aggregate_solver_memory_gib": 4, "preflight_memory": "2026-12-05T07:34Z: WSL total 7895 MiB, available 7231 MiB; Windows host total 15.9 GiB, free physical 2.94 GiB. Windows free memory, not WSL, is the binding constraint; local solver jobs capped at 1.5 GiB each / 3 GiB combined."},
-  "execution": {"strategy": "parallel local background subagent_general workers; no cloud", "coordinator_location": "local Windows 11 host, Devin CLI in Orca terminal; Linux tools via WSL2 Ubuntu-24.04 coffee-engineering launcher", "worker_plan": null, "hosts": ["local Windows host (AMD Family 23 Model 113, 12 logical CPUs visible to WSL, 16 GiB RAM)"], "cloud_sessions": [], "artifact_transfers": [], "parallelism_exceptions": []},
-  "delegation": [],
-  "council": {"used": false, "identity_check": null, "snapshot_commit": null, "result_paths": [], "reason_if_skipped": null},
-  "validation": {"cad": "not_run", "mesh": "not_run", "structural": "not_run", "fluid": "not_run", "thermal": "not_run", "slicing": "not_run", "physical_fit": "not_run", "physical_spill": "not_run", "hot_material_performance": "not_run", "food_contact_suitability": "not_run"},
-  "final_status": "in_progress",
+  "resource_usage": {
+    "elapsed_seconds": 5604,
+    "solver_cpu_seconds": "unknown (wall-clock recorded instead)",
+    "local_solver_cpu_seconds": "unknown; solver wall-clock: OpenFOAM W2 585+499+1569+477+692 s, parent 484 s (2 MPI ranks each); CalculiX W3/W3b ~13 + ~20 jobs, finest-mesh jobs ~4-9 min each (evidence/fea/run_log.csv)",
+    "cloud_solver_cpu_seconds": 0,
+    "peak_solver_memory_gib": "1.03 GB single CalculiX job (W3b finest mesh) + ~0.33 GB OpenFOAM concurrently (~1.4 GB combined, below the 3 GiB local cap)",
+    "peak_active_delegated_workers": 3,
+    "peak_concurrent_solver_jobs": 2,
+    "tokens_parent_and_children": "unknown (not exposed by the CLI)",
+    "provider_cost_if_reported": "unknown",
+    "cloud_billed_usage_if_reported": "none (no cloud sessions created)",
+    "cost_currency": null,
+    "measurement_method": "wall-clock from worker reports/logs; /usr/bin/time max RSS for OpenFOAM; worker-reported RSS for CalculiX; host memory via free -m and Win32_OperatingSystem"
+  },
+  "resource_limits": {
+    "elapsed_minutes": 180,
+    "deadline_utc": "2026-12-05T10:28:48Z",
+    "concurrent_delegated_workers": 3,
+    "cloud_workers_max": 2,
+    "heavy_solver_jobs": 2,
+    "solver_threads": 2,
+    "local_aggregate_solver_memory_gib": 4,
+    "preflight_memory": "2026-12-05T07:34Z: WSL total 7895 MiB, available 7231 MiB; Windows host total 15.9 GiB, free physical 2.94 GiB. Windows free memory, not WSL, is the binding constraint; local solver jobs capped at 1.5 GiB each / 3 GiB combined."
+  },
+  "execution": {
+    "strategy": "parallel local background subagent_general workers; no cloud",
+    "coordinator_location": "local Windows 11 host, Devin CLI in Orca terminal; Linux tools via WSL2 Ubuntu-24.04 coffee-engineering launcher",
+    "worker_plan": "3 parallel local background subagent_general workers at start (W1 research, W2 CFD, W3 FEA), then W3 resumed (W3b) for v2.0 and one read-only reviewer R1; parent did CAD, slicing, analytic, integration",
+    "hosts": [
+      "local Windows host (AMD Family 23 Model 113, 12 logical CPUs visible to WSL, 16 GiB RAM)"
+    ],
+    "cloud_sessions": [],
+    "artifact_transfers": [],
+    "parallelism_exceptions": [
+      "No Devin Cloud workers: toolchain would need provisioning in-session within the 180 min budget and the cloud route's honouring of the model selector was not verified; Windows host had ~2-3 GiB free RAM.",
+      "Council not run: the two-seat council plus staff would exceed the 3-active-worker allowance while W2/W3 ran and the host had ~2 GiB free physical memory; replaced by one bounded same-model reviewer (R1) covering both seat duties. Labelled as a single-seat same-model review, not a council."
+    ]
+  },
+  "delegation": [
+    {
+      "id": "W1",
+      "agent_id": "4d25d084",
+      "role": "requirements/prior art/materials/test plan",
+      "route": "Devin background subagent_general (documented parent-model inheritance)",
+      "location": "local",
+      "start_utc": "2026-12-05T07:34:50Z",
+      "end_utc": "2026-12-05T07:45Z",
+      "outputs": [
+        "research.md",
+        "requirements.csv",
+        "physical-test-plan.md",
+        "review/W1-report.md"
+      ],
+      "identity": "configuration_verified (inheritance); backend not attested"
+    },
+    {
+      "id": "W2",
+      "agent_id": "a2065719",
+      "role": "OpenFOAM 2D spout/vent screening",
+      "route": "same",
+      "location": "local (WSL)",
+      "start_utc": "2026-12-05T07:34:55Z",
+      "end_utc": "2026-12-05T08:50Z",
+      "outputs": [
+        "cases/cfd/",
+        "evidence/cfd/",
+        "scripts/cfd_*",
+        "review/W2-report.md"
+      ],
+      "identity": "configuration_verified; backend not attested",
+      "caveat": "cases used params v1, v1.2, v1.3, v2.0 as the parent revised the design (decisions.md D-06/D-09)"
+    },
+    {
+      "id": "W3",
+      "agent_id": "9f099133",
+      "role": "CalculiX finger retention (v1.3)",
+      "route": "same",
+      "location": "local (WSL)",
+      "start_utc": "2026-12-05T07:35Z",
+      "end_utc": "2026-12-05T08:10Z",
+      "outputs": [
+        "cases/fea/",
+        "evidence/fea/",
+        "scripts/fea_*",
+        "review/W3-report.md"
+      ],
+      "identity": "configuration_verified; backend not attested"
+    },
+    {
+      "id": "W3b",
+      "agent_id": "9f099133 (resumed)",
+      "role": "CalculiX re-run on v2.0",
+      "route": "same (resume)",
+      "location": "local (WSL)",
+      "start_utc": "2026-12-05T08:12Z",
+      "end_utc": "2026-12-05T08:47:35Z",
+      "outputs": [
+        "evidence/fea/*v2.0*",
+        "review/W3-report.md (addendum)"
+      ],
+      "identity": "configuration_verified; backend not attested"
+    },
+    {
+      "id": "R1",
+      "agent_id": "f24481d3",
+      "role": "independent same-model failure review (both council duties, one seat)",
+      "route": "same",
+      "location": "local",
+      "start_utc": "2026-12-05T08:48Z",
+      "end_utc": "2026-12-05T08:59Z",
+      "outputs": [
+        "review/R1-review.md"
+      ],
+      "identity": "configuration_verified; backend not attested"
+    }
+  ],
+  "council": {
+    "used": false,
+    "identity_check": null,
+    "snapshot_commit": null,
+    "result_paths": [
+      "review/R1-review.md"
+    ],
+    "reason_if_skipped": "Council not run: the two-seat council plus staff would exceed the 3-active-worker allowance while W2/W3 ran and the host had ~2 GiB free physical memory; replaced by one bounded same-model reviewer (R1) covering both seat duties. Labelled as a single-seat same-model review, not a council."
+  },
+  "validation": {
+    "cad": "pass (valid single solids, watertight STL, zero unintended interference)",
+    "mesh": "inconclusive (CFD checkMesh OK; FEA meshes converged for global metrics; hook-corner peak not converged)",
+    "structural": "inconclusive (v1.3 fail; v2.0 root strain below screening limit but R-ATT-07 engagement fail at assumed 89 mm rim)",
+    "fluid": "inconclusive (2D, mixed revisions, short holds)",
+    "thermal": "inconclusive (analytic 1-D only); PLA/PETG at 90 C fail vs proposed threshold",
+    "slicing": "pass (all parts sliced support-free with official A1 mini profiles; not printed)",
+    "physical_fit": "not_run",
+    "physical_spill": "not_run",
+    "hot_material_performance": "not_run",
+    "food_contact_suitability": "not_run"
+  },
+  "final_status": "provisional-concept-partial-simulated-feasibility",
   "ranking_eligible": false,
-  "deviations": [],
-  "blocking_unknowns": ["measured McCafe medium hot cup rim/neck/profile", "stock lid geometry and baseline results", "absolute pass thresholds"],
+  "deviations": [
+    "Base commit 23b892d (setup/benchmark-protocol) instead of origin/main, which lacks benchmark/ (decisions.md D-01).",
+    "params.py revised v0->v1->v1.1->v1.2->v1.3->v2.0 while W2/W3 were running; W2 CFD cases used mixed revisions (W2-report table).",
+    "CFD 2D planar only; holds shortened; many contract cases not run.",
+    "No council; single same-model reviewer instead.",
+    "Cup fixture assumed (reference-cup.json all null). The bundled measurement request (benchmark/MEASUREMENTS.md set) was not issued early in the run; it is issued in the final hand-off message instead."
+  ],
+  "blocking_unknowns": [
+    "measured McCafe medium hot cup rim/neck/inner-diameter profile and sample variation",
+    "stock lid geometry and baseline results",
+    "absolute pass thresholds",
+    "hot creep/set of printed fingers",
+    "paper bead stiffness wet/hot"
+  ],
   "artifact_manifest": "artifacts.json",
-  "pull_request_url": null
+  "pull_request_url": null,
+  "design_revision": "v2.0 (design/params.py sha256 88d32ca65369152451acf9df75121bb85469205c73fd174ef6e421eac50e8217)"
 }

@@ -1,4 +1,4 @@
-# Physical test plan — CL-1 "Twist-Lock Slide Lid" vs stock McCafé lid
+# Physical test plan — CL-1 "Twist-Lock Shutter Lid" (v2.0) vs stock McCafé lid
 
 Status: **plan only — no physical test has been performed.** Printing and all
 hot-liquid tests are **operator-controlled actions** outside the agent's
@@ -6,6 +6,26 @@ authorisation (benchmark/MEASUREMENTS.md). Thresholds below are **proposed**
 (contract `absolute_pass_thresholds: null`); until the operator freezes them,
 record raw values and differences versus the stock lid. Requirement IDs refer
 to `requirements.csv`. Background: `research.md`.
+
+> **v2.0 addendum (parent, after review R1).** This plan was drafted by W1
+> against the v0 brief. Read "slider" as the v2.0 **rotary shutter** (50°
+> rotation, detents), "~9° twist" as **15°**, and "mouth rim" as the deck's
+> drinking edge. Add these cheap coupon tests **before** printing full lids:
+>
+> - **C1 hot set of a finger (R1 F1):** print a 2-finger sector coupon; clamp a
+>   finger 1.7 mm inward; 30 min in 90 °C water (operator-only); release and
+>   measure rest-radius loss (mm). Disproves ZIF re-fit if loss > 0.1 mm.
+> - **C2 hook overhang droop (R1 F3):** measure hook top-face height and flatness
+>   on the same coupon (depth gauge, ±0.02 mm); droop > 0.12 mm collides with
+>   the bead.
+> - **C3 shutter pin (R1 F4):** 10 insert/remove cycles of the split pin;
+>   inspect for cracks; feeler-gauge the shutter–deck gap at the ridge.
+> - **T13 addition:** after the hot hold, unlock and measure the finger rest
+>   radius before re-measuring fit force and pull-off.
+> - **T7/T8 addition:** repeat tip-over/tilt weighings with the vent taped, then
+>   with the shutter taped, to separate the two leak paths (R1 F6).
+> - **Lock torque vs lid spin (R1 F8):** torque to lock with the cup held, and
+>   whether the whole lid spins on the cup before the ring turns.
 
 ## 0. Principles
 

@@ -1,0 +1,6 @@
+blockMesh exit 0
+createZones exit 0
+checkMesh exit 0
+decomposePar exit 0
+foamRun exit 0 wall_s 692
+	Maximum resident set size (kbytes): 160532

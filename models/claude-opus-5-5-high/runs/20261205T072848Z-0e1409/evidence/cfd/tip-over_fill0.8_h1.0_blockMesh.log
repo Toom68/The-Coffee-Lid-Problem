@@ -1,0 +1,233 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  14
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 14-a4867fc914c1
+Exec   : blockMesh
+Date   : Dec 05 2026
+Time   : 18:33:36
+Host   : "DESKTOP-K8UGP7P"
+PID    : 97294
+I/O    : uncollated
+Case   : /tmp/w2cfd/tip-over_fill0.8_h1.0
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Reading "blockMeshDict"
+
+Creating block mesh from
+    "system/blockMeshDict"
+No non-linear block edges defined
+No non-planar block faces defined
+Creating topology blocks
+Creating topology patches
+
+Creating block mesh topology
+
+Basic statistics
+    Number of internal faces : 56
+    Number of boundary faces : 128
+    Number of defined boundary faces : 128
+    Number of undefined boundary faces : 0
+
+Checking topology
+Creating block offsets
+Creating merge list .
+
+Creating polyMesh from blockMesh
+Creating patches
+Creating cells
+Creating points with scale 0.001
+    Block 0 cell size :
+        i : 0.00064658222 .. 0.00064658222 0.00064938846 .. 0.00064938846 0.00064658222 .. 0.00064658222 0.00064938846 
+        j : 0.0010024909 .. 0.0010024909 0.0010021546 .. 0.0010021546 0.0010024909 .. 0.0010024909 0.0010021546 .. 0.0010021546 
+        k : 0.001
+    Block 1 cell size :
+        i : 0.00024260225 0.00024365517 .. 0.00024365517 0.00024260225 0.00024365517 
+        j : 0.00099974369 .. 0.00099974369 0.00099964286 .. 0.00099964286 0.00099974369 .. 0.00099974369 0.00099964286 .. 0.00099964286 
+        k : 0.001
+    Block 2 cell size :
+        i : 0.0002079445 .. 0.0002079445 0.000208847 .. 0.000208847 0.0002079445 0.000208847 .. 0.000208847 
+        j : 0.00099934694 .. 0.00099934694 0.00099926421 .. 0.00099926421 0.00099934694 .. 0.00099934694 0.00099926421 .. 0.00099926421 
+        k : 0.001
+    Block 3 cell size :
+        i : 0.000242602 0.00024365492 0.000242602 .. 0.000242602 0.00024365492 .. 0.00024365492 
+        j : 0.00099902087 .. 0.00099902087 0.0009989282 .. 0.0009989282 0.00099902087 .. 0.00099902087 0.0009989282 .. 0.0009989282 
+        k : 0.001
+    Block 4 cell size :
+        i : 0.00069314875 0.00069615709 .. 0.00069615709 0.00069314875 0.00069615709 .. 0.00069615709 
+        j : 0.00099865681 .. 0.00099865681 0.00099840756 .. 0.00099840756 0.00099865681 .. 0.00099865681 0.00099840756 .. 0.00099840756 
+        k : 0.001
+    Block 5 cell size :
+        i : 0.00038123175 .. 0.00038123175 0.00038288634 0.00038123175 .. 0.00038123175 0.00038288634 
+        j : 0.0010006531 .. 0.0010006531 0.0010008285 .. 0.0010008285 0.0010006531 .. 0.0010006531 0.0010008285 .. 0.0010008285 
+        k : 0.001
+    Block 6 cell size :
+        i : 0.00068994 0.00069293441 0.00068994 0.00069293441 
+        j : 0.0010021323 .. 0.0010021323 0.0010024909 .. 0.0010024909 0.0010021323 .. 0.0010021323 0.0010024909 .. 0.0010024909 
+        k : 0.001
+    Block 7 cell size :
+        i : 0.00093281889 0.00093178716 .. 0.00093178716 0.00093281889 0.00093178716 .. 0.00093178716 
+        j : 0.00099337673
+        k : 0.001
+    Block 8 cell size :
+        i : 0.00035 .. 0.00035
+        j : 0.00099333333
+        k : 0.001
+    Block 9 cell size :
+        i : 0.0003
+        j : 0.00099333333
+        k : 0.001
+    Block 10 cell size :
+        i : 0.00035 .. 0.00035
+        j : 0.00099333333
+        k : 0.001
+    Block 11 cell size :
+        i : 0.001
+        j : 0.00099333333
+        k : 0.001
+    Block 12 cell size :
+        i : 0.00055
+        j : 0.00099333333
+        k : 0.001
+    Block 13 cell size :
+        i : 0.00099537 0.00098608447 0.00099537 0.00098608447 
+        j : 0.00099333333 0.00099337673 0.00099333333 0.00099337673 
+        k : 0.001
+    Block 14 cell size :
+        i : 0.000917343 0.00091630435 0.000917343 0.00091630435 
+        j : 0.0010000437 .. 0.0010000437
+        k : 0.001
+    Block 15 cell size :
+        i : 0.0003
+        j : 0.001
+        k : 0.001
+    Block 16 cell size :
+        i : 0.001
+        j : 0.001
+        k : 0.001
+    Block 17 cell size :
+        i : 0.00055
+        j : 0.001
+        k : 0.001
+    Block 18 cell size :
+        i : 0.000856087 0.00084673917 0.000856087 0.00084673917 
+        j : 0.001 0.0010000437 .. 0.0010000437 0.001 0.0010000437 .. 0.0010000437 
+        k : 0.001
+    Block 19 cell size :
+        i : 0.0003
+        j : 0.0004 .. 0.0004
+        k : 0.001
+    Block 20 cell size :
+        i : 0.001 .. 0.001
+        j : 0.001
+        k : 0.001
+    Block 21 cell size :
+        i : 0.001 .. 0.001
+        j : 0.0014545455 .. 0.0014545455
+        k : 0.001
+    Block 22 cell size :
+        i : 0.000925
+        j : 0.001
+        k : 0.001
+    Block 23 cell size :
+        i : 0.000925
+        j : 0.0014545455 .. 0.0014545455
+        k : 0.001
+    Block 24 cell size :
+        i : 0.00091111111
+        j : 0.001
+        k : 0.001
+    Block 25 cell size :
+        i : 0.00091111111
+        j : 0.0014545455 .. 0.0014545455
+        k : 0.001
+    Block 26 cell size :
+        i : 0.00035 .. 0.00035
+        j : 0.001
+        k : 0.001
+    Block 27 cell size :
+        i : 0.00035 .. 0.00035
+        j : 0.0014545455 .. 0.0014545455
+        k : 0.001
+    Block 28 cell size :
+        i : 0.0003
+        j : 0.001
+        k : 0.001
+    Block 29 cell size :
+        i : 0.0003
+        j : 0.0014545455 .. 0.0014545455
+        k : 0.001
+    Block 30 cell size :
+        i : 0.00035 .. 0.00035
+        j : 0.001
+        k : 0.001
+    Block 31 cell size :
+        i : 0.00035 .. 0.00035
+        j : 0.0014545455 .. 0.0014545455
+        k : 0.001
+    Block 32 cell size :
+        i : 0.001
+        j : 0.001
+        k : 0.001
+    Block 33 cell size :
+        i : 0.001
+        j : 0.0014545455 .. 0.0014545455
+        k : 0.001
+    Block 34 cell size :
+        i : 0.00055
+        j : 0.001
+        k : 0.001
+    Block 35 cell size :
+        i : 0.00055
+        j : 0.0014545455 .. 0.0014545455
+        k : 0.001
+    Block 36 cell size :
+        i : 0.00099166667 .. 0.00099166667
+        j : 0.001
+        k : 0.001
+    Block 37 cell size :
+        i : 0.00099166667 .. 0.00099166667
+        j : 0.0014545455 .. 0.0014545455
+        k : 0.001
+    Block 38 cell size :
+        i : 0.001 .. 0.001
+        j : 0.001
+        k : 0.001
+    Block 39 cell size :
+        i : 0.001 .. 0.001
+        j : 0.0014545455 .. 0.0014545455
+        k : 0.001
+
+No patch pairs to merge
+
+Adding cell zones
+    0	cup
+    1	air
+
+Writing polyMesh
+----------------
+Mesh Information
+----------------
+  boundingBox: (-0.0593 -0.108 0) (0.0593 0.056 0.001)
+  nPoints: 31516
+  nCells: 15367
+  nFaces: 61858
+  nInternalFaces: 30344
+----------------
+Patches
+----------------
+  patch 0 (start: 30344 size: 208) name: atmosphere
+  patch 1 (start: 30552 size: 30734) name: frontBack
+  patch 2 (start: 61286 size: 572) name: walls
+
+End
+

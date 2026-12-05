@@ -92,7 +92,7 @@ for kind, path in (("cfd", os.path.join(RR, "evidence", "cfd", "summary.csv")),
             method="simulated: OpenFOAM 14 incompressibleVoF 2D" if kind == "cfd" else "simulated: CalculiX 2.21",
             status=r.get("status", "inconclusive"), uncertainty=r.get("mass_balance_err_pct", "") and f"mass balance err {r.get('mass_balance_err_pct')} %",
             evidence_path=os.path.relpath(path, RR), geometry_sha256="params (worker-imported; see worker report)",
-            notes=(r.get("material", "") + " " + r.get("notes", "")).strip())
+            notes=(("revision " + r["revision"] + "; ") if r.get("revision") else "") + (r.get("material", "") + " " + r.get("notes", "")).strip())
 
 with open(os.path.join(RR, "results.csv"), "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=COLS)

@@ -1,0 +1,221 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  14
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 14-a4867fc914c1
+Exec   : foamRun -parallel
+Date   : Dec 05 2026
+Time   : 18:54:58
+Host   : "DESKTOP-K8UGP7P"
+PID    : 1278
+I/O    : uncollated
+Case   : /tmp/w2cfd/drink-45_fill0.8_h1.0_v2.0
+nProcs : 2
+Slaves : 1("DESKTOP-K8UGP7P.1279")
+Pstream initialised with:
+    floatTransfer      : false
+    nProcsSimpleSum    : 0
+    commsType          : nonBlocking
+    polling iterations : 0
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+
+Selecting fvMeshMover solidBody
+
+Selecting pointMeshMover: solidBody
+
+Selecting solid-body motion function sixDoFMotion
+Applying solid body motion to entire mesh
+
+Selecting solver incompressibleVoF
+
+Selecting viscosity model constant
+
+Selecting viscosity model constant
+Courant Number mean: 0 max: 0
+Interface Courant Number mean: 0 max: 0
+
+Selecting momentum transport model type laminar
+    Selecting laminar stress model Stokes
+DICPCG:  Solving for pcorr, Initial residual = 0, Final residual = 0, No Iterations 0
+
+PIMPLE: No convergence criteria found
+
+
+PIMPLE: Operating solver in transient mode with 1 outer corrector
+PIMPLE: Operating solver in PISO mode
+
+
+
+Constructing functionObjects from system/functions
+    Selecting subtract with name alphaPhiAir
+    Selecting surfaceFieldValue with name ventQ
+        number of faces = 4
+        area = 1.2e-06
+        operation = sum
+    Selecting surfaceFieldValue with name ventQmag
+        number of faces = 4
+        area = 1.2e-06
+        operation = sumMag
+    Selecting surfaceFieldValue with name spoutQ
+        number of faces = 8
+        area = 4.4e-06
+        operation = sum
+    Selecting surfaceFieldValue with name spoutQmag
+        number of faces = 8
+        area = 4.4e-06
+        operation = sumMag
+    Selecting volFieldValue with name cupVol
+        number of cells = 11439
+        volume = 8.6187333e-06
+        operation = volIntegrate
+    Selecting volFieldValue with name airVol
+        number of cells = 3960
+        volume = 4.744e-06
+        operation = volIntegrate
+    Selecting surfaceFieldValue with name atmQ
+        number of faces = 208
+        area = 0.0002146
+        operation = sum
+    Selecting probes with name probes
+
+Starting time loop
+
+
+Constructing functionObjects from system/functions
+Constructing face momentum Uf
+Courant Number mean: 0 max: 0
+Interface Courant Number mean: 0 max: 0
+deltaT = 1.1999616e-05
+Time = 1.19996e-05s
+
+smoothSolver:  Solving for alpha.water, Initial residual = 2.9792971e-15, Final residual = 2.9792971e-15, No Iterations 0
+Phase-1 volume fraction = 0.46610021  Min(alpha.water) = 0  Max(alpha.water) = 1
+MULES: Correcting alpha.water
+MULES: Correcting alpha.water
+Phase-1 volume fraction = 0.46610021  Min(alpha.water) = 0  Max(alpha.water) = 1
+DICPCG:  Solving for p_rgh, Initial residual = 1, Final residual = 0.044573943, No Iterations 61
+time step continuity errors : sum local = 5.7922246e-06, global = -1.4438892e-06
+DICPCG:  Solving for p_rgh, Initial residual = 2.5830478e-05, Final residual = 1.2319566e-06, No Iterations 85
+time step continuity errors : sum local = 3.1795242e-07, global = -7.1975576e-08
+DICPCG:  Solving for p_rgh, Initial residual = 2.2618596e-06, Final residual = 9.3140674e-08, No Iterations 82
+time step continuity errors : sum local = 2.4111871e-08, global = -7.7574725e-09, cumulative = -7.7574725e-09
+ExecutionTime = 0.336899 s  ClockTime = 0 s
+
+Courant Number mean: 0.00026597789 max: 0.0048320238
+Interface Courant Number mean: 0 max: 0
+deltaT = 1.4399401e-05
+Time = 2.6399e-05s
+
+smoothSolver:  Solving for alpha.water, Initial residual = 1.8289621e-06, Final residual = 6.411124e-13, No Iterations 1
+... [271881 lines omitted] ...
+time step continuity errors : sum local = 2.2424426e-06, global = 6.5591313e-09
+DICPCG:  Solving for p_rgh, Initial residual = 1.7575615e-05, Final residual = 7.699161e-07, No Iterations 9
+time step continuity errors : sum local = 1.8022731e-07, global = 4.7232761e-09
+DICPCG:  Solving for p_rgh, Initial residual = 1.6222871e-06, Final residual = 9.9835684e-08, No Iterations 31
+time step continuity errors : sum local = 2.3370218e-08, global = 3.7942082e-09, cumulative = 3.7431457e-06
+ExecutionTime = 486.038 s  ClockTime = 484 s
+
+Courant Number mean: 0.048139196 max: 0.49598332
+Interface Courant Number mean: 0.00015971259 max: 0.16495695
+deltaT = 0.00020037239
+Time = 3.499199s
+
+smoothSolver:  Solving for alpha.water, Initial residual = 2.5059961e-05, Final residual = 3.0538602e-09, No Iterations 1
+Phase-1 volume fraction = 0.44765054  Min(alpha.water) = -3.2630439e-19  Max(alpha.water) = 1.0000035
+MULES: Correcting alpha.water
+MULES: Correcting alpha.water
+Phase-1 volume fraction = 0.44765054  Min(alpha.water) = -3.2630439e-19  Max(alpha.water) = 1.0000035
+DICPCG:  Solving for p_rgh, Initial residual = 0.00027769598, Final residual = 9.8712712e-06, No Iterations 2
+time step continuity errors : sum local = 2.310482e-06, global = 1.8962633e-08
+DICPCG:  Solving for p_rgh, Initial residual = 1.8491528e-05, Final residual = 9.2218574e-07, No Iterations 6
+time step continuity errors : sum local = 2.1583588e-07, global = 5.2615976e-09
+DICPCG:  Solving for p_rgh, Initial residual = 1.7362101e-06, Final residual = 9.0983357e-08, No Iterations 95
+time step continuity errors : sum local = 2.1294473e-08, global = -1.308478e-10, cumulative = 3.7430149e-06
+ExecutionTime = 486.07193 s  ClockTime = 484 s
+
+Courant Number mean: 0.048138676 max: 0.49600547
+Interface Courant Number mean: 0.00015932943 max: 0.16525428
+deltaT = 0.00020037239
+Time = 3.499399s
+
+smoothSolver:  Solving for alpha.water, Initial residual = 2.504238e-05, Final residual = 3.0844129e-09, No Iterations 1
+Phase-1 volume fraction = 0.44765036  Min(alpha.water) = -3.0733122e-19  Max(alpha.water) = 1.0000035
+MULES: Correcting alpha.water
+MULES: Correcting alpha.water
+Phase-1 volume fraction = 0.44765036  Min(alpha.water) = -3.0733122e-19  Max(alpha.water) = 1.0000035
+DICPCG:  Solving for p_rgh, Initial residual = 0.00028258778, Final residual = 1.0184175e-05, No Iterations 2
+time step continuity errors : sum local = 2.3829793e-06, global = 6.3446617e-09
+DICPCG:  Solving for p_rgh, Initial residual = 1.9301627e-05, Final residual = 9.6264777e-07, No Iterations 6
+time step continuity errors : sum local = 2.252343e-07, global = -1.4526898e-08
+DICPCG:  Solving for p_rgh, Initial residual = 1.8105135e-06, Final residual = 8.9423312e-08, No Iterations 119
+time step continuity errors : sum local = 2.0922775e-08, global = -5.427757e-10, cumulative = 3.7424721e-06
+ExecutionTime = 486.10812 s  ClockTime = 484 s
+
+Courant Number mean: 0.048137155 max: 0.49599243
+Interface Courant Number mean: 0.00016015782 max: 0.16550082
+deltaT = 0.00020037239
+Time = 3.499599s
+
+smoothSolver:  Solving for alpha.water, Initial residual = 2.4957261e-05, Final residual = 3.1120966e-09, No Iterations 1
+Phase-1 volume fraction = 0.44765019  Min(alpha.water) = -2.8946209e-19  Max(alpha.water) = 1.0000035
+MULES: Correcting alpha.water
+MULES: Correcting alpha.water
+Phase-1 volume fraction = 0.44765019  Min(alpha.water) = -2.8946209e-19  Max(alpha.water) = 1.0000035
+DICPCG:  Solving for p_rgh, Initial residual = 0.00028534071, Final residual = 1.0317464e-05, No Iterations 2
+time step continuity errors : sum local = 2.4144081e-06, global = 6.0879739e-09
+DICPCG:  Solving for p_rgh, Initial residual = 1.972552e-05, Final residual = 9.5854738e-07, No Iterations 6
+time step continuity errors : sum local = 2.2429778e-07, global = -5.0972603e-10
+DICPCG:  Solving for p_rgh, Initial residual = 1.8718377e-06, Final residual = 9.5087257e-08, No Iterations 26
+time step continuity errors : sum local = 2.2250374e-08, global = 2.291157e-10, cumulative = 3.7427012e-06
+ExecutionTime = 486.13582 s  ClockTime = 484 s
+
+Courant Number mean: 0.048135627 max: 0.49594513
+Interface Courant Number mean: 0.00015939042 max: 0.16572439
+deltaT = 0.00020037239
+Time = 3.4998s
+
+smoothSolver:  Solving for alpha.water, Initial residual = 2.4783325e-05, Final residual = 3.2249951e-09, No Iterations 1
+Phase-1 volume fraction = 0.44765002  Min(alpha.water) = -2.7263546e-19  Max(alpha.water) = 1.0000035
+MULES: Correcting alpha.water
+MULES: Correcting alpha.water
+Phase-1 volume fraction = 0.44765002  Min(alpha.water) = -2.7263546e-19  Max(alpha.water) = 1.0000035
+DICPCG:  Solving for p_rgh, Initial residual = 0.00028269873, Final residual = 1.0585177e-05, No Iterations 2
+time step continuity errors : sum local = 2.4766611e-06, global = -7.8687964e-09
+DICPCG:  Solving for p_rgh, Initial residual = 1.9630699e-05, Final residual = 8.838897e-07, No Iterations 7
+time step continuity errors : sum local = 2.0679749e-07, global = -8.928416e-09
+DICPCG:  Solving for p_rgh, Initial residual = 1.6807358e-06, Final residual = 9.6585431e-08, No Iterations 33
+time step continuity errors : sum local = 2.2597557e-08, global = 1.7233769e-09, cumulative = 3.7444246e-06
+ExecutionTime = 486.16474 s  ClockTime = 484 s
+
+Courant Number mean: 0.048133372 max: 0.49584652
+Interface Courant Number mean: 0.00015830985 max: 0.16588557
+deltaT = 0.00020037239
+Time = 3.5s
+
+smoothSolver:  Solving for alpha.water, Initial residual = 2.4494714e-05, Final residual = 3.2819329e-09, No Iterations 1
+Phase-1 volume fraction = 0.44764986  Min(alpha.water) = -2.5678914e-19  Max(alpha.water) = 1.0000035
+MULES: Correcting alpha.water
+MULES: Correcting alpha.water
+Phase-1 volume fraction = 0.44764986  Min(alpha.water) = -2.5678914e-19  Max(alpha.water) = 1.0000035
+DICPCG:  Solving for p_rgh, Initial residual = 0.0002784272, Final residual = 1.0705585e-05, No Iterations 2
+time step continuity errors : sum local = 2.5045874e-06, global = -5.4771964e-09
+DICPCG:  Solving for p_rgh, Initial residual = 1.9608854e-05, Final residual = 8.706776e-07, No Iterations 7
+time step continuity errors : sum local = 2.0368557e-07, global = -3.5865207e-09
+DICPCG:  Solving for p_rgh, Initial residual = 1.669852e-06, Final residual = 9.7673012e-08, No Iterations 33
+time step continuity errors : sum local = 2.2849502e-08, global = 1.8846445e-09, cumulative = 3.7463092e-06
+ExecutionTime = 486.19922 s  ClockTime = 484 s
+
+End
+
+Finalising parallel run

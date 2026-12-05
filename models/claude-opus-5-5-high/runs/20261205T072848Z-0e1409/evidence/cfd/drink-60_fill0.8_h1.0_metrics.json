@@ -1,0 +1,74 @@
+{
+ "tag": "drink-60_fill0.8_h1.0",
+ "case_id": "drink-60",
+ "h_mm": 1.0,
+ "fill": 0.8,
+ "sim_time_s": 3.5,
+ "V0_m3_per_mm": 6.22837282e-06,
+ "V0_mL_per_mm": 6.22837282,
+ "massbal_err_pct_final": 0.0035312461645632125,
+ "massbal_err_pct_maxabs": 0.003532271801618019,
+ "zone_check_err_pct_final": -0.05475509978619122,
+ "escaped_mL_per_mm": 1.907835000823679,
+ "p_headspace_min_Pa": -2.7647191898722765,
+ "p_headspace_max_Pa": 0.5281088386931045,
+ "params_revision": "v2.0",
+ "geometry_mm": {
+  "params_revision": "v2.0",
+  "Rw_cup_at_seal": 41.345370370370375,
+  "Ri_lid_at_seal": 40.39537037037037,
+  "Ri_lid_at_deck": 40.199999999999996,
+  "note": "lower cup top edge placed at Ri_lid_at_seal (ledge Rw-Ri dropped); floor radius exact; rim seal closed; flat deck; no shutter/chamfer detail",
+  "Rp": 40.199999999999996,
+  "yd0": 14.4,
+  "yd1": 16.0,
+  "ysp": 8.4,
+  "vent": [
+   -30.6,
+   -29.4
+  ],
+  "pipe_wall": 1.4,
+  "spout": [
+   35.0,
+   39.400000000000006
+  ],
+  "Rskirt": 51.3,
+  "rim": [
+   null,
+   null,
+   24.0
+  ],
+  "box": [
+   -59.3,
+   59.3,
+   56.0
+  ],
+  "floor_y": -108.0,
+  "R_floor": 28.0,
+  "seal_y": -6.5
+ },
+ "maxCo_max": 0.55844093,
+ "maxCo_p99": 0.5021763096,
+ "maxAlphaCo_max": 0.38114818,
+ "n_steps": 18948,
+ "version": "14",
+ "build": "14-a4867fc914c1",
+ "exitcodes": "blockMesh exit 0; createZones exit 0; checkMesh exit 0; decomposePar exit 0; foamRun exit 0 wall_s 692; \tMaximum resident set size (kbytes): 160532",
+ "wall_s": 692,
+ "peak_rss_MiB_master_mpirun": 156.8,
+ "spout_first_liquid_t_s": 1.295768,
+ "spout_Qliq_out_mean_hold_m3s_per_mm": 8.93161087899494e-07,
+ "spout_Qliq_out_mean_hold_mLs_per_mm": 0.893161087899494,
+ "spout_Qliq_out_cv_hold": 0.4629113726585327,
+ "spout_Q_dominant_freq_Hz": 0.6666666666666666,
+ "hold_window_s": [
+  2.0,
+  3.5
+ ],
+ "spout_Vliq_out_cum_mL_per_mm": 1.9114841982265203,
+ "spout_Vair_in_cum_mL_per_mm": 0.003858602056016301,
+ "spout_Qliq_out_peak_mLs_per_mm": 1.54594101,
+ "vent_Vliq_out_cum_mL_per_mm": 3.3526553170151634e-160,
+ "vent_Qliq_out_peak_mLs_per_mm": 6.370742344999999e-159,
+ "vent_Vair_in_cum_mL_per_mm": 2.2496994494462177
+}

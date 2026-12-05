@@ -289,3 +289,181 @@ is a static analysis, so there is no time-step sensitivity. The fixed increments
 - Re-run after any change to the finger params. The decks regenerate from params.
 
 **Elapsed:** about 07:35–08:10Z on the Windows clock, about 35 min.
+
+---
+
+# W3b addendum: params v2.0 re-run (2026-12-05, about 08:12–08:55Z Windows clock)
+
+**Outcome: completed, with partial items labelled below.** Model identity and route
+are unchanged: `subagent_general`, configuration_verified, no backend attestation.
+
+**Params.** `RR/design/params.py` REVISION v2.0, sha256
+`88d32ca65369152451acf9df75121bb85469205c73fd174ef6e421eac50e8217` (also in
+`evidence/fea/params_used.txt`, next to the v1.3 hash). The checkpoint commit is
+742b0abf per the coordinator. The finger geometry was imported from params:
+- Root at z = 14.4, foot at z = −6.6, free length 21.0 mm.
+- Hook depth 1.8 mm, top at z = −3.5, inner radius 45.6 mm.
+- Finger radii 47.4 / 48.6 mm.
+- Cam band from z = −5.6 to −3.0; lobe radius 46.9 mm; lift 1.7 mm; detent 0.15 mm.
+
+**Model.** Same as v1.3: C3D20R, NLGEOM, steps of peak lift, detent rest and
+pull-off. The pull-off ramp now goes to 200 N per finger in 10 N steps; the soft
+materials use an 80 N ramp. All v2.0 outputs carry the `v2.0_` prefix or the
+`_v2.0` suffix. `summary.csv` has a new `revision` column: the 911 existing rows
+are v1.3 and 768 rows are v2.0.
+
+**Cam contact.** In v2.0 the cam band covers the hook. A rigid *vertical* lobe
+still touches a deflecting cantilever only at the band's lowest edge
+(z = −5.6). In the `line` case, the penetration check finds 0 mm of the rest of
+the band entering the lobe, so `line` stays the self-consistent primary case.
+`band` (the whole band forced to the lobe radius, giving 1:1 hook motion as the
+redesign intended) is reported as a bound.
+
+## Results, v2.0 (PETG 22 °C, curved finger, line contact; m3 unless noted)
+
+**L1, lock:**
+- **Cam force per finger:** 1.18 N at peak lift, 1.08 N at rest.
+  - Euler-Bernoulli (a = 20 mm) gives 1.10 / 1.00 N.
+  - The flat FE comparator (m2) gives 1.16 N.
+- **Root strain across layers:** 0.80 % at peak, 0.73 % at rest.
+  - Euler-Bernoulli gives 0.765 %; flat FE 0.74 %. Root szz is 13.0 MPa.
+  - This is **below the 1.2 % / 18 MPa limit** (status inconclusive; no pass is
+    claimed).
+  - With ±0.2 mm thickness the rest strain is 0.61 / 0.85 %, still below.
+  - The clamp-edge peak is 0.94 %.
+  - Every material and temperature gives 0.79–0.80 % (displacement-controlled).
+- **Hook engagement at detent rest:**
+
+  | Assumed rim OD | Engagement (mm) | Status (0.5 mm criterion) |
+  |---|---|---|
+  | 89 mm | 0.18 | fail |
+  | 90 mm | 0.68 | inconclusive |
+  | 91 mm | 1.18 | inconclusive |
+
+  At peak lift the nominal rim gives 0.80 mm. With line contact the hook top edge
+  travels 0.83 × lift (1.28 mm at 1.55 mm), not 1:1.
+- **Engagement with print error:**
+  - Worst stack (hook radius +0.2, lift −0.2): 89 mm rim −0.18, 90 mm rim 0.32
+    (fail), 91 mm rim 0.82.
+  - Favourable stack: 0.55 / 1.05 / 1.55 mm.
+- **Hook rise:** +0.338 mm at rest and +0.377 mm at peak, against the 0.5 mm gap.
+  That leaves 0.12–0.16 mm of margin, before any z print error.
+- **Ring torque** (analytical, from the simulated force; tanα = 0.519 for the 4°
+  ramp; μ assumed):
+
+  | Case | Torque, μ 0.2 / 0.3 / 0.4 (N·m) |
+  |---|---|
+  | PETG 22 °C, ramp over 4° | 0.48 / 0.54 / 0.61 |
+  | Brief's ramp over the full 15° twist | 0.23 / 0.29 / 0.36 |
+  | Holding torque on the lobe flat | 0.12–0.24 |
+  | `band` bound (m2) | 2.66–3.40 |
+
+  Ring hoop tension is 2.3 N.
+- **Force at peak lift vs temperature (m2, N per finger):**
+
+  | Material | 22 °C | 60 °C | 75 °C | 90 °C |
+  |---|---|---|---|---|
+  | PETG | 1.18 | 0.95 | 0.47 | — |
+  | PP | 1.04 | 0.57 | — | 0.36 |
+
+  Torque scales with force, e.g. PP 90 °C at μ 0.3 is 0.17 N·m.
+- **`band` bound (m2):** force 6.57 N, root strain 1.96 % (fail against 1.2 %).
+  Engagement 0.45 / 0.95 / 1.45 mm; rise 0.08 mm. A 1:1 lobe would push the root
+  over the across-layer limit again.
+
+**L2, pull-off while locked.** Incremental results come from the m2 re-run with
+the corrected .dat output.
+
+| Case | Root across-layer 1.2 % | Hook-corner 1.2 % (singular) | In-plane yield (hook corner) |
+|---|---|---|---|
+| PETG 22 °C | **10.7 N/finger** (about 128 N lid, ×12) | 16.8 N | 78.8 N |
+| PETG 75 °C (P80 run) | 4.3 N | 6.7 N | 31.5 N |
+| PP 90 °C (P80 run) | 3.3 N | 5.4 N | 30.8 N |
+
+- Root strain is strongly nonlinear in load: 0.73 % at rest, 1.17 % at 10 N,
+  2.61 % at 60 N, 4.5 % at 200 N.
+- Engagement grows with load because the hook rotates inward (90 mm rim:
+  0.68 → 1.32 mm at 200 N).
+- The finger never leaves the lobe; the band reaction reaches 100 N at 200 N.
+- The 89 mm rim is already below 0.5 mm at zero load.
+- Paper bead strength is not modelled and probably governs.
+
+**Correction (also affects the v1.3 results above).** In ccx 2.21, the step's
+`*NODE FILE` / `*EL FILE` FREQUENCY also controls the .dat prints. Step 3 used
+FREQUENCY = 20, so only P = 0 and P = P_ref reached the .dat. **Every v1.3 L2
+crossing load, and the v2.0 m3 / PETG 60 / PP 22 / PP 60 crossings, are 2-point
+linear interpolations, which are unconservative.**
+- Example, PETG 22 °C m2: the root across-layer crossing is 24.9 N by 2-point
+  interpolation but 10.7 N with increments. The in-plane yield crossing is 84.8 N
+  vs 78.8 N.
+- The 2-point values are kept in `L2_criteria_v2.0_2point-interp.json`, and their
+  summary rows (v2.0) carry a WARNING note.
+- The v1.3 L1 results and the L2 end-point values are unaffected.
+- The v1.3 statements that "L2 retention = 0 under the across-layer and
+  engagement criteria" also stand, since those were exceeded at P = 0.
+
+**Mesh sensitivity (m2 → m3, `mesh_convergence_v2.0.csv`):**
+
+| Metric | Change |
+|---|---|
+| Force | −0.21 % |
+| Root strain | +0.33 % |
+| Engagement | 0.00 % |
+| Rise | −0.10 % |
+| Peak strain away from the clamp | +1.35 % |
+| Clamp-edge peak | +1.6 % |
+| L2 at 200 N: force / root ezz / engagement | +1.1 % / +0.5 % / 0.0 % |
+| Hook-corner peak | +33 % to +59 % (singular sharp corner, not converged) |
+
+The hook-corner numbers above are therefore indicative only. A fillet is needed
+before they mean anything.
+
+**Partial / not run:**
+- `v2.0_curved-band_PETG22_m3` was killed for time (rc 143, no results); `band`
+  is m2 only.
+- The original 200 N pull-off for PETG 75 °C and PP 60 °C diverged with fixed
+  increments (rc 201, step-3 output lost).
+- PP 90 °C at 200 N stalled and I killed it (rc 143). Its L1 results were kept
+  from the step-1/2 output.
+- All three were re-run at P_ref = 80 N: rc 0. PETG 75 °C and PP 90 °C were re-run
+  with incremental output; PP 60 °C at 80 N is 2-point only.
+- No m3 incremental L2 run.
+- L3 is unchanged (analytical; the deck span is the same).
+
+**Commands:**
+- `python RR/scripts/fea_build.py` (v2.0 decks) → 0
+- `bash RR/scripts/fea_run.sh …` (13 v2.0 jobs) → 0 except PETG75_m2 201,
+  PP60_m2 201, PP90_m2 143, band_m3 143
+- `bash RR/scripts/fea_queue_v2p80.sh` → 0
+- Re-runs of `v2.0_curved-line_PETG22_m2`, `…PETG75_m2_P80`, `…PP90_m2_P80` → 0
+- `python RR/scripts/fea_extract.py` → 0
+
+Peak RSS was 1.03 GB (m3, 25 k nodes), about 6.8 GB free before each job. An m3
+job takes 8.7 min; m2 jobs take 45–57 s. I killed only my own ccx PIDs, by
+explicit PID.
+
+**Implications for the parent (v2.0):**
+1. The locked root strain now sits below the across-layer limit (0.73–0.85 %
+   including ±0.2 mm thickness).
+2. The 89 mm assumed rim still gets only 0.18 mm engagement, because a vertical
+   lobe moves the hook about 0.83:1.
+3. The worst print stack drops the nominal rim to 0.32 mm.
+4. Under pull-off the root reaches 1.2 % at about 11 N per finger (about 130 N for
+   the lid). At 75–90 °C (assumed moduli) this falls to 3–4 N per finger (about
+   40–50 N for the lid).
+5. Hook-rise margin is 0.12 mm.
+
+**New v2.0 files:**
+- Scripts: `scripts/fea_queue_v2p80.sh`; `fea_build.py` and `fea_extract.py`
+  updated (revision-aware, v1.3 rows preserved).
+- `evidence/fea/`:
+  - `extract_v2.0_*.json`, `L2curve_v2.0_*.csv`
+  - `L2_criteria_v2.0.json`, `L2_criteria_v2.0_2point-interp.json`
+  - `mesh_convergence_v2.0.csv`
+  - `L1_force_vs_T_v2.0.png`, `L2_PETG22_curves_v2.0.png`
+  - `sta/v2.0_*`
+  - `summary.csv` (revision column), `params_used.txt`, `run_log.csv` (appended)
+- Scratch: `scratch/fea/v2.0_*`, decks in `scratch/fea/decks/`, and backups
+  (`summary_v1.3_backup.csv`, `fea_extract_v1.3_backup.py`, `patch_extract_v2.py`).
+
+**Elapsed (W3b):** about 08:12–08:50Z on the Windows clock.
