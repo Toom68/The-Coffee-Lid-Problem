@@ -3,7 +3,7 @@
         "material":  "PETG",
         "part":  "cl1_body_print",
         "exit":  null,
-        "seconds":  2.3,
+        "seconds":  3.2,
         "out":  "models/claude-opus-5-5-high/runs/20261205T072848Z-0e1409/slicing/petg/cl1_body_print"
     },
     {

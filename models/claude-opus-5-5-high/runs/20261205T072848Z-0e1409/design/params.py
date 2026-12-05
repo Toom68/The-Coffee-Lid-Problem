@@ -16,7 +16,7 @@ measurement (benchmark/reference-cup.json is "not-yet-measured").
 """
 import math
 
-REVISION = "v1.2"
+REVISION = "v2.0"
 
 # ---------------------------------------------------------------- cup (assumed)
 CUP_RIM_OD = 90.0                 # bead outer diameter, nominal (assumed)
@@ -43,7 +43,7 @@ MIN_WALL = 0.8                    # two perimeters
 PRINT_ERR = (-0.2, 0.0, 0.2)      # contract screening envelope
 
 # -------------------------------------------------------------- lid body
-DECK_Z = 8.0                      # flat top surface (print-bed face, printed upside down)
+DECK_Z = 16.0                     # v2: raised from 8 so the fingers get an 18.5 mm lever (W3: v1.3 root strain 1.85 % > 1.2 % across layers)
 DECK_T = 1.6
 # v1 seal: a thin conical SEAL SKIRT hangs from the deck underside (replaces the
 # v0 rigid plug + lip). Outer face runs from SEAL_SKIRT_ROOT_R at the deck
@@ -52,7 +52,7 @@ DECK_T = 1.6
 SEAL_SKIRT_T = 1.2                # v1.2: 0.8 dropped out and 1.0 became single gap-infill lines in classic-wall slicing (evidence/slicing)
 SEAL_SKIRT_ROOT_R = 41.4          # outer-face radius at the deck underside (inner face 40.2 keeps 0.8 mm to the spout)
 SEAL_LIP_Z = -6.5                 # skirt tip / contact plane
-SEAL_LIP_INTERF = 0.6             # radial interference vs nominal cup inner wall at tip
+SEAL_LIP_INTERF = 0.25            # v1.3: 0.6 gave 54-108 N analytic insertion force (dry paper); 0.25 -> ~11-45 N
 SEAL_LIP_ROOT_Z = None            # v0 name, unused in v1
 PLUG_T = SEAL_SKIRT_T             # v0 aliases for worker scripts
 PLUG_CLEAR = None
@@ -67,10 +67,10 @@ FINGER_N = 12                     # cantilever retention fingers, rooted under t
 FINGER_W = 8.0                    # tangential width (9.6 deg; must fit the 11 deg cam valley)
 FINGER_T = 1.2                    # radial thickness
 SKIRT_T = FINGER_T                # alias kept for v0 scripts
-FINGER_BOTTOM_Z = -7.0
+FINGER_BOTTOM_Z = -6.6
 FINGER_LEN = (DECK_Z - DECK_T) - FINGER_BOTTOM_Z    # 13.4 free length
-HOOK_DEPTH = 1.3                  # inward protrusion of hook from finger inner face
-HOOK_TOP_Z = -3.2                 # 0.2 below assumed bead underside (-3.0)
+HOOK_DEPTH = 1.8                  # v2: finger face stays outside the largest assumed bead when locked
+HOOK_TOP_Z = -3.5                 # v2: 0.5 below assumed bead underside (W3: hook rises ~0.35 mm on locking)
 HOOK_H = 1.6
 HOOK_INNER_R_REST = CUP_RIM_OD_RANGE[1] / 2 + 0.1   # 45.6: zero-insertion-force for the largest assumed rim
 FINGER_INNER_R = HOOK_INNER_R_REST + HOOK_DEPTH     # 46.9
@@ -80,15 +80,15 @@ RING_BUMP_H = 1.0                 # outward bump at finger foot that retains the
 RING_BUMP_OUT = 0.8
 
 # -------------------------------------------------------------- cam ring
-CAM_LIFT = 1.5                    # inward push of finger at the cam band
+CAM_LIFT = 1.7                    # v2: lobe acts at hook height so the hook moves ~1:1
 RING_CLEAR = 0.3
 RING_ID_R = FINGER_OUTER_R + RING_CLEAR             # 48.4 valley radius
 RING_LOBE_R = FINGER_OUTER_R - CAM_LIFT             # 46.6 lobe radius
 RING_T = 2.4
 RING_OD_R = RING_ID_R + RING_T                      # 50.8
-RING_BOTTOM_Z = FINGER_BOTTOM_Z + RING_BUMP_H       # -6.0
+RING_BOTTOM_Z = FINGER_BOTTOM_Z + RING_BUMP_H       # -5.6 (= cam band bottom, lobes start on the bed)
 RING_TOP_Z = DECK_Z - DECK_T - 0.2                  # 6.2
-CAM_BAND_TOP_Z = -2.5             # lobes only act on the lower band of the finger
+CAM_BAND_TOP_Z = -3.0             # v2: lobes span z -5.6..-3.0, i.e. behind the hook (-5.1..-3.5)
 CAM_TWIST_DEG = 15.0              # unlocked -> locked rotation
 CAM_LOBE_DEG = 11.0               # lobe flat angular width
 CAM_RAMP_DEG = 4.0

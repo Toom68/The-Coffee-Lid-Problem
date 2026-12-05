@@ -101,3 +101,58 @@ Official A1 mini 0.20 mm Standard profile, resolved `wall_generator = classic`,
   printed part.
 - Cam-ring grip ribs started 0.5 mm above the bed (36 "overhang" features in
   v1); fixed to start on the bed (v1.1: 0 overhang features).
+
+## D-08 07:57 Seal-skirt interference vs. insertion force (v1.2 → v1.3)
+
+The "zero insertion force" claim of the cam-locked fingers was falsified for
+the lid as a whole by a two-ring series hoop model
+(`scripts/analytic_screening.py`, rows `fit-analytic`): with 0.6 mm skirt
+interference the skirt alone needs ≈54–108 N to push on (dry paper, μ 0.2–0.4)
+— the cup-crushing problem the design was meant to remove. v1.3 cuts the
+interference to 0.25 mm (≈11–45 N dry, ≈4–17 N wet-paper model). Cost: across
+the assumed ±0.5 mm radial rim envelope the skirt loses contact on smaller cups,
+so the rim seal becomes sample-dependent (R-ATT-07, R-LEAK-06).
+
+Not implemented (next iteration, recorded so it is not lost): seal on the bead
+**crown** with a thin downward lip, and give the hooks a ramped upper face so
+the cam-lock twist itself draws the lid down and generates the seal preload.
+That would make insertion genuinely near-zero and sealing independent of the
+inner-diameter tolerance, but changes the FEA retention case (W3) and needs a
+fresh analysis. The soft silicone O-ring variant from research.md §3 is the
+other route (low hoop stiffness), conditional on a measured inner diameter.
+
+Also corrected at this step: the cup fixture's inner wall top point used the
+rim radius instead of `cup_inner_r(-1.5)`, under-reporting the v1.2 skirt
+overlap at the seal plane by ~0.19 mm radially. v1.3 exports use the corrected
+fixture (body ∩ cup = 55.6 mm³, consistent with a 0.25 mm × ~1.7 mm overlap
+triangle round the circumference).
+
+## D-09 08:10 W3 falsified the v1.3 retention fingers → v2.0
+
+W3 (CalculiX, converged meshes; `review/W3-report.md`) found on v1.3:
+root strain across layer lines 1.85 % (peak) / 1.66 % (detent) vs a 1.2 %
+interlayer screening limit derived from Prusament's 18 MPa interlayer
+adhesion — **fail** for every material/temperature because the cam imposes a
+displacement; hook engagement under the bead only 0.27 mm nominal and
+**negative** (-0.24 mm) on the 89 mm rim because the lobe acted below the hook
+(hook moved 0.64 × lift); hook rise 0.35 mm on locking vs a 0.2 mm gap.
+
+v2.0 changes (all in `design/params.py`):
+- deck raised 8 → 16 mm above the rim crown: finger lever to the hook 18.7 mm
+  (tip-load estimate 0.88 % root strain, 1.02 % at +0.2 mm thickness);
+- cam band moved to the hook height (z -5.6…-3.0, lobes start on the ring's bed
+  face) so the hook travels ≈1:1 with CAM_LIFT, now 1.7 mm;
+- hook depth 1.3 → 1.8 mm so the locked finger face (r 45.7) stays outside the
+  largest assumed bead (r 45.5); locked hook radius 43.9 → engagement
+  0.6 / 1.1 / 1.6 mm on 89 / 90 / 91 mm rims (rigid estimate);
+- hook-to-bead axial gap 0.2 → 0.5 mm.
+
+Costs: lid is 18.4 mm tall over the rim (≈72 mL extra headspace, liquid must
+rise further before reaching the spout), body 27 g and ring 16 g PETG (slicer),
+≈2 h total print. Rejected alternative: tangential in-plane spring arms (bending
+within layers, ~1.5 % strain vs 5 % in-plane yield) — they need a 14 mm
+horizontal cantilever that is an unsupported overhang in the only support-free
+body orientation, i.e. a separate flat-printed latch ring (4th part).
+W3 was resumed to re-run its param-driven study on v2.0 (D-10).
+W2's CFD was set up on the v1.x deck height (8 mm); its results are labelled as
+v1.x screening of the spout/vent principle, not of the v2.0 export.

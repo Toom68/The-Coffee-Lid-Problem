@@ -1,0 +1,52 @@
+{
+ "PETG": {
+  "nu": 0.38,
+  "nu_status": "assumed",
+  "E22": 1500.0,
+  "E22_src": "Prusament PETG TDS v1.1 (2022-02): printed horizontal tensile modulus 1.5+-0.1 GPa, ISO 527-1 (published; Z-direction modulus not published -> assumed equal)",
+  "sy22": 47.0,
+  "sy22_src": "Prusament PETG TDS: printed horizontal tensile yield 47+-2 MPa (published)",
+  "eps_y": 0.051,
+  "eps_y_src": "Prusament PETG TDS: elongation at yield 5.1 % printed (published, in-plane)",
+  "sz22": 18.0,
+  "sz22_src": "Prusament PETG TDS: interlayer adhesion 18+-4 MPa, Prusa in-house method (published)",
+  "kz": 0.3829787234042553,
+  "kz_src": "interlayer adhesion / horizontal yield = 0.38 (derived from the two published values)",
+  "ratio": {
+   "22": 1.0,
+   "60": 0.8,
+   "75": 0.4
+  },
+  "ratio_status": {
+   "22": "published",
+   "60": "assumed",
+   "75": "assumed"
+  },
+  "ratio_src": "trend only: HDT 68 C at 0.45 and 1.8 MPa (Prusament TDS); DMA Tg(E') 80.7 C, tan-delta rises 70-90 C (Polymers 2024 16(21):3018). Modulus ratios 0.80 @60 C and 0.40 @75 C are ASSUMED."
+ },
+ "PP": {
+  "nu": 0.42,
+  "nu_status": "assumed",
+  "E22": 1300.0,
+  "E22_src": "Schmidt+Bartl PP-H material data sheet: tensile modulus 1300 MPa at 23 C, bulk semi-finished (published; not printed filament)",
+  "sy22": 31.0,
+  "sy22_src": "Schmidt+Bartl PP-H: tensile strength at yield 31 MPa (published, bulk)",
+  "eps_y": 0.06,
+  "eps_y_src": "MCAM Proteus Homopolymer PP datasheet: tensile strain at yield 6 % (published, bulk)",
+  "sz22": 15.5,
+  "sz22_src": "z knock-down 0.5 ASSUMED (no printed-PP interlayer value retrieved)",
+  "kz": 0.5,
+  "kz_src": "assumed",
+  "ratio": {
+   "22": 1.0,
+   "60": 0.55,
+   "90": 0.35
+  },
+  "ratio_status": {
+   "22": "published",
+   "60": "assumed",
+   "90": "assumed"
+  },
+  "ratio_src": "trend only: HDT(1.8 MPa) 65 C (Schmidt+Bartl PP-H), 60 C (MCAM); Tg -18 C. Modulus ratios 0.55 @60 C and 0.35 @90 C are ASSUMED."
+ }
+}

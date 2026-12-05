@@ -1,0 +1,10 @@
+# Run-local: store generated artifacts byte-exact so the SHA-256 values in
+# artifacts.json / cad_report.json match a fresh checkout on any platform.
+*.step -text
+*.stl -text
+*.3mf -text
+*.gcode -text
+*.json -text
+*.csv -text
+*.png binary
+*.log -text

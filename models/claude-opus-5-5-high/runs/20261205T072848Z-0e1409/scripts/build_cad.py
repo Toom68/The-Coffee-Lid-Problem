@@ -199,8 +199,8 @@ def sections(body, ring_l, ring_u, sh_c, sh_o, cup):
     ax = axs[0]
     for lab, (m, c) in meshes.items():
         plot_section(ax, m, [0, 0, 0], [0, 1, 0], c, lab, (np.array([1, 0, 0]), np.array([0, 0, 1])))
-    ax.set_aspect("equal"); ax.set_xlim(-55, 55); ax.set_ylim(-20, 16)
-    ax.set_title("CL-1 v1 section y=0 (spout +x, vent -x), CARRY state, mm"); ax.legend(fontsize=7, loc="lower center")
+    ax.set_aspect("equal"); ax.set_xlim(-55, 55); ax.set_ylim(-20, 22)
+    ax.set_title(f"CL-1 {P.REVISION} section y=0 (spout +x, vent -x), CARRY state, mm"); ax.legend(fontsize=7, loc="lower center")
     ax.grid(alpha=0.3)
     ax = axs[1]
     a = math.radians(C.finger_angles()[0])
@@ -210,7 +210,7 @@ def sections(body, ring_l, ring_u, sh_c, sh_o, cup):
         plot_section(ax, m, [0, 0, 0], n, c, lab, (u, np.array([0, 0, 1])))
     mu = tm(ring_u)
     plot_section(ax, mu, [0, 0, 0], n, "tab:red", "ring (UNLOCKED)", (u, np.array([0, 0, 1])))
-    ax.set_aspect("equal"); ax.set_xlim(38, 53); ax.set_ylim(-9, 11)
+    ax.set_aspect("equal"); ax.set_xlim(38, 54); ax.set_ylim(-9, 19)
     ax.set_title("Detail through finger centre: rigid CAD (finger not deflected); locked lobe overlaps finger by CAM_LIFT")
     ax.legend(fontsize=7); ax.grid(alpha=0.3)
     fig.tight_layout(); fig.savefig(os.path.join(EVD, "section_views.png"), dpi=140); plt.close(fig)

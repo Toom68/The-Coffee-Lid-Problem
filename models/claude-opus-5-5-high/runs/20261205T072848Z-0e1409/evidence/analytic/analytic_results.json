@@ -1,6 +1,6 @@
 [
  {
-  "requirement_id": "R-FIT-CAP",
+  "requirement_id": "CTX-GEOM",
   "case_id": "geometry",
   "candidate_id": "CL-1-v1",
   "operating_state": "n/a",
@@ -18,7 +18,7 @@
   "notes": "ASSUMED fixture, not McCafe; fill plane assumed = rim crown"
  },
  {
-  "requirement_id": "R-FIT-CAP",
+  "requirement_id": "CTX-GEOM",
   "case_id": "geometry",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -36,7 +36,7 @@
   "notes": "z=0 rim crown; seal skirt tip at z=-6.5"
  },
  {
-  "requirement_id": "R-FIT-CAP",
+  "requirement_id": "CTX-GEOM",
   "case_id": "geometry",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -54,7 +54,7 @@
   "notes": "z=0 rim crown; seal skirt tip at z=-6.5"
  },
  {
-  "requirement_id": "R-FIT-CAP",
+  "requirement_id": "CTX-GEOM",
   "case_id": "geometry",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -72,14 +72,14 @@
   "notes": "z=0 rim crown; seal skirt tip at z=-6.5"
  },
  {
-  "requirement_id": "R-STEAM-01",
+  "requirement_id": "R-PRES-01",
   "case_id": "geometry",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
   "temperature_c": "",
   "fill_fraction": "",
   "metric": "headspace_volume_above_rim_inside_skirt",
-  "value": 32.4924,
+  "value": 73.1079,
   "unit": "mL",
   "baseline_value": "",
   "uncertainty": "first-order model-form; see notes",
@@ -90,7 +90,7 @@
   "notes": "extra headspace added by the 8 mm-high lid (helps foam/slosh, costs height)"
  },
  {
-  "requirement_id": "R-STEAM-01",
+  "requirement_id": "R-PRES-01",
   "case_id": "sealed-heating",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry (hypothetical sealed)",
@@ -108,7 +108,7 @@
   "notes": "ideal gas + saturated vapour, rigid volume; upper bound motivating a permanently open vent"
  },
  {
-  "requirement_id": "R-STEAM-02",
+  "requirement_id": "R-PRES-01",
   "case_id": "sealed-cooling",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry (hypothetical sealed)",
@@ -126,7 +126,7 @@
   "notes": "negative = vacuum; would buckle a paper cup / cause inrush on opening"
  },
  {
-  "requirement_id": "R-STEAM-01",
+  "requirement_id": "R-PRES-01",
   "case_id": "sealed-heating",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry (hypothetical sealed)",
@@ -144,7 +144,7 @@
   "notes": "ideal gas + saturated vapour, rigid volume; upper bound motivating a permanently open vent"
  },
  {
-  "requirement_id": "R-STEAM-02",
+  "requirement_id": "R-PRES-01",
   "case_id": "sealed-cooling",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry (hypothetical sealed)",
@@ -162,7 +162,7 @@
   "notes": "negative = vacuum; would buckle a paper cup / cause inrush on opening"
  },
  {
-  "requirement_id": "R-STEAM-01",
+  "requirement_id": "R-PRES-01",
   "case_id": "sealed-heating",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry (hypothetical sealed)",
@@ -180,7 +180,7 @@
   "notes": "ideal gas + saturated vapour, rigid volume; upper bound motivating a permanently open vent"
  },
  {
-  "requirement_id": "R-STEAM-02",
+  "requirement_id": "R-PRES-01",
   "case_id": "sealed-cooling",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry (hypothetical sealed)",
@@ -252,7 +252,7 @@
   "notes": "air inflow = liquid outflow 20 mL/s, Cd=0.6 (assumed); wide spout also admits air"
  },
  {
-  "requirement_id": "R-SQZ-01",
+  "requirement_id": "R-PRES-03",
   "case_id": "squeeze",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -270,7 +270,7 @@
   "notes": "squeeze displaces 10 mL in 0.5s; shutter closed; pressure also drives shutter-gap leakage"
  },
  {
-  "requirement_id": "R-SQZ-01",
+  "requirement_id": "R-PRES-03",
   "case_id": "squeeze",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -288,7 +288,7 @@
   "notes": "squeeze displaces 20 mL in 0.5s; shutter closed; pressure also drives shutter-gap leakage"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -306,7 +306,7 @@
   "notes": "head 30.0 mm, Re 1091; 10 s tip-over -> 4.9 mL; wetting PETG: no capillary hold-off"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -324,7 +324,7 @@
   "notes": "vent above liquid level (head -30.0 mm)"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -342,7 +342,7 @@
   "notes": "= 4.0 mm head; negligible vs side-lying head"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -360,7 +360,7 @@
   "notes": "head 47.5 mm, Re 1392; 10 s tip-over -> 6.2 mL; wetting PETG: no capillary hold-off"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -378,7 +378,7 @@
   "notes": "vent above liquid level (head -12.5 mm)"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -396,7 +396,7 @@
   "notes": "= 4.0 mm head; negligible vs side-lying head"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -414,7 +414,7 @@
   "notes": "head 59.1 mm, Re 1561; 10 s tip-over -> 7.0 mL; wetting PETG: no capillary hold-off"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -432,7 +432,7 @@
   "notes": "vent above liquid level (head -0.9 mm)"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -450,7 +450,7 @@
   "notes": "= 4.0 mm head; negligible vs side-lying head"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -468,7 +468,7 @@
   "notes": "head 30.0 mm, Re 1620; 10 s tip-over -> 5.0 mL; wetting PETG: no capillary hold-off"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -486,7 +486,7 @@
   "notes": "vent above liquid level (head -30.0 mm)"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -504,7 +504,7 @@
   "notes": "= 3.7 mm head; negligible vs side-lying head"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -522,7 +522,7 @@
   "notes": "head 47.5 mm, Re 2058; 10 s tip-over -> 6.3 mL; wetting PETG: no capillary hold-off"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -540,7 +540,7 @@
   "notes": "vent above liquid level (head -12.5 mm)"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -558,7 +558,7 @@
   "notes": "= 3.7 mm head; negligible vs side-lying head"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -576,7 +576,7 @@
   "notes": "head 59.1 mm, Re 2303; 10 s tip-over -> 7.1 mL; wetting PETG: no capillary hold-off"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -594,7 +594,7 @@
   "notes": "vent above liquid level (head -0.9 mm)"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -612,7 +612,7 @@
   "notes": "= 3.7 mm head; negligible vs side-lying head"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over-vent-sensitivity",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -630,7 +630,7 @@
   "notes": "head 47.5 mm worst orientation"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over-vent-sensitivity",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -648,7 +648,7 @@
   "notes": "head 47.5 mm worst orientation"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over-vent-sensitivity",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -666,7 +666,7 @@
   "notes": "head 47.5 mm worst orientation"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over-vent-sensitivity",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -684,7 +684,7 @@
   "notes": "head 47.5 mm worst orientation"
  },
  {
-  "requirement_id": "R-LEAK-03",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over-vent-sensitivity",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
@@ -702,14 +702,14 @@
   "notes": "head 47.5 mm worst orientation"
  },
  {
-  "requirement_id": "R-LEAK-01",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
   "temperature_c": 60,
   "fill_fraction": 0.8,
   "metric": "shutter_ridge_gap_leak_gap5um",
-  "value": 0.0007,
+  "value": 0.0006,
   "unit": "mL/s",
   "baseline_value": "",
   "uncertainty": "first-order model-form; see notes",
@@ -717,17 +717,17 @@
   "status": "inconclusive",
   "evidence_path": "evidence/analytic/analytic_results.csv",
   "geometry_sha256": "params-v1",
-  "notes": "plane-Poiseuille across 1.0 mm ridge, perimeter 68 mm, head 48 mm; FDM flatness is typically tens of um or worse (assumed, unmeasured)"
+  "notes": "plane-Poiseuille across 1.2 mm ridge, perimeter 68 mm, head 48 mm; FDM flatness is typically tens of um or worse (assumed, unmeasured)"
  },
  {
-  "requirement_id": "R-LEAK-01",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
   "temperature_c": 60,
   "fill_fraction": 0.8,
   "metric": "shutter_ridge_gap_leak_gap20um",
-  "value": 0.0447,
+  "value": 0.0373,
   "unit": "mL/s",
   "baseline_value": "",
   "uncertainty": "first-order model-form; see notes",
@@ -735,17 +735,17 @@
   "status": "inconclusive",
   "evidence_path": "evidence/analytic/analytic_results.csv",
   "geometry_sha256": "params-v1",
-  "notes": "plane-Poiseuille across 1.0 mm ridge, perimeter 68 mm, head 48 mm; FDM flatness is typically tens of um or worse (assumed, unmeasured)"
+  "notes": "plane-Poiseuille across 1.2 mm ridge, perimeter 68 mm, head 48 mm; FDM flatness is typically tens of um or worse (assumed, unmeasured)"
  },
  {
-  "requirement_id": "R-LEAK-01",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
   "temperature_c": 60,
   "fill_fraction": 0.8,
   "metric": "shutter_ridge_gap_leak_gap50um",
-  "value": 0.6986,
+  "value": 0.5822,
   "unit": "mL/s",
   "baseline_value": "",
   "uncertainty": "first-order model-form; see notes",
@@ -753,17 +753,17 @@
   "status": "inconclusive",
   "evidence_path": "evidence/analytic/analytic_results.csv",
   "geometry_sha256": "params-v1",
-  "notes": "plane-Poiseuille across 1.0 mm ridge, perimeter 68 mm, head 48 mm; FDM flatness is typically tens of um or worse (assumed, unmeasured)"
+  "notes": "plane-Poiseuille across 1.2 mm ridge, perimeter 68 mm, head 48 mm; FDM flatness is typically tens of um or worse (assumed, unmeasured)"
  },
  {
-  "requirement_id": "R-LEAK-01",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
   "temperature_c": 60,
   "fill_fraction": 0.8,
   "metric": "shutter_ridge_gap_leak_gap100um",
-  "value": 5.5888,
+  "value": 4.6574,
   "unit": "mL/s",
   "baseline_value": "",
   "uncertainty": "first-order model-form; see notes",
@@ -771,17 +771,17 @@
   "status": "inconclusive",
   "evidence_path": "evidence/analytic/analytic_results.csv",
   "geometry_sha256": "params-v1",
-  "notes": "plane-Poiseuille across 1.0 mm ridge, perimeter 68 mm, head 48 mm; FDM flatness is typically tens of um or worse (assumed, unmeasured)"
+  "notes": "plane-Poiseuille across 1.2 mm ridge, perimeter 68 mm, head 48 mm; FDM flatness is typically tens of um or worse (assumed, unmeasured)"
  },
  {
-  "requirement_id": "R-LEAK-01",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
   "temperature_c": 90,
   "fill_fraction": 0.8,
   "metric": "shutter_ridge_gap_leak_gap5um",
-  "value": 0.001,
+  "value": 0.0008,
   "unit": "mL/s",
   "baseline_value": "",
   "uncertainty": "first-order model-form; see notes",
@@ -789,17 +789,17 @@
   "status": "inconclusive",
   "evidence_path": "evidence/analytic/analytic_results.csv",
   "geometry_sha256": "params-v1",
-  "notes": "plane-Poiseuille across 1.0 mm ridge, perimeter 68 mm, head 48 mm; FDM flatness is typically tens of um or worse (assumed, unmeasured)"
+  "notes": "plane-Poiseuille across 1.2 mm ridge, perimeter 68 mm, head 48 mm; FDM flatness is typically tens of um or worse (assumed, unmeasured)"
  },
  {
-  "requirement_id": "R-LEAK-01",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
   "temperature_c": 90,
   "fill_fraction": 0.8,
   "metric": "shutter_ridge_gap_leak_gap20um",
-  "value": 0.0651,
+  "value": 0.0542,
   "unit": "mL/s",
   "baseline_value": "",
   "uncertainty": "first-order model-form; see notes",
@@ -807,17 +807,17 @@
   "status": "inconclusive",
   "evidence_path": "evidence/analytic/analytic_results.csv",
   "geometry_sha256": "params-v1",
-  "notes": "plane-Poiseuille across 1.0 mm ridge, perimeter 68 mm, head 48 mm; FDM flatness is typically tens of um or worse (assumed, unmeasured)"
+  "notes": "plane-Poiseuille across 1.2 mm ridge, perimeter 68 mm, head 48 mm; FDM flatness is typically tens of um or worse (assumed, unmeasured)"
  },
  {
-  "requirement_id": "R-LEAK-01",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
   "temperature_c": 90,
   "fill_fraction": 0.8,
   "metric": "shutter_ridge_gap_leak_gap50um",
-  "value": 1.0167,
+  "value": 0.8473,
   "unit": "mL/s",
   "baseline_value": "",
   "uncertainty": "first-order model-form; see notes",
@@ -825,17 +825,17 @@
   "status": "inconclusive",
   "evidence_path": "evidence/analytic/analytic_results.csv",
   "geometry_sha256": "params-v1",
-  "notes": "plane-Poiseuille across 1.0 mm ridge, perimeter 68 mm, head 48 mm; FDM flatness is typically tens of um or worse (assumed, unmeasured)"
+  "notes": "plane-Poiseuille across 1.2 mm ridge, perimeter 68 mm, head 48 mm; FDM flatness is typically tens of um or worse (assumed, unmeasured)"
  },
  {
-  "requirement_id": "R-LEAK-01",
+  "requirement_id": "R-LEAK-05",
   "case_id": "tip-over",
   "candidate_id": "CL-1-v1",
   "operating_state": "carry",
   "temperature_c": 90,
   "fill_fraction": 0.8,
   "metric": "shutter_ridge_gap_leak_gap100um",
-  "value": 8.1339,
+  "value": 6.7783,
   "unit": "mL/s",
   "baseline_value": "",
   "uncertainty": "first-order model-form; see notes",
@@ -843,7 +843,7 @@
   "status": "inconclusive",
   "evidence_path": "evidence/analytic/analytic_results.csv",
   "geometry_sha256": "params-v1",
-  "notes": "plane-Poiseuille across 1.0 mm ridge, perimeter 68 mm, head 48 mm; FDM flatness is typically tens of um or worse (assumed, unmeasured)"
+  "notes": "plane-Poiseuille across 1.2 mm ridge, perimeter 68 mm, head 48 mm; FDM flatness is typically tens of um or worse (assumed, unmeasured)"
  },
  {
   "requirement_id": "R-FLOW-01",
@@ -972,7 +972,7 @@
   "notes": "steady 1-D; inner condensing film assumed; lid runs within ~1-10 K of the liquid"
  },
  {
-  "requirement_id": "R-MOUTH-02",
+  "requirement_id": "R-HEAT-01",
   "case_id": "thermal-hold",
   "candidate_id": "CL-1-v1",
   "operating_state": "drink",
@@ -1044,7 +1044,7 @@
   "notes": "steady 1-D; inner condensing film assumed; lid runs within ~1-10 K of the liquid"
  },
  {
-  "requirement_id": "R-MOUTH-02",
+  "requirement_id": "R-HEAT-01",
   "case_id": "thermal-hold",
   "candidate_id": "CL-1-v1",
   "operating_state": "drink",
@@ -1116,7 +1116,7 @@
   "notes": "steady 1-D; inner condensing film assumed; lid runs within ~1-10 K of the liquid"
  },
  {
-  "requirement_id": "R-MOUTH-02",
+  "requirement_id": "R-HEAT-01",
   "case_id": "thermal-hold",
   "candidate_id": "CL-1-v1",
   "operating_state": "drink",
@@ -1134,14 +1134,338 @@
   "notes": "semi-infinite contact model; deck edge assumed at deck temperature (h_out 10)"
  },
  {
-  "requirement_id": "R-MOUTH-01",
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "seal_skirt_total_radial_load_interf0.15_dry",
+  "value": 67.3114,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "lid hoop strain 0.16 %, paper takes 0.08 mm"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "insertion_force_mu0.2_interf0.15_dry",
+  "value": 13.4623,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "friction only, rigid-ring series model; contradicts the zero-insertion intent when large"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "insertion_force_mu0.4_interf0.15_dry",
+  "value": 26.9246,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "friction only, rigid-ring series model; contradicts the zero-insertion intent when large"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "seal_skirt_total_radial_load_interf0.15_wet",
+  "value": 25.4921,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "lid hoop strain 0.06 %, paper takes 0.12 mm"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "insertion_force_mu0.2_interf0.15_wet",
+  "value": 5.0984,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "friction only, rigid-ring series model; contradicts the zero-insertion intent when large"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "insertion_force_mu0.4_interf0.15_wet",
+  "value": 10.1968,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "friction only, rigid-ring series model; contradicts the zero-insertion intent when large"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "seal_skirt_total_radial_load_interf0.3_dry",
+  "value": 134.6228,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "lid hoop strain 0.33 %, paper takes 0.16 mm"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "insertion_force_mu0.2_interf0.3_dry",
+  "value": 26.9246,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "friction only, rigid-ring series model; contradicts the zero-insertion intent when large"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "insertion_force_mu0.4_interf0.3_dry",
+  "value": 53.8491,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "friction only, rigid-ring series model; contradicts the zero-insertion intent when large"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "seal_skirt_total_radial_load_interf0.3_wet",
+  "value": 50.9841,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "lid hoop strain 0.12 %, paper takes 0.25 mm"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "insertion_force_mu0.2_interf0.3_wet",
+  "value": 10.1968,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "friction only, rigid-ring series model; contradicts the zero-insertion intent when large"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "insertion_force_mu0.4_interf0.3_wet",
+  "value": 20.3937,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "friction only, rigid-ring series model; contradicts the zero-insertion intent when large"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "seal_skirt_total_radial_load_interf0.6_dry",
+  "value": 269.2456,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "lid hoop strain 0.66 %, paper takes 0.33 mm"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "insertion_force_mu0.2_interf0.6_dry",
+  "value": 53.8491,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "friction only, rigid-ring series model; contradicts the zero-insertion intent when large"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "insertion_force_mu0.4_interf0.6_dry",
+  "value": 107.6982,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "friction only, rigid-ring series model; contradicts the zero-insertion intent when large"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "seal_skirt_total_radial_load_interf0.6_wet",
+  "value": 101.9683,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "lid hoop strain 0.25 %, paper takes 0.50 mm"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "insertion_force_mu0.2_interf0.6_wet",
+  "value": 20.3937,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "friction only, rigid-ring series model; contradicts the zero-insertion intent when large"
+ },
+ {
+  "requirement_id": "R-ATT-01",
+  "case_id": "fit-analytic",
+  "candidate_id": "CL-1-v1",
+  "operating_state": "unlocked->fitted",
+  "temperature_c": 22,
+  "fill_fraction": "",
+  "metric": "insertion_force_mu0.4_interf0.6_wet",
+  "value": 40.7873,
+  "unit": "N",
+  "baseline_value": "",
+  "uncertainty": "first-order model-form; see notes",
+  "method": "analytical",
+  "status": "inconclusive",
+  "evidence_path": "evidence/analytic/analytic_results.csv",
+  "geometry_sha256": "params-v1",
+  "notes": "friction only, rigid-ring series model; contradicts the zero-insertion intent when large"
+ },
+ {
+  "requirement_id": "R-FLOW-05",
   "case_id": "geometry",
   "candidate_id": "CL-1-v1",
   "operating_state": "drink",
   "temperature_c": "",
   "fill_fraction": "",
   "metric": "slot_outer_edge_to_lid_outer_edge",
-  "value": 12.0,
+  "value": 12.5,
   "unit": "mm",
   "baseline_value": "",
   "uncertainty": "first-order model-form; see notes",

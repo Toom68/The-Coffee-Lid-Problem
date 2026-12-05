@@ -189,6 +189,29 @@ for T in (60, 75, 90):
     add("R-HEAT-01", "thermal-hold", "instant_contact_temp_lip_on_deck_edge", (e_pl * T_out + e_skin * 34) / (e_pl + e_skin),
         "degC", "drink", T, notes="semi-infinite contact model; deck edge assumed at deck temperature (h_out 10)")
 
+# ------------------------------------------------------------------ seal-skirt hoop load and insertion force
+# Skirt tip band (axial height b) and paper wall band act as two rings in series
+# (hoop stiffness E*A/r^2 per unit circumference). Cantilever bending of the skirt
+# adds a parallel, softer path and is neglected (conservative-high force).
+# E values: PETG HF 1810 MPa in-plane (W1 research.md, secondary transcription);
+# paper/board 4000 MPa dry and 1000 MPa wet are ASSUMED orders of magnitude.
+r_s = P.cup_inner_r(P.SEAL_LIP_Z)
+for interf in (0.15, 0.3, 0.6):
+    for e_paper, lab in ((4000.0, "dry"), (1000.0, "wet")):
+        for mu in (0.2, 0.4):
+            b = 3.0
+            k_lid = 1810.0 * P.SEAL_SKIRT_T * b
+            k_pap = e_paper * P.CUP_WALL_T * b
+            d_lid = interf * k_pap / (k_lid + k_pap)
+            q = k_lid * d_lid / r_s ** 2            # N per mm of circumference
+            N_tot = q * 2 * math.pi * r_s
+            F_ins = mu * N_tot
+            if mu == 0.2:
+                add("R-ATT-01", "fit-analytic", f"seal_skirt_total_radial_load_interf{interf}_{lab}", N_tot, "N", "unlocked->fitted",
+                    22, notes=f"lid hoop strain {100 * d_lid / r_s:.2f} %, paper takes {interf - d_lid:.2f} mm")
+            add("R-ATT-01", "fit-analytic", f"insertion_force_mu{mu}_interf{interf}_{lab}", F_ins, "N", "unlocked->fitted", 22,
+                notes="friction only, rigid-ring series model; contradicts the zero-insertion intent when large")
+
 # ------------------------------------------------------------------ mouth geometry
 add("R-FLOW-05", "geometry", "slot_outer_edge_to_lid_outer_edge", P.RING_OD_R + 0.6 - P.SPOUT_R_OUT, "mm", "drink",
     notes="stock 90-series lids are typically closer; larger mouth opening needed (unmeasured comparison)")

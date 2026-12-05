@@ -1,58 +1,58 @@
 {
-  "revision": "v1.2",
+  "revision": "v2.0",
   "units": "mm",
   "frame": "z=0 at assumed rim crown; CARRY state (ring locked, shutter closed)",
   "parts": {
     "cl1_body": {
       "valid": true,
       "n_solids": 1,
-      "volume_mm3": 18903.8,
+      "volume_mm3": 22930.39,
       "bbox_mm": [
-        -50.8,
-        -50.8,
-        -7.0,
-        50.8,
-        50.8,
-        8.0
+        -51.3,
+        -51.3,
+        -6.6,
+        51.3,
+        51.3,
+        16.0
       ],
       "mesh": {
-        "faces": 6160,
+        "faces": 6412,
         "watertight": true,
         "winding_consistent": true,
-        "volume_mm3": 18893.54,
+        "volume_mm3": 22916.17,
         "euler": -4,
         "bodies": 1
       },
-      "step_sha256": "fa02734186f2d978d421baeb1812619922ec1ffea0a10c8c098a2a2cb329999a",
-      "stl_sha256": "04c39d44c7368061f124e9ab841789912841c35cbb421a8dfe438a19f5693ea0",
-      "mass_g_petg_solid": 24.01,
-      "mass_g_pp_solid": 17.01,
+      "step_sha256": "80514ed3e6469a9016bf796922763dc0f5c1c5ba9db6be289e40c0335c147a9c",
+      "stl_sha256": "69fb0848c70990aa20ce12c445c18a1f2fe823d314120e040284065b5df9a30c",
+      "mass_g_petg_solid": 29.12,
+      "mass_g_pp_solid": 20.64,
       "fits_A1_mini_180": true
     },
     "cl1_cam_ring": {
       "valid": true,
       "n_solids": 1,
-      "volume_mm3": 10352.04,
+      "volume_mm3": 16230.06,
       "bbox_mm": [
-        -51.4,
-        -51.4,
-        -6.0,
-        51.4,
-        51.4,
-        6.2
+        -51.9,
+        -51.9,
+        -5.6,
+        51.9,
+        51.9,
+        14.2
       ],
       "mesh": {
         "faces": 6080,
         "watertight": true,
         "winding_consistent": true,
-        "volume_mm3": 10347.41,
+        "volume_mm3": 16230.71,
         "euler": 0,
         "bodies": 1
       },
-      "step_sha256": "94983b9a276ba426055d9a2e3c002de4933e75addeedd288d620e5411aae4951",
-      "stl_sha256": "798ec9b8e5a07955562792f9ac4312f2af4d19d395f837759ccc504a505fd15e",
-      "mass_g_petg_solid": 13.15,
-      "mass_g_pp_solid": 9.32,
+      "step_sha256": "e0171b97c14db5d18999bd80fa148c99531d5e92b17e90b898d7ebfbf6f70aaf",
+      "stl_sha256": "b1c8d5b67d3d69ac62c371db044ea09e697498d0ff8f21828a82019d083a5ec3",
+      "mass_g_petg_solid": 20.61,
+      "mass_g_pp_solid": 14.61,
       "fits_A1_mini_180": true
     },
     "cl1_shutter": {
@@ -62,10 +62,10 @@
       "bbox_mm": [
         -7.0,
         -22.0,
-        5.0,
+        13.0,
         44.0,
         22.0,
-        10.4
+        18.4
       ],
       "mesh": {
         "faces": 3674,
@@ -75,8 +75,8 @@
         "euler": 2,
         "bodies": 1
       },
-      "step_sha256": "46134c6cd26923ab54c58285301cf986a8dea7d619f729189641b105b4a4d337",
-      "stl_sha256": "df396cec7663c68e64fa9282bd42c3c300f81462e66e77cc64c08e5eccd189e2",
+      "step_sha256": "02aa6ca976c941129e66d1db10c5f9d72bb6fcb49c44639bd7d68f9af8342485",
+      "stl_sha256": "e66e72058c320d220a90b17bd79dbc5f18d478466645340349f3897b158708f9",
       "mass_g_petg_solid": 3.03,
       "mass_g_pp_solid": 2.15,
       "fits_A1_mini_180": true
@@ -84,7 +84,7 @@
     "cup_fixture_ASSUMED": {
       "valid": true,
       "n_solids": 1,
-      "volume_mm3": 13849.31,
+      "volume_mm3": 13863.27,
       "bbox_mm": [
         -45.0,
         -45.0,
@@ -94,30 +94,30 @@
         0.0
       ],
       "mesh": {
-        "faces": 13856,
+        "faces": 14612,
         "watertight": true,
         "winding_consistent": true,
-        "volume_mm3": 13836.35,
+        "volume_mm3": 13848.71,
         "euler": 2,
         "bodies": 1
       },
-      "step_sha256": "f50835a4a136798de4e0d2c4cca36ea7394edbdb4a336f53e77a099b03b04783",
-      "stl_sha256": "ea2db546029561166c41d8831801e9ff8ad5e7968ab8199858a482f1bebb0d33"
+      "step_sha256": "4ae33da7157f8034747e28dfab86802b651fbc44302b09f2313dda1ff03a12e5",
+      "stl_sha256": "b867e9a8f61f803cf5f7f9120965066760b68cdf4519b2201b2b97cadf3e7647"
     }
   },
   "print_stl": {
     "cl1_body_print": {
-      "sha256": "a0cd942963ecf60f1cd68ccfe775962c20066131a66d3e7f4d01edca296e735d",
-      "height_mm": 15.0,
-      "faces": 6160,
+      "sha256": "74cadc2c16015a270fbd4597247af02c00d252ffa805ac0c0fdc32427efad37d",
+      "height_mm": 22.6,
+      "faces": 6412,
       "watertight": true,
       "winding_consistent": true,
-      "volume_mm3": 18893.54,
+      "volume_mm3": 22916.17,
       "euler": -4,
       "bodies": 1
     },
     "cl1_shutter_print": {
-      "sha256": "0a0db4f780322c3bfa73e1d89cd9449f6878b4df77fa201d5599db74401ce903",
+      "sha256": "beb9aad75849d4bb72ec8a896e7f80a39571696a22f25ddc39e9925785ffc246",
       "height_mm": 5.4,
       "faces": 3674,
       "watertight": true,
@@ -127,53 +127,53 @@
       "bodies": 1
     },
     "cl1_cam_ring_print": {
-      "sha256": "78caa5203b20c23cbb5731f5b87b86e0e36be946c8fb5ea4118edb66a467a743",
-      "height_mm": 12.23,
+      "sha256": "ffac50ca6cc4d15cf754a25d2b4aa8bd9b207145752e1a0234650c47b8f9f37c",
+      "height_mm": 19.83,
       "faces": 6080,
       "watertight": true,
       "winding_consistent": true,
-      "volume_mm3": 10347.41,
+      "volume_mm3": 16230.71,
       "euler": 0,
       "bodies": 1
     }
   },
   "interference_mm3": {
-    "body_vs_cup (expected: seal-skirt tip interference only)": 126.879,
+    "body_vs_cup (expected: seal-skirt tip interference only)": 57.87,
     "body_vs_ring_unlocked (expected 0)": 0.0,
-    "body_vs_ring_locked (expected >0: rigid-CAD overlap = finger deflection demand)": 439.963,
+    "body_vs_ring_locked (expected >0: rigid-CAD overlap = finger deflection demand)": 366.315,
     "body_vs_shutter_closed (expected ~0)": 0.0,
     "body_vs_shutter_open (expected ~0)": 0.0,
     "ring_locked_vs_cup (expected 0)": 0.0
   },
   "key_dimensions_mm": {
-    "overall_OD": 102.8,
-    "height_above_rim_crown": 10.4,
-    "seal_skirt_tip_r": 41.945,
+    "overall_OD": 103.8,
+    "height_above_rim_crown": 18.4,
+    "seal_skirt_tip_r": 41.595,
     "cup_inner_r_at_seal": 41.345,
     "hook_inner_r_rest": 45.6,
-    "hook_inner_r_locked": 44.1,
-    "hook_engagement_locked_nominal": 0.9,
-    "hook_engagement_locked_min_rim": 0.4,
-    "hook_engagement_locked_max_rim": 1.4,
+    "hook_inner_r_locked": 43.9,
+    "hook_engagement_locked_nominal": 1.1,
+    "hook_engagement_locked_min_rim": 0.6,
+    "hook_engagement_locked_max_rim": 1.6,
     "finger_inner_face_locked_r_vs_max_bead_r": [
-      45.4,
+      45.699999999999996,
       45.5
     ],
-    "hook_to_neck_clearance_locked": 1.45,
+    "hook_to_neck_clearance_locked": 1.25,
     "insertion_clearance_rest_vs_max_rim": 0.1,
-    "finger_free_length": 13.4,
+    "finger_free_length": 21.0,
     "finger_width": 8.0,
-    "finger_root_bending_strain_pct_cantilever_estimate": 1.91,
+    "finger_root_bending_strain_pct_cantilever_estimate": 0.8,
     "spout_area_mm2": 102.84,
     "vent_area_mm2": 1.131,
-    "slot_to_lid_edge": 11.4,
+    "slot_to_lid_edge": 11.9,
     "slot_to_cup_rim_outer": 5.6
   },
   "hard_fail": [],
   "assemblies": {
-    "carry": "ff945629ccf03eb78691c04cd9edf3450edff09d90c9455a84f3eab5946f0d4b",
-    "drink": "6f6739cbef6499949f581152c3a2e2713fa8e931697ca4cf928ca89dc4e30d85",
-    "unlocked": "ab69d930b2f0f97669b6c7647df29a7173ae722d9a29e7c2b421b13a36444dc5",
-    "exploded": "d0aa93302ad4d31639750372fe3c9e0d5f7519660993300d0c18f682de783de8"
+    "carry": "2d52004288d0b4c052dc95c9396607715452a4371e37f65fea6ee35dc3eda07f",
+    "drink": "e71acab985750dc7be87c987053ada21db6ddd43dca13e3239aef630aca1d1cc",
+    "unlocked": "3aa5274c1a27c71c6714125b26f363209b1b4b949941bf2493a8d51027ba2605",
+    "exploded": "9233d88e38c8755b4af10d3cb523c149012064d1ab0dd9cb4c833da349006c27"
   }
 }

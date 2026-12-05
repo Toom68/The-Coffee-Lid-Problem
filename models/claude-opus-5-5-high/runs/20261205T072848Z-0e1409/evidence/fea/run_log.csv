@@ -1,0 +1,14 @@
+job,exit_code,wall_s,max_rss_kb,start_utc,ccx_version
+curved-line_PETG22_m1,0,0:06.92,44336,2026-12-05T07:47:38Z,This is Version 2.21
+curved-line_PETG22_m2,0,0:26.86,110340,2026-12-05T07:47:57Z,This is Version 2.21
+curved-line_PETG22_m3,0,4:12.46,644908,2026-12-05T07:48:24Z,This is Version 2.21
+curved-band_PETG22_m2,0,0:23.55,114144,2026-12-05T07:52:36Z,This is Version 2.21
+curved-line_PETG60_m2,0,0:27.23,115120,2026-12-05T07:56:18Z,This is Version 2.21
+curved-line_PETG75_m2,0,0:26.58,110664,2026-12-05T07:56:45Z,This is Version 2.21
+curved-line_PP22_m2,0,0:27.96,110536,2026-12-05T07:57:12Z,This is Version 2.21
+curved-line_PP60_m2,0,0:28.81,110300,2026-12-05T07:57:40Z,This is Version 2.21
+curved-line_PP90_m2,0,0:32.61,115220,2026-12-05T07:58:08Z,This is Version 2.21
+curved-band_PETG22_m3,0,4:16.89,694228,2026-12-05T07:58:41Z,This is Version 2.21
+flat-line_PETG22_m3,0,3:59.42,644596,2026-12-05T08:02:58Z,This is Version 2.21
+curved-line_PETG22_m1_P200,0,0:08.51,44472,2026-12-05T08:07:02Z,This is Version 2.21
+curved-line_PETG22_m2_P200,0,0:30.70,114676,2026-12-05T08:07:11Z,This is Version 2.21

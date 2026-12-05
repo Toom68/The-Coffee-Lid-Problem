@@ -204,7 +204,8 @@ def build_cup_fixture():
     t = P.CUP_WALL_T
     zf = -P.CUP_HEIGHT
     ri0, rib = P.cup_inner_r(0.0), P.cup_inner_r(zf)
-    wall = revolve_profile([(rib, zf), (rib + t, zf), (ri0 + t, -P.CUP_BEAD_H / 2), (ri0, -P.CUP_BEAD_H / 2)])
+    rmid = P.cup_inner_r(-P.CUP_BEAD_H / 2)
+    wall = revolve_profile([(rib, zf), (rib + t, zf), (rmid + t, -P.CUP_BEAD_H / 2), (rmid, -P.CUP_BEAD_H / 2)])
     # rolled bead: elliptical tube section spanning r = ri0 .. ri0 + BEAD_RADIAL, z = -BEAD_H .. 0
     cr, cz = ri0 + P.CUP_BEAD_RADIAL / 2, -P.CUP_BEAD_H / 2
     a, b = P.CUP_BEAD_RADIAL / 2, P.CUP_BEAD_H / 2
