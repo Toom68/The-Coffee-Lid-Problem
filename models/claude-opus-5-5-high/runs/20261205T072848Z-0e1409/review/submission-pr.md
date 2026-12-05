@@ -1,5 +1,7 @@
 # Submission: claude-opus-5-5-high / 20261205T072848Z-0e1409
 
+> **Organiser note: this diff is wider than one run directory.** The branch starts from `origin/setup/benchmark-protocol` (`23b892d`) because `main` has no `benchmark/` directory (decisions.md D-01). Compared with `main`, it therefore also shows the organiser's two setup commits (`c26250b`, `23b892d`: `benchmark/`, `.github/`, `.gitignore`, `README.md`, `models/README.md`). This run changed none of those files. Its own changes are limited to `models/claude-opus-5-5-high/runs/20261205T072848Z-0e1409/`. Merge the setup branch first, or retarget this PR to it.
+
 **Verdict: provisional concept, partly feasible in simulation. Unranked.** The McCafé cup and its stock lid were not measured. Nothing was printed or physically tested.
 
 ## Design: CL-1 v2.0 "Twist-Lock Shutter Lid"
